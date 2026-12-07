@@ -1,0 +1,323 @@
+{
+"id": "chiusura",
+"tit": "La chiusura",
+"ar_tit": "ختام التسبحة",
+"gruppo": "Chiusura",
+"pagina": 344,
+"voci": [
+{
+"tit": "Introduzione al Credo",
+"ar_tit": "بدء قانون الإيمان",
+"pagina": 345,
+"righe": [
+{
+"it": "Ti magnifichiamo, madre della Luce Vera e ti glorifichiamo, o Vergine Santa, Madre di Dio, perché ci hai generato il Salvatore del mondo che è venuto ed ha salvato le nostre anime.",
+"cop": "Ten[ici `mmo `:mau `mPiouwini `nta`vmyi@ ten]`wou ne `w ;ye;ouab ouoh `mMacnou]@ je `aremici nan `m`Pcwtyr `mpikocmoc tyrf@ af`i ouoh afcw] `nnen'u,y.",
+"ar": "نعظمك يا أم النور الحقيقي، ونمجدك أيتها العذراء القديسة، والدة الإله، لأنك ولدت لنا مخلص العالم، أتى وخلص نفوسنا."
+},
+{
+"it": "Gloria a Te, o Cristo nostro Maestro e nostro Re, onore degli apostoli, corona dei martiri, esultanza dei giusti, fermezza delle chiese, perdono dei peccati.",
+"cop": "Ou`wou nak Pennyb Penouro Pi`,rictoc@ `psousou `nni`apoctoloc@ pi`,lom `nte nimarturoc@ `p;elyl `nnidikeoc@ `ptajro `nniekklycia@ `p,w `ebol `nte ninobi.",
+"ar": "المجد لكَ يا سيدنا وملكنا المسيح، فخر الرسل، إكليل الشهداء تهليل الصديقين، ثبات الكنائس، غفران الخطايا."
+},
+{
+"it": "Noi proclamiamo la Santa Trinità, in un’unica essenza, noi l’adoriamo e la glorifichiamo.",
+"cop": "Tenhiwis `n}`triac e;ouab@ ec qen oume;nou] `nouwt@ tenouwst `mmoc@ ten]`wou nac.",
+"ar": "نبشر بالثالوث القدوس، لاهوت واحد، نسجد له ونمجده."
+},
+{
+"it": "Signore, abbi pietà.",
+"cop": "Kurie `ele`ycon.",
+"ar": "يا رب ارحم."
+},
+{
+"it": "Signore, abbi pietà.",
+"cop": "Kurie `ele`ycon.",
+"ar": "يا رب ارحم."
+},
+{
+"it": "Signore, benedici.",
+"cop": "Kurie eulogycon.",
+"ar": "يا رب بارك."
+},
+{
+"it": "Amen.",
+"cop": "`Amyn.",
+"ar": "آمين."
+}
+],
+"id": "introduzione-del-credo",
+"corto": "Introduzione al Credo"
+},
+{
+"tit": "Il Credo",
+"ar_tit": "قانون الإيمان المقدس الأرثوذكسي",
+"pagina": 346,
+"righe": [
+{
+"it": "Crediamo in un solo Dio, Padre Onnipotente, creatore del cielo e della terra, di tutte le cose visibili ed invisibili.",
+"cop": "Tennah] `eOunou] `nouwt@ `Vnou] `Viwt Pipantokratwr@ vy`etaf;amio `n`tve nem `pkahi@ ny`etounau `erwou nem ny`ete `ncenau `erwou an.",
+"ar": "بالحقيقة نؤمن بإله واحد، الله الآب، ضابط الكل، خالق السماء والأرض، ما يُرَى وما لا يرى."
+},
+{
+"it": "Crediamo in un solo Signore, Gesù Cristo, Unigenito Figlio di Dio, nato dal Padre prima di tutti i secoli: Luce da Luce, Dio vero da Dio vero, generato, non creato, dalla stessa sostanza del Padre; per mezzo di Lui tutte le cose sono state create.",
+"cop": "Tennah] `eOu[oic `nouwt Iycouc Pi`,rictoc `Psyri `m`Vnou]@ pimonogenyc@ pimici `ebol qen `Viwt qajwou `nni`ewn tyrou@ Ououwini `ebol qen Ououwini@ Ounou] `nta`vmyi `ebol qen Ounou] `nta`vmyi@ Oumici pe ou;amio an pe@ ou`omooucioc pe nem `Viwt.",
+"ar": "نؤمن برب واحد يسوع المسيح، ابن الله الوحيد، المولود من الآب قبل كل الدهور، نور من نور، إله حق من إله حق، مولود غير مخلوق، مساو للآب في الجوهر، الذي به كان كل شيء."
+},
+{
+"it": "Per noi uomini e per la nostra salvezza discese dal cieli e, per opera dello Spirito Santo, si è incarnato nel seno della Vergine Maria e si è fatto uomo.",
+"cop": "Vai `ete e;byten `anon qa nirwmi nem e;be penoujai@ af`i `epecyt `ebol qen `tve@ af[icarx `ebol qen Pi`pneuma E;ouab nem `ebol qen Maria }par;enoc ouoh aferrwmi.",
+"ar": "هذا الذي من أجلنا نحن البشر، ومن أجل خلاصنا، نزل من السماء، وتجسد من الروح القدس ومن مريم العذراء، وتأنس."
+},
+{
+"it": "Fu crocifisso per noi sotto Ponzio Pilato,",
+"cop": "Ouoh auer`ctaurwnin `mmof `e`hryi `ejwn nahren Pontioc Pilatoc.",
+"ar": "وصلب عنا على عهد بيلاطس البنطي."
+},
+{
+"it": "morì e fu sepolto. Il terzo giorno è resuscitato, secondo le Scritture, è salito al cielo, siede alla destra del Padre. E di nuovo verrà, nella gloria, per giudicare i vivi e i morti e, il Suo regno non avrà fine.",
+"cop": "afsepemkah ouoh aukocf@ Ouoh aftwnf `ebol qen nye;mwout qen pi`ehoou `mmahsomt kata ni`gravy@ Afsenaf `e`pswi `enivyou`i@ afhemci caou`inam `mPefiwt@ ke palin `fnyou qen pef`wou `e]hap `enyetonq nem nye;mwout@ vy`ete tefmetouro oua;mounk te.",
+"ar": "وتألم وقبر وقام من بين الأموات في اليوم الثالث كما في الكتب، وصعد إلى السموات، وجلس عن يمين أبيه، وأيضا يأتي في مجده ليدين الأحياء والأموات، الذي ليس لملكه انقضاء."
+},
+{
+"it": "Crediamo nello Spirito Santo, che è Signore e dà la vita e procede dal Padre.",
+"cop": "Ce tennah] `ePi`pneuma E;ouab `P[oic `nRef] `m`pwnq@ vye;nyou `ebol qen `Viwt.",
+"ar": "نعم نؤمن بالروح القدس، الرب المحيى المنبثق من الآب."
+},
+{
+"it": "Con il Padre e il Figlio è adorato e glorificato e ha parlato per mezzo dei profeti.",
+"cop": "ceouwst `mmof ce]`wou naf nem `Viwt nem `Psyri@ vy`etafcaji qen ni`provytyc.",
+"ar": "نسجد له ونمجده مع الآب والابن، الناطق في الأنبياء."
+},
+{
+"it": "Crediamo la Chiesa Una, Santa, Universale ed Apostolica.",
+"cop": "`Eou`i `n`agia `nka;oliky `n`apoctoliky `nEkklycia.",
+"ar": "وبكنيسة واحدة مقدسة جامعة رسولية."
+},
+{
+"it": "Professiamo un solo battesimo per il perdono dei peccati.",
+"cop": "Tener`omologin `nouwmc `nouwt `e`p,w `ebol `nte ninobi.",
+"ar": "ونعترف بمعمودية واحدة لمغفرة الخطايا."
+},
+{
+"it": "E aspettiamo la resurrezione dei morti e la vita che verrà.",
+"cop": "Tenjoust `ebol qa `thy `n]`anactacic `nte nirefmwout@ nem piwnq `nte pi`ewn e;nyou.",
+"ar": "وننتظر قيامة الأموات وحياة الدهر الآتي."
+},
+{
+"it": "Amen.",
+"cop": "`Amyn.",
+"ar": "آمين."
+}
+],
+"id": "il-credo",
+"corto": "Il Credo"
+},
+{
+"tit": "Kerie Leison",
+"ar_tit": "يا رب ارحم",
+"pagina": 346,
+"righe": [
+{
+"it": "Amen.\nKerie Leison,\nKerie leison,\nKerie leison.",
+"cop": "\u0001Amhn KuriŸe ele`hcon\u0002\n\u0001KuriŸe ele`hcon\u0002\n\u0001KuriŸe ele`hcon\u0002",
+"ar": "آمين .\nيا ربُ إرحم.\nيا ربُ إرحم.\nيا ربُ إرحم.",
+"r": true
+},
+{
+"it": "Iddio abbi pietà di noi.",
+"cop": "\u0001Vòàè’’ìèìùàòùà; nai nan\u0002",
+"ar": "يا الله ارحمنا."
+},
+{
+"it": "Iddio ascoltaci.",
+"cop": "\u0001V; cwtem `eron\u0002",
+"ar": "يا الله اسمعنا.",
+"r": true
+},
+{
+"it": "Iddio guardaci.",
+"cop": "\u0001V; cwmc `eron\u0002",
+"ar": "يا الله أنظر إلينا."
+},
+{
+"it": "Iddio osservaci.",
+"cop": "\u0001V; jou’ìéééùà]t `eron\u0002",
+"ar": "يا الله إطلع علينا.",
+"r": true
+},
+{
+"it": "Iddio abbi misericordia di noi.",
+"cop": "\u0001V; ]en\\ht ‘’’ 'aron\u0002",
+"ar": "يا الله تراءف علينا."
+},
+{
+"it": "Noi tuo popolo.",
+"cop": "\u0001Anon ’’ 'a peklaoc\u0002",
+"ar": "نحن شعبك.",
+"r": true
+},
+{
+"it": "Noi tua fattura.",
+"cop": "\u0001Anon ’’ 'a pekplacma\u0002",
+"ar": "نحن جُبلتك."
+},
+{
+"it": "Liberaci dai nostri nemici.",
+"cop": "\u0001Na\\men `ebol’’ 'en nenjaji\u0002",
+"ar": "نجنا من أعدائنا.",
+"r": true
+},
+{
+"it": "Liberaci dalla carestia.",
+"cop": "\u0001Na\\men `ebol\\a ouŸ\\bwn\u0002",
+"ar": "نجنا من الغلاء."
+},
+{
+"it": "Noi tuoi servi.",
+"cop": "\u0001Anon ’’ 'a nek`ebiaik\u0002",
+"ar": "نحن عبيدك.",
+"r": true
+},
+{
+"it": "Figlio di Dio sei tu.",
+"cop": "\u0001` Uioc qeoc ` nqok\u0002",
+"ar": "أنتَ إبن الله."
+},
+{
+"it": "Crediamo in te.",
+"cop": "\u0001Anna\\; `erok\u0002",
+"ar": "آمنا بك.",
+"r": true
+},
+{
+"it": "Poiché sei venuto e ci hai salvati.",
+"cop": "\u0001Je (ak`i\u0002/\u0001aktwnk) akcw; `mmon\u0002",
+"ar": "لأنك أتيت وخلصتنا."
+},
+{
+"it": "Visitaci nella tua salvezza.",
+"cop": "\u0001Jempené]ini ’’ 'en pekoujai\u0002",
+"ar": "تعهدنا بخلاصك.",
+"r": true
+},
+{
+"it": "E rimettici i nostri peccati.",
+"cop": "\u0001Ouo\\ xa nennobi nan `ebol\u0002",
+"ar": "وأغفر لنا خطايانا."
+}
+],
+"id": "kerie-leison",
+"corto": "Kerie Leison"
+},
+{
+"tit": "Santo, Santo, Santo",
+"ar_tit": "قدوس قدوس قدوس",
+"pagina": 346,
+"righe": [
+{
+"it": "Santo, Santo, Santo, il Signore degli eserciti.",
+"cop": "`<ouab `,ouab `,ouab P=o=c `mpicabaw;.",
+"ar": "قدوس، قدوس، قدوس، رب الصباؤوت."
+},
+{
+"it": "I cieli e la terra sono pieni della Tua gloria e del Tuo onore.",
+"cop": "`tve nem `pkahi meh ebolqen pekwou nem pektaio.",
+"ar": "السماء والأرض مملوءتان من مجدك وكرامتك."
+},
+{
+"it": "O Dio, Padre Onnipotente, abbi pietà di noi.",
+"cop": "Ele`ycon `ymac `o :eoc `o Patyr `o Pantokratwr.",
+"ar": "ارحمنا يا الله الآب ضابط الكل."
+},
+{
+"it": "O Santa Trinità, abbi pietà di noi.",
+"cop": "pan`agia `triac `ele`ycon `ymac.",
+"ar": "أيها الثالوث القدوس ارحمنا."
+},
+{
+"it": "O Signore Dio degli eserciti, sii con noi, perché non abbiamo altro sostegno all’infuori di te nelle nostre difficoltà e tribolazioni.",
+"cop": "P=o=c V] `nte nijom swpi neman je `mmon `ntan `nouboy;oc qen nen `;li'ic nem `nhojhej ebyl erok.",
+"ar": "أيها الرب إله القوات كن معنا، لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك."
+},
+{
+"it": "O Dio assolvi, perdona e rimetti a noi le nostre trasgressioni: Quelle che abbiamo commesso con volontà e quelle che abbiamo commesso senza volontà. Quelle che abbiamo commesso con coscienza e quelle che abbiamo commesso senza coscienza. Quelle apparenti e quelle nascoste.",
+"cop": "Bwl ebol ,w ebol aricun,wrin nan V] `nnenparaptwma nyetanaitou qen penouws nem nyetanaitou qen penouws an nyetanaitou qen ouemi nem nyetanaitou qen oumetatemi nyethyp nem nye;ouwnh ebol.",
+"ar": "حل واغفر واصفح لنا يا الله عن سيئاتنا، التي صنعناها بإرادتنا والتي صنعناها بغير إرادتنا، التي فعلناها بمعرفة والتي فعلناها بغير معرفة، الخفية والظاهرة."
+},
+{
+"it": "O Signore perdonaci per il Tuo Santo Nome che è stato invocato su di noi.",
+"cop": "P=o=c ,au nan ebol e;be pekran =e=;u etaumou] `mmof `e`hryi.",
+"ar": "يا رب اغفرها لنا، من أجل اسمك القدوس الذي دعي علينا."
+},
+{
+"it": "Possa avvenire secondo la Tua misericordia, O Signore, e non secondo i nostri peccati.",
+"cop": "Kata to `eleoc cou Kurie@ ke my kata tac `amartiac `ymwn.",
+"ar": "كرحمتك يا رب وليس كخطايانا."
+},
+{
+"it": "Rendici degni di pregare con gratitudine dicendo:",
+"cop": "`Ariten `n`m`psa `njoc qen ouse`phmot.",
+"ar": "اللهم اجعلنا مستحقين أن نقول بشكر:"
+},
+{
+"it": "Padre nostro, che sei nei cieli.",
+"cop": "Je Peniwt et qen nivyou`i.",
+"ar": "أبانا الذي في السموات."
+},
+{
+"it": "Sia santificato il Tuo nome.",
+"cop": "mareftoubo `nje pekran.",
+"ar": "ليتقدس اسمك."
+},
+{
+"it": "Venga il Tuo regno.",
+"cop": "Marec`i `nje tekmetouro.",
+"ar": "ليأت ملكوتك."
+},
+{
+"it": "Sia fatta la Tua volontà.",
+"cop": "Peteh nak marefswpi.",
+"ar": "لتكن مشيئتك."
+},
+{
+"it": "Come in cielo così in terra.",
+"cop": "`m`vry] qen `tve nem hijen pikahi.",
+"ar": "كما في السماء كذلك على الأرض."
+},
+{
+"it": "Dacci oggi il nostro pane quotidiano.",
+"cop": "Penwik `nte rac] myif nan `mvoou.",
+"ar": "خبزنا الذي للغد أعطنا اليوم."
+},
+{
+"it": "E rimetti a noi i nostri debiti, come noi li rimettiamo ai nostri debitori.",
+"cop": "Ouoh ,a nyet`eron nan `ebol@ `m`vry] hwn `nten,w `ebol `nny`ete ouon `ntan `erwou.",
+"ar": "وأغفر لنا ذنوبنا كما نغفر نحن أيضا للمذنبين إلينا."
+},
+{
+"it": "E non ci indurre in tentazione.",
+"cop": "Ouoh `mperenten `eqoun `epiracmoc.",
+"ar": "ولا تدخلنا في تجربة."
+},
+{
+"it": "Ma liberaci dal male.",
+"cop": "alla nahmen `ebol ha pipethwou.",
+"ar": "لكن نجنا من الشرير."
+},
+{
+"it": "Nel nome di Gesù Cristo, nostro Signore, poiché Tuoi sono il regno, la potenza e la gloria, ora e sempre.",
+"cop": "Qen Pi`,rictoc Iycouc Pen[oic@ je ;wk te ]metouro nem ]jom nem pi`wou sa `eneh.",
+"ar": "بالمسيح يسوع ربنا لأن لك الملك والقوة والمجد إلى الأبد."
+},
+{
+"it": "Amen.",
+"cop": "`Amyn.",
+"ar": "آمين."
+}
+],
+"id": "santo-santo-santo",
+"corto": "Santo, Santo, Santo"
+}
+]
+}

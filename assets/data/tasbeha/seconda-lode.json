@@ -1,0 +1,172 @@
+{
+"id": "seconda-lode",
+"tit": "Seconda Lode",
+"ar_tit": "الهوس الثانى",
+"gruppo": "Le lodi",
+"pagina": 39,
+"voci": [
+{
+"tit": "Seconda lode",
+"ar_tit": "الهوس الثانى",
+"pagina": 39,
+"righe": [
+{
+"it": "Celebrate il Signore, perché è buono. Alleluia, Poiché per sempre è la Sua misericordia.",
+"cop": "Ouwnh `ebol `m`P[oic je ou`,ryctoc ou`aga;oc pe@ allylouia je pefnai sop sa `eneh.",
+"ar": "أشكروا الرب لأنه صالح وخير. الليلويا . لأن إلى الأبد رحمته."
+},
+{
+"it": "Celebrate il Dio degli déi. Alleluia, Poiché per sempre è la Sua misericordia.",
+"cop": "Ouwnh `ebol `m`Vnou] `nte ninou]@ allylouia je pefnai sop sa `eneh.",
+"ar": "أشكروا إله الآلهة. الليلويا. لأن إلى الأبد رحمته.",
+"r": true
+},
+{
+"it": "Celebrate il Signore dei Signori. Alleluia, Poiché per sempre è la Sua misericordia.",
+"cop": "Ouwnh `ebol `m`P[oic `nte ni[oic@ allylouia je pefnai sop sa `eneh.",
+"ar": "أشكروا رب الأرباب. الليلويا . لأن إلى الأبد رحمته."
+},
+{
+"it": "Egli solo ha fatto grandi meraviglie. Alleluia, Poiché per sempre è la Sua misericordia.",
+"cop": "Vyet`iri `nhannis] `n`svyri `mmauatf@ allylouia je pefnai sop sa `eneh.",
+"ar": "الصانع العجائب العظام وحده. الليلويا . لأن إلى الأبد رحمته.",
+"r": true
+},
+{
+"it": "Ha fatto i cieli con sapienza. Alleluia, Poiché ….",
+"cop": "Vy`etaf;amio `nnivyou`i qen ouka]@ allylouia je ...",
+"ar": "الذى خلق السموات بفهمٍ. الليلويا. لأن ..."
+},
+{
+"it": "Ha fissato la terra sulle acque. Alleluia, Poiché ….",
+"cop": "Vy`etaftajro `mpikahi hijen nimwou@ allylouia je ...",
+"ar": "الذى ثبت الأرض على المياه. الليلويا. لأن ...",
+"r": true
+},
+{
+"it": "Ha fatto i grandi luminari. Alleluia, Poiché ….",
+"cop": "Vy`etaf;amio `nhannis] `nreferouwini `mmauatf@ allylouia je ...",
+"ar": "الذى خلق نيّرين عظيمين وحده. الليلويا. لأن ..."
+},
+{
+"it": "Il sole per il governo del giorno. Alleluia, Poiché ….",
+"cop": "`Vry `eouersisi `nte pi`ehoou@ allylouia je...",
+"ar": "الشمس لحكم النهار. الليلويا. لأن ...",
+"r": true
+},
+{
+"it": "La luna con le stelle per il governo della notte. Alleluia,",
+"cop": "Piioh nem niciou euexoucia `nte pi`ejwrh@ allylouia je...",
+"ar": "القمر والنجوم لحكم الليل. الليلويا. لأن ..."
+},
+{
+"it": "Colpì l’Egitto nei suoi primogeniti. Alleluia, Poiché",
+"cop": "Vy`etafsari `ena <ymi nem nousamici@ allylouia je pefnai sop sa `eneh...",
+"ar": "الذى ضرب المصريين مع أبكارهم. الليلويا. لأن ...",
+"r": true
+},
+{
+"it": "Fece uscire Israele di mezzo a loro. Alleluia, Poiché ….",
+"cop": "Ouoh af`ini `mPicrayl `ebol qen toumy]@allylouia je...",
+"ar": "وأخرج اسرائيل من وسطهم. الليلويا ...."
+},
+{
+"it": "Con mano forte e braccio disteso. Alleluia, Poiché ….",
+"cop": "Qen oujij ec`amahi nem ouswbs ef[oci@ allylouia je...",
+"ar": "بيدٍ عزيزة وذراعٍ عالية. الليلويا. لأن ...",
+"r": true
+},
+{
+"it": "Divise il Mar Rosso in parti. Alleluia,\nPoiché ….",
+"cop": "Vy`etafvwrj `m`viom `nsari qen hanvwrj@allylouia je...",
+"ar": "الذى شق البحر الأحمر إلى أقسام. الليلويا ...."
+},
+{
+"it": "Fece passare Israele nel mezzo. Alleluia, Poiché ….",
+"cop": "Ouoh af`ini `mPicrayl `emyr qen tefmy]@allylouia je...",
+"ar": "وأجاز اسرائيل فى وسطه. الليلويا.\nلأن ...",
+"r": true
+},
+{
+"it": "Travolse il Faraone e il suo esercito nel Mar Rosso. Alleluia,\nPoiché ….",
+"cop": "Ouoh afborber `mvara`w nem tefjom tyrc `e`viom `nsari@ allylouia je...",
+"ar": "وطرح فرعون وكل قوته فى البحر الأحمر. الليلويا.\nلأن ..."
+},
+{
+"it": "Fece camminare il Suo popolo nel deserto. Alleluia, Poiché …",
+"cop": "Vy`etaf`ini `mpeflaoc `ebol `n`hryi hi `psafe@allylouia je...",
+"ar": "الذى أخرج شعبه إلى البرية. الليلويا. لأن ..",
+"r": true
+},
+{
+"it": "Fece scaturire acqua dalla rupe. Alleluia, Poiché ….",
+"cop": "Vy`etaf`ini `noumwou `ebol qen oupetra `nkoh `nswt@ allylouia je...",
+"ar": "الذى أخرج ماء من صخرة صمّاء. الليلويا..."
+},
+{
+"it": "Colpì grandi re. Alleluia, Poiché per sempre ….",
+"cop": "Vy`etafsari `nhannis] `nourwou@ allylouia je...",
+"ar": "الذى ضرب ملوكا ً عظماء. الليلويا. لأن ...",
+"r": true
+},
+{
+"it": "Uccise re potenti. Alleluia, Poiché per sempre ….",
+"cop": "Ouoh afqwteb `nhanourwou euoi `n`svyri@allylouia je...",
+"ar": "وقتل ملوكا ً عجيبين. الليلويا. لأن ..."
+},
+{
+"it": "Seon, Re degli Amorrei. Alleluia, Poiché ….",
+"cop": "Cywn `pouro `nte Ni`amorreoc@allylouia je...",
+"ar": "سيحون ملك الأموريين. الليلويا. لأن ...",
+"r": true
+},
+{
+"it": "Og, Re di Basan. Alleluia, Poiché per sempre ….",
+"cop": "Nem Wg `pouro `nte `;Bacan@ allylouia je...",
+"ar": "وعوج ملك باشان. الليلويا. لأن ..."
+},
+{
+"it": "Diede la loro terra in eredità. Alleluia, Poiché ….",
+"cop": "Af] `mpoukahi eu`klyronomia@ allylouia je...",
+"ar": "أعطى أرضهم ميراثا ً. الليلويا. لأن ...",
+"r": true
+},
+{
+"it": "In eredità ad Israele Suo servo. Alleluia, Poiché ….",
+"cop": "Eu`klyronomia `mpefbwk Picrayl@allylouia je...",
+"ar": "ميراثا ً لعبده اسرائيل. الليلويا. لأن ..."
+},
+{
+"it": "Quando eravamo umiliati si ricordò di noi. Alleluia, Poiché",
+"cop": "`N`hryi qen pen;ebio aferpenmeu`i `nje `P[oic@ allylouia je...",
+"ar": "فى تواضعنا ذَكَرَنا الرب. الليلويا. لأن ...",
+"r": true
+},
+{
+"it": "Ci liberò dai nostri nemici. Alleluia, Poiché per sempre ..",
+"cop": "Ouoh afcotten `ebol qen nenjij `nte nenjaji@ allylouia je...",
+"ar": "وخلصنا من أيدى أعدائنا. الليلويا. لأن .."
+},
+{
+"it": "Egli dà il cibo ad ogni vivente. Alleluia, Poiché per sempre ..",
+"cop": "Vyet] `qre `ncarx niben etonq@allylouia je...",
+"ar": "الذى يعطى طعاما ً لكل جسد حى. الليلويا ...",
+"r": true
+},
+{
+"it": "Celebrate il Dio dei cieli. Alleluia, Poiché per sempre ..",
+"cop": "Ouwnh `ebol `m`Vnou]`nte `tve@allylouia je...",
+"ar": "احمدوا إله السماء. الليلويا. لأن ..."
+},
+{
+"it": "Celebrate il Signore dei signori perché è buono. Alleluia, Poiché per sempre ..",
+"cop": "Ouwnh `ebol `m`P[oic `nte ni[oic je ou`,ryctoc ou`aga;oc pe@ allylouia je pefnai sop sa `eneh.",
+"ar": "احمدوا رب الأرباب لأنه طيب وصالح الليلويا لأن إلى الأبد رحمته .",
+"r": true
+}
+],
+"id": "seconda-lode",
+"corto": "Seconda lode"
+}
+]
+}

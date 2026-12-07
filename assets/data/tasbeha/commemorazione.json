@@ -1,0 +1,430 @@
+{
+"id": "commemorazione",
+"tit": "Commemorazione dei santi",
+"ar_tit": "مجمع القديسين",
+"gruppo": "Le lodi",
+"pagina": 80,
+"voci": [
+{
+"tit": "Commemorazione dei santi",
+"ar_tit": "",
+"pagina": 80,
+"righe": [
+{
+"it": "Intercedi per noi, O nostra Signora, O Madre di Dio, Maria Madre del nostro salvatore. Affinché rimetta i nostri peccati.",
+"cop": "Ari`precbeuin `e`hryi `ejwn@ `w ten[oic `nnyb tyren };e`otokoc@ Maria `:mau `mPencwtyr@ `ntef,a nennobi nan `ebol.",
+"ar": "إشفعي فينا يا سيدتنا كلنا السيدة والدة الإله مريم أم مخلصنا. ليغفر لنا خطايانا."
+},
+{
+"it": "Intercedete per noi, O Santi Arcangeli, Michele e Gabriele. Affinché …",
+"cop": "`Ari`precbeuin `e`hryi `ejwn@ `w niar,yaggeloc e;ouab@ Mi,ayl nem Gabriyl@ `ntef,a nennobi nan `ebol.",
+"ar": "إشفعا فينا يارئيسى الملائكة الطاهرين ميخائيل وغبريال. ليغفر لنا خطايانا",
+"r": true
+},
+{
+"it": "Intercedete per noi, O Santi Arcangeli, Raffaele e Suriele. Affinché …",
+"cop": "`Ari`precbeuin `e`hryi `ejwn@ `w niar,yaggeloc e;ouab@ Ravayl nem Couriyl@ `ntef,a nennobi nan `ebol.",
+"ar": "أشفعا... يارئيسى الملائكة الطاهرين رافائيل وسوريال ليغفر..."
+},
+{
+"it": "Intercedete per noi, O Santi Arcangeli, Sadachiele Saratiele e Ananiele. Affinché….",
+"cop": "`Ari`precbeuin `e`hryi `ejwn@ `w niar,yaggeloc e;ouab@ Cedakiyl Cara;iyl nem `Ananiyl@ `ntef,a nennobi nan `ebol.",
+"ar": "إشفعوا .. يارؤساء الملائكة الأطهار سداكيال وسراتيال وأنانيال ليغفر...",
+"r": true
+},
+{
+"it": "Intercedete per noi, O Troni Dominazioni e Potestà, O Cherubini e Serafini. Affinché…",
+"cop": "`Ari`precbeuin `e`hryi `ejwn@ ni`;ronoc nimet[oic nijom@ Ni,eroubim nem Niceravim@ `ntef,a nennobi nan `ebol.",
+"ar": "أشفعى .. أيتها الكراسى والأرباب والقوات والشيروبيم والسيرافيم ليغفر..."
+},
+{
+"it": "Intercedete per noi, O Quattro Animali Incorporei, che ardenti di fuoco rendete servizio. Affinché…",
+"cop": "`Ari`precbeuin `e`hryi `ejwn@ pi`ftoou `nzwon `n`acwmatoc@ `nlitourgoc `nsah `n`,rwm@ `ntef,a nennobi nan `ebol.",
+"ar": "أشفعوا. . أيها الأربعة الحيوانات غير المتجسدين الخدام الملتهبين ناراً ليغفر...",
+"r": true
+},
+{
+"it": "Intercedete per noi, O ventiquattro sacerdoti della giustizia. Affinché …",
+"cop": "`Ari`precbeuin `e`hryi `ejwn@ niouyb `nte ]me;myi@ pijout `ftoou `m`precbuteroc@ `ntef,a nennobi nan `ebol.",
+"ar": "اشفعوا .. ياكهنة الحق الأربعة والعشرين قسيساً ليغفر..."
+},
+{
+"it": "Intercedete per noi, O milizie angeliche, ed ordini celesti. Affinché …",
+"cop": "`Ari`precbeuin `e`hryi `ejwn@ ni`c`tratia `naggelikon@ nem nitagma `n`epouranion@ `ntef,a nennobi nan `ebol.",
+"ar": "اشفعوا .. أيها العساكر الملائكية والطغمات السمائية ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O patriarchi, Abramo Isacco e Giacobbe. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ na[oic `nio] `mpatria,yc@ Abraam `Icaak Iakwb@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا من الرب عنا ياسادتى الآباء البطاركة إبراهيم وإسحق ويعقوب ليغفر..."
+},
+{
+"it": "Prega il Signore per noi, O Enoch uomo perfetto, giusto e fedele. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `w pirwmi `ntelioc@ pi`;myi `Enw, pidikeoc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلب من الرب عنا أيها الرجل الكامل البار أخنوخ الصديق ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O Elia tesbite, ed Eliseo suo discepolo. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ Yliac pi;ecbityc@ nem `Eliceoc pefma;ytyc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبا .. ياإيليا التسبيتى وأليشع تلميذه ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O Mosè capo dei profeti, Isaia e Geremia. Affinché….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `w Mw`ucyc piar,y`provytyc@ nem `Yca`yac nem Iermiac@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياموسى رئيس الأنبياء وأشعيا وأرميا ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O Davide il cantore, Ezechiele e Daniele.\nAffinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ Dauid piiero'altic@ nem Iezekiyl nem Daniyl@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلب .. ياداود المرتل وحزقيال ودانيال ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O Gioachim, Anna, Giuseppe l’anziano, Giobbe il giusto, Giuseppe e Nicodemo. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ Iwakim nem Anna nem Iwcyv pi`precbuteroc@ nem pi`;myi Iwb nem Iwcyv nem Nikoudimoc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. يايواقيم وحنه ويوسف الشيخ والصديق ايوب ويوسف ونيقوديموس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, Melchisedech, Aronne, Zaccaria e Simone. Affinché ...",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ Mel,icedek nem `A`arwn@ nem Za,ariac nem Cumewn@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياملشيصادق وهرون وزكريا وسمعان ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O cori dei profeti, dei giusti e dei fedeli. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ ni,oroc `nte ni`provytyc@ nem ni`;myi nem nidikeoc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياصفوف الأنبياء والأبرار والصديقين ليغفر...",
+"r": true
+},
+{
+"it": "Intercedi per noi, O precursore battezzante, Giovanni Battista. Affinché ….",
+"cop": "`Ari`precbeuin `e`hryi `ejwn@ `w pi`prodromoc `mbaptictyc@ Iwannyc piref]wmc@ `ntef,a nennobi nan `ebol.",
+"ar": "إشفع .. أيها السابق الصابغ يوحنا المعمدان ليغفر..."
+},
+{
+"it": "Intercedete per noi, O centoquarantaquattromila, con il vergine evangelista. Affinché ….",
+"cop": "`Ari`precbeuin `e`hryi `ejwn@ `w pise `hme `ftoou `nso@ nem pipar;enoc `neuaggelictyc@ `ntef,a nennobi nan `ebol.",
+"ar": "إشفعوا .. أيها المئة والأربعة والأربعين ألفاً والبتول الانجيلى ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O padri apostoli, e gli altri discepoli.\nAffinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `w na[oic `nio] `n`apoctoloc@ nem `pcepi `nte nima;ytyc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياسادتى الآباء الرسل وبقية التلاميذ ليغفر..."
+},
+{
+"it": "Prega il Signore per noi, O benedetto arcidiacono, Stefano primo martire. Affinché",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ piar,ydiakwn et`cmarwout@ `Ctevanoc pisorp `mmarturoc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلب .. يارئس الشمامسة المبارك استفانوس الشهيد الأول ليغفر...",
+"r": true
+},
+{
+"it": "Prega il Signore per noi, O contemplatore di Dio, Marco Apostolo ed Evangelista. Affinché",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ pi;e`wrimoc `neuaggelictyc@ abba Markoc pi`apoctoloc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلب .. أيها الناظر الإله الإنجيلى مرقس الرسول ليغفر..."
+},
+{
+"it": "Prega il Signore per noi, O martire vittorioso, mio signore re Giorgio. Affinché….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ pia;lovoroc `mmarturoc@ pa[oic `pouro Gewrgioc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلب .. أيها الشهيد المجاهِد سيدى الملك جيؤرجيوس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, Teodoro, Teodoro, Leonzio e Panicaro. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ :e`wdoroc nem :e`wdoroc@ nem Leontioc nem Panikaroc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياتيؤدوروس وتيؤدوروس ولاونديوس وبانيكاروس ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, Mercurio il filopatore, Aba Mina, Aba Vittorio. Affinché….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ Vilopatyr Merkourioc@ nem `apa Myna nem `apa Biktwr@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. يافيلوباتير مرقوريوس وأبا مينا وأبا بقطر ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O mio signore Claudio, Teodoro, Aba Scheron e Aba Isacco. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ kuri `Klaudioc nem :e`wdoroc@ nem `apa `C,yron nem `apa `Icaak@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياسيدي اقلوديوس وتيؤدوروس وأبا سخيرون وأبا اسحق ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, Basilide, Eusebio, Macario e Filoteo. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ Bacilityc nem Eucebioc@ nem Makarioc nem Vilo;eoc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياواسيليدس وأوسابيوس ومقاريوس وفيلوثاؤس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, Anba Pisura, Aba Pishai, Aba Isi e Tecla sua sorella. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Picoura nem `apa `Pswi@ nem `apa `Yci nem :ekla tefcwni@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياأنبا بسوره وأبا بشاى وأبا ايسى وتكلا اخته ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O martiri lottatori, Giusto, Apali e Teoclia. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ nia;lovoroc `mmarturoc@ Iouctouc nem `Apali nem :eoklia@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. أيها الشهداء المجاهدون يسطس وأبالى وتاوكليا ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, Anba Giacobbe Siro, con i santi Sergio e Vakhos. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Iakwboc pifercic@ nem pi`agioc Cergioc nem Ba,oc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياأنبا يعقوب الفارسي والقديس سرجيوس وواخس ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O martiri lottatori, Cosma, i suoi fratelli e la loro madre. Affinché",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ nia;lovoroc `mmarturoc@ Kocma nem nef`cnyou nem toumau@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. أيها الشهداء المجاهدون قزمان واخوته وأمهم ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, Aba Chiro, suo fratello Giovanni, Barbara Giuliana e Damiana. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `apa Kir nem Iwannyc pefcon@ nem Barbara nem Iouliany nem Dumiany@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. يااباقير ويوحنا أخوه وبرباره ويوليانه ودميانه ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O martiri lottatori, il signore Apatir e sua sorella Irai. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ nia;lovoroc `mmarturoc@ kuri `Apatyr nem `Yra`y tefcwni@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. أيها الشهيدان المجاهدان السيد أبادير وإيرائي أخته ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O martiri lottatori, Giulio e voi che siete con lui. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ nia;lovoroc `mmarturoc@ Ioulioc nem nye;nemaf@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. أيها الشهداء المجاهدون يوليوس ومن معه ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O martiri lottatori, Mari Bahnam e Sara sua sorella. Affinché….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ nia;lovoroc `mmarturoc@ Mari Pahnam nem Carra tefcwni@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. أيها الشهيدان المجاهدان مار بهنام وساره أخته ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, Anba Sarapamon il vescovo, Psate e Galinico. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Carapamwn pi`epickopoc@ nem \"ate nem Gallinikoc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياأنبا سرابامون الأسقف وأبصادى وغلينيكوس ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O martiri lottatori, i quaranta santi di Sebaste. Affinché",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ nia;lovoroc `mmarturoc@ pi`hme e;ouab `nte Cebacte@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. أيها الشهداء المجاهدون الأربعون قديساً بسبسطية ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, Anba Piro, Atom, Giovanni e Simone. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Pirwou nem `A;wm@ nem Iwannyc nem Cumewn@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياأنبا بيروه واتوم ويوحنا وسمعان ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O martiri lottatori, Aba Bishoy e il suo amico Pietro. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ nia;lovoroc `mmarturoc@ `apa Piswi nem pef`svyr Petroc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. أيها الشهيدان المجاهدان أبا بشوى وصديقه بطرس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, Aba Klog sacerdote, Aba Pigol e Aba Caf. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `apa `Kloj pi`precbuteroc@ nem `apa `Pjol nem `apa Kau@ `ntef,a nennobi nan `ebol.",
+"ar": "الطبوا .. ياأبا إكلوج القس وابا بجول وابا كاف ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, Aba Giovanni di Eraclea, il signore Pefamon e Pestauros. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `apa Iwannyc Piremharaklia@ nem kurie Pivamwn nem Pictauroc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياأبا يوحنا الهرقلى والسيد بفام وبسطوروس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, Isidoro, Pantaleo, Sofia, e Eufomia. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `Ycidwroc nem Panteleon@ Covia nem Euvomia@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياايسيذوروس وبندلاون وصوفيا وإفوميه ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, Mio signore Apanob, Tolomeo, Apakragon e Sussenio. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ kuri `Apanoub nem `P;olomeoc@ nem `apa `Kragon nem Coucennioc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياسيدى أبانوب وأبطلماوس وابكراجون وسوسنيوس ليغفر...",
+"r": true
+},
+{
+"it": "Prega il Signore per noi, O grande arciprete, Anba Pietro ultimo martire.\nAffinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `w pinis] `nar,y`ereuc@ abba Petroc ieromarturoc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلب .. يارئيس الكهنة العظيم أنبا بطرس خاتم الشهداء ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O nuovi martiri, Pestauros e Arsanios. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `w niberi `mmarturoc@ Pictauroc nem Arcenioc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبا .. أيها الشهيدان الجديدان بسطوروس وارسانيوس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O Michele l’igumeno, e Michele il monaco. Affinché…",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `w Mi,ayl pihygoumenoc@ nem Mi,ayl pimona,oc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبا .. ياميخائيل القمص وميخائيل الراهب ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O voi tutti martiri, che avete sofferto per Cristo. Affinché…",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ ni,oroc `nte nimarturoc@ `etausep`mkah e;be Pi`,rictoc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياصفوف الشهداء الذين تألموا من أجل المسيح ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O nostri padri Anba Antonio e Anba Paolo, che avete amato i vostri figli. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ na[oic `nio] `mmainousyri@ abba Antwnioc nem abba Paule@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبا .. ياسيدى الأبوين محبى أولادهما أنطونيوس وأنبا بولا ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O tre santi Anba Macario, e i loro figli rivestiti della croce.\nAffinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ pisomt e;ouab abba Makari@ nem nousyri `n`ctaurovoroc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. أيها الثلاثة مقارات القديسون وأولادهم لباس الصليب ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O nostri padri igumeni, Anba Giovanni e Anba Daniele. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ na[oic `nio] `nhygoumenoc@ abba Iwannyc nem abba Daniyl@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبا .. ياسيدى الأبوين القمصين أنبا يوحنا وأنبا دانيال ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O nostri padri Anba Bishoy e Anba Paolo, che avete amato i vostri figli. Affinché….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ na[oic `nio] `mmainousyri@ abba Piswi nem abba Paule@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبا .. ياسيدى الأبوين محبى أولادهما أنبا بيشوي وأنبا بولا ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O nostri santi padri romani, Massimo e Domezio. Affinché….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ nenio] e;ouab `nrwmeoc@ Maximoc nem Dometioc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبا .. ياأبوينا القديسين الروميين مكسيموس ودوماديوس ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O quarantanove anziani, martiri di Scihit. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ pi`hme 'it `mmarturoc@ niqelloi `nte Sihyt@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. أيها التسعة والأربعون شهيداً شيوخ شيهات ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O forte santo Anba Mosè, e Giovanni Kama. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ pijwri e;ouab abba Mwcy@ nem Iwannyc pi,amy@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبا .. أيها القوى القديس أنبا موسي ويحنس كاما ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O Anba Bachum padre del Cenobitismo, e Teodoro suo discepolo. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Paqwm va ]koinwnia@ nem :e`wdoroc pefma;ytyc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبا .. ياأنبا باخوم أبا الشركة وثيؤدورس تلميذه ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O Anba Shenouda archimandrita, e Anba Wisa suo discepolo.\nAffinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Senou] piar,yman`drityc@ nem abba Byca pefma;ytyc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبا .. ياأنبا شنوده رئيس المتوحدين وأنبا ويصا تلميذه ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O Anba Nofer, Anba Karos e nostro padre Pafnuzio. Affinché",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Noufer nem abba Karoc@ nem peniwt Pavnoutioc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. يانبا نفر وأنبا كاروس وأبانا بفنوتيوس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O Anba Samuele confessore, Giusto e Apollo suoi discepoli.\nAffinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Camouyl pi`omologityc@ nem Iouctoc nem `Apollo pefma;ytyc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياانبا صموئيل المعترف ويُسطس وأبوللو تلميذيه ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O Anba Apollo, Anba Apip e nostro padre Anba Pigimi. Affinche...",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba `Apollo nem abba `Apip@ nem peniwt abba Pijimi@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبوا .. ياأنبا ابوللو وأنبا أبيب وأبانا أنبا بيجيمى ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O Anba Efkin, Anba Haron, Aba Hor e Aba Fis. Affinché….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Eukin nem abba `Hron@ nem `apa Hwr nem `apa Vic@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياأنبا افكين وانبا اهرون وأبا هور وأبا فيس ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O Anba Barsoma, Efrem, Giovanni e Simone.\nAffinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Parcwma nem Evrem@ nem Iwannyc nem Cumewn@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا.. ياأنبا برسوما وافريم ويوحنا وسمعان ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O Epifanio, Ammonio, Archillite e Arsanios. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `Epivanoc nem `Amwnioc@ nem Ar,yllityc nem Arcenioc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياأبيفانيوس وأمونيوس وأرشليدس وأرسانيوس ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O nostri padri eremiti, Anba Abramo e Giorgio. Affinché…",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ na[oic `nio] `nackytyc@ abba Abraam nem Gewrgy@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبا .. ياسيدى الأبوين الناسكين أنبا أبرآم وجيؤرجي ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O Atanasio l’apostolo, Severo e Dioscoro.\nAffinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `A;anacioc pi`apoctolikoc@ Ceuyroc nem Diockoroc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. يااثاناسيوس الرسولى وساويرس وديسقورس ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O Basilio, Gregorio e nostro padre Anba Cirillo. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ Bacilioc nem `Grigorioc@ nem peniwt abba Kurilloc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياباسيليوس واغريغوريوس وابانا أنبا كيرلس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O trecentodiciotto Padri del Concilio di Nicea, per la fede. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ pisomt se myt`smyn `etau;wou]@ qen Nike`a e;be pinah]@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. أيها ال٣١٨ الذين اجتمعوا فى نيقيه من أجل الإيمان ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O centocinquanta del concilio di Costantinopoli e duecento di quello di Efeso. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ `w pise tebi `nte Kwctantinoupolic@ nem pi`cnau se `nte `Evecoc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. أيها ال١٥٠ بمدينة القسطنطينية وال المائتين بأفسس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O Anba Hadid, Anba Giovanni, nostro padre il grande Anba Barsoma e Anba Tegi. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Hadid nem abba Iwannyc@ nem peniwt pinis] abba Parcwma nem abba Teji@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياأنبا حديد وأنبا يوحنا وأبانا العظيم أنبا برسوما وأنبا رويس ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O Anba Abramo l’igumeno, e nostro padre Anba Marco. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ abba Abraam pihygoumenoc@ nem peniwt abba Markoc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياأنبا ابرآم القمص وأبانا أنبا مرقس ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O voi tutti rivestiti della croce, perfezionati nei deserti. Affinché .",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ ni,oroc `nte ni`ctaurovoroc@ `etaujwk `ebol hi nisafeu@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. يامصاف لباس الصليب الذين كملوا فى البرارى ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O mio signore re Costantino, e la regina Elena. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ pa[oic `pouro Kwctantinoc@ nem `Ylany ]ourw@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبا .. ياسيدى الملك قسطنطين وهيلانه الملكة ليغفر...",
+"r": true
+},
+{
+"it": "Pregate il Signore per noi, O savie e vergini, spose di Cristo. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ ni`alou `ncabe `mpar;enoc@ niselet `nte Pi`,rictoc@ `ntef,a nennobi nan `ebol.",
+"ar": "أطلبن .. أيتها الفتيات العذاري الحكيمات عرائس المسيح ليغفر..."
+},
+{
+"it": "Pregate il Signore per noi, O santi di questo giorno, ciascuno secondo il proprio nome. Affinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ nye;ouab `nte pai`ehoou@ piouai piouai kata pefran@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلبوا .. ياقديسى هذا اليوم كل واحد باسمه ليغفر...",
+"r": true
+},
+{
+"it": "Parimenti ti esaltiamo, col cantore Davide, tu sei sacerdote in eterno, secondo l’ordine di Melchisedech.",
+"cop": "`W cautwc ten[ici `mmok@ nem pihumnodoc Dauid@ je `n;ok pe piouyb sa `eneh@ kata `ttaxic `mMel,icedek.",
+"ar": "كذلك نعظمك مع المرتل داود قائلين أنت هو الكاهن إلى الأبد على طقس ملشيصاداق."
+},
+{
+"it": "Prega il Signore per noi, O nostro santo padre e patriarca, Anba (...) arciprete.\nAffinché ….",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ peniwt e;ouab `mpatriar,yc@ papa abba (...) piar,y`ereuc@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلب .. ياأبانا القديس البطريرك أنبا (...) رئيس الكهنة ليغفر...",
+"r": true
+},
+{
+"it": "Prega il Signore per noi, O nostro santo padre, Anba (...) vescovo. Affinché …",
+"cop": "Twbh `m`P[oic `e`hryi `ejwn@ peniwt e;ouab `ndikeoc@ abba (...) pi`epickopoc (`mmytropolityc)@ `ntef,a nennobi nan `ebol.",
+"ar": "اطلب .. ياأبانا القديس الصديق أنبا (...) الأسقف ليغفر..."
+}
+],
+"id": "commemorazione-dei-santi",
+"corto": "Commemorazione dei santi"
+}
+]
+}

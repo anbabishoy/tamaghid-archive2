@@ -1,0 +1,50 @@
+[
+ {
+  "id": "alba",
+  "ora": "Preghiera dell'alba",
+  "ar_ora": "صلاة باكر",
+  "quando": "Prima ora · all'alba"
+ },
+ {
+  "id": "terza",
+  "ora": "Terza ora",
+  "ar_ora": "صلاة الساعة الثالثة",
+  "quando": "9 del mattino"
+ },
+ {
+  "id": "sesta",
+  "ora": "Sesta ora",
+  "ar_ora": "صلاة الساعة السادسة",
+  "quando": "Mezzogiorno"
+ },
+ {
+  "id": "nona",
+  "ora": "Nona ora",
+  "ar_ora": "صلاة الساعة التاسعة",
+  "quando": "3 del pomeriggio"
+ },
+ {
+  "id": "undicesima",
+  "ora": "Undicesima ora (tramonto)",
+  "ar_ora": "صلاة الغروب",
+  "quando": "Al tramonto"
+ },
+ {
+  "id": "dodicesima",
+  "ora": "Dodicesima ora (prima di dormire)",
+  "ar_ora": "صلاة النوم",
+  "quando": "Prima di dormire"
+ },
+ {
+  "id": "veglia",
+  "ora": "Preghiera del velo",
+  "ar_ora": "صلاة الستار",
+  "quando": "Il velo, per i monaci"
+ },
+ {
+  "id": "mezzanotte",
+  "ora": "Preghiera di mezzanotte",
+  "ar_ora": "صلاة نصف الليل",
+  "quando": "Tre servizi notturni"
+ }
+]

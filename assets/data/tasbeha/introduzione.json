@@ -1,0 +1,161 @@
+{
+"id": "introduzione",
+"tit": "Introduzione della Lode di mezzanotte",
+"ar_tit": "مقدمة تسبحة نصف الليل",
+"gruppo": "Le lodi",
+"pagina": 3,
+"voci": [
+{
+"tit": "Introduzione della lode di mezzanotte",
+"ar_tit": "مقدمة تسبحة نصف الليل (لحن تين ثينو)",
+"pagina": 3,
+"righe": [
+{
+"it": "Alzatevi in alto o figli della luce per lodare il Signore delle forze.",
+"cop": "Ten;ynou `e`pswi nisyri `nte piouwini@ `ntenhwc `e`P[oic `nte nijom.",
+"ar": "قوموا يا بنى النور لنسبح رب القوات."
+},
+{
+"it": "Affinché Egli ci accordi la salvezza delle nostre anime.",
+"cop": "Hopwc `ntefer`hmot nan `m`pcw] `nte nen'u,y.",
+"ar": "لكى ينعم لنا بخلاص نفوسنا.",
+"r": true
+},
+{
+"it": "Mentre noi stiamo in piedi in Tua presenza corporalmente.",
+"cop": "Qen `pjin`;ren`ohi `eraten `mpek`m;o cwmatikwc.",
+"ar": "عندما نقف أمامك جسدياً."
+},
+{
+"it": "Togli dal nostro spirito il sonno della negligenza.",
+"cop": "`Aliou`i `ebol hiten pennouc `mpihunim `nte ]ebsi.",
+"ar": "إنزع عن عقولنا نوم الغفلة.",
+"r": true
+},
+{
+"it": "Dacci o Signore l’attenzione affinché possiamo capire come stare in Tua presenza nel momento della preghiera.",
+"cop": "Moi nan `P[oic `noumetrefernumvin@ hopwc `ntenka] `nten`ohi `eraten `mpek`m;o `m`vnau `nte ]`proceu,y.",
+"ar": "أعطنا يا رب يقظة لكى نفهم أن نقف أمامك وقت الصلاة."
+},
+{
+"it": "Ed innalzare verso di te la giusta glorificazione ed ottenere la remissione dei nostri numerosi peccati. Gloria a Te, o amante dell’umanità.",
+"cop": "Ouoh `ntenouwrp nak `e`pswi `n]doxologia `eter`prepi@ ouoh `ntensasni `e`p,w `ebol `nte nennobi etos. Doxa ci Vilan`;rwpe.",
+"ar": "ونرسل لك إلى فوق التمجيد اللائق ونفوز بغفران خطايانا الكثيرة. المجد لك يا محب البشر.",
+"r": true
+},
+{
+"it": "Suvvia benedite il Signore o servi del Signore. Gloria a Te, o amante dell’umanità.",
+"cop": "Hyppe de `cmou `e`P[oic ni`ebiaik `nte `P[oic. Doxa ci Vilan`;rwpe.",
+"ar": "ها باركوا الرب يا عبيد الرب. المجد لك يا محب البشر."
+},
+{
+"it": "O voi che state nella casa del Signore, nell’abitazione del nostro Dio. Gloria a Te, …..",
+"cop": "Nyet`ohi `eratou qen `pyi `m`P[oic@ qen niaulyou `nte `pyi `mPennou]. Doxa ci Vilan`;rwpe.",
+"ar": "القائمين فى بيت الرب فى ديار بيت إلهنا. المجد لك يا محب البشر.",
+"r": true
+},
+{
+"it": "Nella notte alzate le vostre mani in alto, o santi, e benedite il Signore. Gloria ….",
+"cop": "``N`hryi qen ni`ejwrh fai `nnetenjij `e`pswi nye;ouab `cmou `e`P[oic. Doxa ci Vilan`;rwpe.",
+"ar": "بالليالى إرفعوا أيديكم إلى فوق أيها القديسون باركوا الرب. المجد...."
+},
+{
+"it": "Ti benedirà da Sion il Signore che ha creato il cielo e la terra. Gloria a Te, …...",
+"cop": "`P[oic ef`e`cmou `erok `ebol qen Ciwn@ vy`etaf;amio `n`tve nem `pkahi. Doxa ci Vilan`;rwpe.",
+"ar": "يباركك الرب من صهيون الذى خلق السماء والأرض. المجد....",
+"r": true
+},
+{
+"it": "Si avvicini la mia preghiera al Tuo cospetto, o Signore istruiscimi secondo la tua parola. Gloria a Te, o amante …...",
+"cop": "Mare pa]ho qwnt `mpek`m;o `P[oic@ maka] nyi kata pekcaji. Doxa ci Vilan`;rwpe.",
+"ar": "فلتدنُ وسيلتى قدامك يا رب كقولك فهمنى. المجد لك يا محب البشر."
+},
+{
+"it": "Giunga a Te la mia supplica, secondo la tua parola vivificami. Gloria a Te, ……",
+"cop": "Ef`e`i `eqoun `mpek`m;o `nje paaxiwma@ kata pekcaji matanqoi. Doxa ci Vilan`;rwpe.",
+"ar": "ليدخل إبتهالى أمامك ككلمتك أحينى. المجد لك يا محب البشر.",
+"r": true
+},
+{
+"it": "Le mie labbra faranno zampillare una benedizione se mi insegni la Tua verità. Gloria....",
+"cop": "Ere na`cvotou bebi `nou`cmou@ `eswp aksan`tcaboi `enekme;myi. Doxa ci Vilan`;rwpe.",
+"ar": "تفيض شفتاى السُبحَ إذا ما علمتنى حقوقك. المجد لك يا محب ..."
+},
+{
+"it": "La mia lingua risponderà secondo le Tue parole, invero i Tuoi comandamenti sono giusti. Gloria a Te, o amante ....",
+"cop": "Palac ef`eerou`w qen nekcaji je nekentoly tyrou hanme;myi ne.Doxa ci Vilan`;rwpe.",
+"ar": "لسانى يجيب بأقوالك لأن جميع وصاياك هى حق. المجد لك يا محب البشر.",
+"r": true
+},
+{
+"it": "Sarà la Tua mano a liberarmi poiché ho desiderato i tuoi comandamenti. Gloria a Te, ….",
+"cop": "Marecswpi `nje tekjij `e`vnahmet je nekentoly aier`epi;umin `erwou.Doxa ci Vilan`;rwpe.",
+"ar": "لتكن يدك لتخلصنى لأنى اشتهيت وصاياك. المجد لك ..."
+},
+{
+"it": "Ho desiderato la Tua salvezza, o Signore, e la tua legge è la mia preghiera.….",
+"cop": "Ai[isswou `mpekoujai `P[oic@ ouoh Peknomoc pe tamelety.Doxa ci Vilan`;rwpe.",
+"ar": "إشتقتُ إلى خلاصك يا رب وناموسك هو تلاوتى. المجد لك ....",
+"r": true
+},
+{
+"it": "Vivrà la mia anima, Ti benedirà e i Tuoi giudizi mi aiuteranno. Gloria a Te, …..",
+"cop": "Ec`ewnq `nje ta'u,y ouoh ec`e`cmou `erok@ ouoh nekhap eu`eerbo`y;in `eroi. Doxa ci Vilan`;rwpe.",
+"ar": "تحيا نفسى وتسبحك وأحكامك تعيننى. المجد لك يا محب البشر."
+},
+{
+"it": "Mi sono perso come il montone che si è smarrito, o Signore cerca il Tuo servo poiché i Tuoi comandamenti non ho dimenticato. Gloria ..",
+"cop": "Aicwrem `m`vry] `nou`ecwou `eaftako@ kw] `nca pekbwk je nekentoly `mpierpouwbs. Doxa ci Vilan`;rwpe.",
+"ar": "ضللتُ مثل الخروف الضال فاطلب عبدك لأنى لوصاياك لم أنسَ. المجد لك يا محب البشر.",
+"r": true
+},
+{
+"it": "Gloria al Padre, al Figlio ed allo Spirito Santo. Gloria a Te, o amante dell’umanità.",
+"cop": "Doxa Patri ke `Uiw ke `Agiw `Pneumati. Doxa ci Vilan`;rwpe.",
+"ar": "المجد للآب والإبن والروح القدس. المجد لك يا محب البشر."
+},
+{
+"it": "Ora e sempre, nei secoli dei secoli. Amen. Gloria a Te, o amante dell’umanità.",
+"cop": "Ke nun ke `a`i ke ic touc `e`wnac twn `e`wnwn `amyn. Doxa ci Vilan`;rwpe.",
+"ar": "الآن وكل أوان وإلى دهر الدهور آمين. المجد لك يا محب البشر.",
+"r": true
+},
+{
+"it": "Gloria al Padre, al Figlio ed allo Spirito Santo. Da ora e nei secoli dei secoli. Amen. Gloria a Te, o amante …",
+"cop": "Pi`wou `m`Viwt nem `Psyri nem Pi`pneuma e;ouab@ icjen ]nou nem sa `eneh `nte ni`eneh tyrou `amyn. Doxa ci Vilan`;rwpe.",
+"ar": "المجد للآب والإبن والروح القدس منذ الآن وإلى أبد الآبدين كلها أمين. المجد لك يا محب البشر."
+},
+{
+"it": "Gloria a Te, o Amante dell’umanità. Gloria alla Vergine ed a tutti i tuoi santi. Gloria a Te, …..",
+"cop": "Pi`wou nak Pimairwmi `n`aga;oc@ pi`wou `nTekmau `mPar;enoc nem nye;ouab tyrou `ntak. Doxa ci Vilan`;rwpe.",
+"ar": "المجد لك يا محب البشر الصالح المجد لأمك العذراء وجميع قديسيك. المجد لك يا محب البشر.",
+"r": true
+},
+{
+"it": "Gloria a Te, o Unigenito. O Santa Trinità, abbi pietà di noi. Gloria a Te, o amante ...",
+"cop": "Doxa ci `omonogenyc@ `agia `Triac `ele`ycon `ymac. Doxa ci Vilan`;rwpe.",
+"ar": "المجدُ لك أيها الوحيد أيها الثالوث القدوس إرحمنا. المجد لك يا محب البشر."
+},
+{
+"it": "O Signore innalzati. Si disperdano tutti i Tuoi nemici. Fuggano dal Tuo cospetto tutti coloro che odiano il Tuo Santo Nome. Gloria a Te, o amante dell’umanità.",
+"cop": "Mareftwnf `nje `Vnou] maroujwr `ebol `nje nefjaji tyrou marouvwt `ebol qa`thy `mpefho `nje ouon niben e;moc] `mpefran e;ouab. Doxa ci Vilan`;rwpe.",
+"ar": "ليقم الله ولتتبدد جميع أعدائه وليهرب من قدام وجهه كل مبغضى إسمه القدوس. المجد لك يا محب البشر.",
+"r": true
+},
+{
+"it": "Il Tuo popolo divenga con benedizione migliaia di migliaia e miriadi di miriadi che fanno volontà.",
+"cop": "Peklaoc de marefswpi qen pi`cmou@ `ehananso `nso nem han`;ba `n`;ba@ eu`iri `mpekouws.",
+"ar": "وأما شعبك فليكن بالبركة ألوف ألوف وربوات ربوات يصنعون إرادتك."
+},
+{
+"it": "O Signore apri le mie labbra e la mia bocca dirà la tua benedizione.",
+"cop": "P[oic ek`e`aouwn `nna`cvotou@ ouoh `ere rwi jw `mpek`cmou.",
+"ar": "يارب افتح شفتى ولينطق فمى بتسبحتك.",
+"r": true
+}
+],
+"id": "introduzione-della-lode-di-mezzanotte",
+"corto": "Introduzione della lode di…"
+}
+]
+}

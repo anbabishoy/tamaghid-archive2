@@ -1,0 +1,545 @@
+{
+"id": "dossologia-adam",
+"tit": "Dossologia Adam",
+"ar_tit": "ذكصولوجية باكر آدام",
+"gruppo": "Dossologia",
+"pagina": 397,
+"voci": [
+{
+"tit": "Dossologia Adam che segue i Salmi della preghiera del mattino, nei giorni della settimana. Ordinata secondo s. Antonio il Grande.",
+"ar_tit": "ذكصولوجية باكر آدام",
+"pagina": 397,
+"righe": [
+{
+"it": "Adoriamo il Padre col Figlio e lo Spirito Santo, ave alla chiesa, casa degli Angeli.",
+"cop": "Tenouwst `m`Viwt nem `Psyri@ nem Pi`penuma e;ouab@ ,ere ]ekklycia@ `pyi `nte niaggeloc.",
+"ar": "نسجد للآب والإبن، والروح القدس، السلام للكنيسة، بيت الملائكة."
+},
+{
+"it": "Ave alla Vergine, che generò il nostro Salvatore, ave a Gabriele che le diede l’annunzio.",
+"cop": "<ere }par;enoc@ `etacmec Pencwtyr@ ,ere Gabriyl@ `etafhisennoufi nac.",
+"ar": "السلام للعذراء، التي ولدت مخلصنا، السلام لغبريال، الذي بشرها.",
+"r": true
+},
+{
+"it": "Ave a Michele, l’arcangelo, ave ai ventiquattro vegliardi.",
+"cop": "<ere Mi,ayl@ piar,yaggeloc@ ,ere pijout `ftoou@ `m`precbuteroc.",
+"ar": "السلام لميخائيل، رئيس الملائكة، السلام للأربعة والعشرين، قسيساً."
+},
+{
+"it": "Ave ai Cherubini, ave ai Serafini, ave a tutte le Schiere celesti.",
+"cop": "<ere Ni,eroubim@ ,ere Niceravim@ ,ere nitagma tyrou@ `n`epouranion.",
+"ar": "السلام للشاروبيم، السلام للسارافيم، السلام لجميع الطغمات، السمائية.",
+"r": true
+},
+{
+"it": "Ave a Giovanni, il grande precursore, ave ai dodici apostoli.",
+"cop": "<ere Iwannyc@ pinis] `m`prodromoc@ ,ere pimyt`cnau@ `n`apoctoloc.",
+"ar": "السلام ليوحنا، السابق العظيم، السلام للإثنى عشر، رسولاً."
+},
+{
+"it": "Ave al nostro padre Marco l’evangelista, disperditore degli idoli.",
+"cop": "<ere peniwt Markoc@ pieuaggelictyc@ pirefjwr `ebol@ `nte ni`idwlon.",
+"ar": "السلام لأبينا مرقس، الإنجيلي، مُبَدِد، الأوثان.",
+"r": true
+},
+{
+"it": "Ave a Stefano, il primo martire, ave a Giorgio, stella del mattino.",
+"cop": "<ere `Ctevanoc@ pisorp `mmarturoc@ ,ere Gewrgioc@ piciou `nte han`atoou`i.",
+"ar": "السلام لإستفانوس، الشهيد الأول، السلام لجرجس، كوكب الصبح."
+},
+{
+"it": "Ave a tutti i cori dei martiri, ave all’Abba Antonio ed ai tre Macario.",
+"cop": "<ere `p,oroc tyrf@ `nte nimarturoc@ ,ere abba Antwni@ nem pisomt Makarioc.",
+"ar": "السلام لجميع صفوف، الشهداء، السلام لأنبا أنطونيوس، والثلاثة المقارات.",
+"r": true
+},
+{
+"it": "Ave a tutti i cori dei crociferi, ave a tutti i santi che piacquero al Signore.",
+"cop": "<ere `p,oroc tyrf@ `nte ni`ctaurovoroc@ ,ere nye;ouab tyrou@ `etafranaf `m`P[oic.",
+"ar": "السلام لجميع صفوف، لُباس الصليب، السلام لجميع القديسين، الذين أرضوا الرب."
+},
+{
+"it": "Per le loro preghiere, o Cristo nostro Re, sii misericordioso con noi nel tuo regno.",
+"cop": "Hiten noueu,y@ Pi`,rictoc Penouro@ `ari ounai neman@ qen tekmetouro.",
+"ar": "أيها المسيح ملكنا، بصلواتهم، إصنع معنا رحمة، في ملكوتك.",
+"r": true
+}
+],
+"id": "dossologia-adam-che-segue-i-salmi-della",
+"corto": "Dossologia Adam che segue…"
+},
+{
+"tit": "Per il nostro Signore Gesù",
+"ar_tit": "لربنا يسوع",
+"pagina": 400,
+"righe": [
+{
+"it": "La vera luce che risplende su ogni uomo è venuta al mondo.",
+"cop": "Piouwini `nta`vmyi@ vyeterouwini@ `erwmi niben@ e;nyou `epikocmoc.",
+"ar": "أيها النور الحقيقي، الذي يضئ، لكل إنسان، آتٍ إلى العالم."
+},
+{
+"it": "Sei venuto nel mondo per il tuo amore per gli uomini, e tutto il creato gioisce per la tua venuta.",
+"cop": "Ak`i `epikocmoc@ hiten tekmetmairwmi@ `a]`ktycic tyrc@ ;elyl qa pekjin`i.",
+"ar": "أتيت إلى العالم، بمحبتك للبشر، وكل الخليقة، تهللت بمجيئك.",
+"r": true
+},
+{
+"it": "Hai salvato Adamo dalla seduzione, hai liberato Eva dai legami della morte.",
+"cop": "Akcw] `n`Adam@ `ebol qen ]`apaty@ aker `Eua `nremhe@ qen ninakhi `nte `vmou.",
+"ar": "خلصَّت آدم، من الغواية، وعتقت حواء، من طلقات الموت."
+},
+{
+"it": "Ci hai dato lo Spirito della Figliolanza, ti lodiamo e ti benediciamo coi tuoi angeli.",
+"cop": "Ak] nan `mPi`pneuma@ `nte ]metsyri@ enhwc en`cmou `erok@ nem nekaggeloc.",
+"ar": "أعطيتنا، روح النبوة، نسبحك ونباركك، مع ملائكتك.",
+"r": true
+},
+{
+"it": "Al giungere della prima ora, o Cristo nostro Dio, vera luce.",
+"cop": "Qen `pjin`;ref`i nan `eqoun@ `nje `vnau `nswrp@ `w Pi`,rictoc Pennou]@ Piouwini `nta`vmyi.",
+"ar": "عندما يدخل، وقت باكر إلينا، أيها المسيح إلهنا، النور الحقيقي."
+},
+{
+"it": "Sorgano in noi le considerazioni della luce, e non ci rivestano le tenebre delle passioni.",
+"cop": "Marousai `nqyten@ `nje nilogicmoc `nte piouwini@ ouoh `mpen`;refhobcten@ `nje `p,aki `nnipa;oc.",
+"ar": "فلتشرق فينا، حواس النور، ولا تغطينا، ظلمة الآلام.",
+"r": true
+},
+{
+"it": "Affinché ti lodiamo intellettualmente con David, gridando verso di te e dicendo:",
+"cop": "Hina `ntenhwc `erok@ `nno`ytoc nem Dauid@ enws oubyk@ ouoh enjw `mmoc.",
+"ar": "لكي نسبحك، عقلياً، مع داود، صارخين، نحوك قائلين."
+},
+{
+"it": "Precedettero i miei occhi la prima ora, nella meditazione di tutte le tue parole.",
+"cop": "Je auersorp `mvoh@ `nje nabal `m`vnau `nswrp@ `eermeletan@ qen nekcaji tyrou.",
+"ar": "\"سبق أن بلغت، عيناي وقت السحر، لأتلو، جميع أقوالك.\"",
+"r": true
+},
+{
+"it": "Ascolta la nostra voce secondo la tua grande misericordia, salvaci, o Signore nostro Dio, secondo la tua pietà.",
+"cop": "Cwtem `eten`cmy@ kata peknis] `nnai@ nahmen `P[oic Pennou]@ kata nekmetsenhyt.",
+"ar": "إسمع صوتنا، كعظيم رحمتك، ونجنا أيها الرب إلهنا، حسب رأفاتك."
+},
+{
+"it": "Iddio provveditore, facitore del bene, buon regolatore dei suoi eletti.",
+"cop": "`Vnou] Pifairwous@ `nreferpe;nanef@ Pireferoikonomin@ `nnefcwtp `nkalwc.",
+"ar": "يا الله المُهْتم، صانع الخيرات، مُدبر مُختاريه، حسناً.",
+"r": true
+},
+{
+"it": "Forte amministratore di coloro che si rifugiano presso di lui e che brama che tutti siano liberi e si salvino.",
+"cop": "Pireferhemi etjor@ `nny`etauvwt harof@ `vref[isswou `nte ouon niben@ nohem `ntououjai.",
+"ar": "المدبر القوي، للملتجئين، المتشوق لخلاص، ونجاة كل أحد."
+},
+{
+"it": "Nella tua bontà ci hai preparato la notte, concedici che in questo giorno siamo senza peccato.",
+"cop": "Qen tekmet`,ryctoc@ akcob] nan `mpi`ejwrh@ `ari`hmot nan `mpai`ehoou@ `enoi `na;nobi.",
+"ar": "بصلاحك هيأت، لنا الليل، أنعم لنا بهذا اليوم، ونحن بغير خطية.",
+"r": true
+},
+{
+"it": "Affinché meritiamo di elevare le nostre mani a te, al tuo cospetto, senza collera né cattivi pensieri.",
+"cop": "E;rener`pem`psa@ `efai `nnenjij `e`pswi@ harok `mpek`m;o@ ,wric jwnt nem mokmek efhwou.",
+"ar": "لنستحق أن نرفع، أيدينا إليك، أمامك بغير غضب، ولا فكر ردئ."
+},
+{
+"it": "In questa mattina raddrizza i nostri sentieri interni e quelli esterni nella gioia della tua protezione.",
+"cop": "Qen taihanatoou`i@ coutwn nenmwit `eqoun@ nem nenmwit `ebol@ qen `pounof `nte tek`ckepy.",
+"ar": "في هذا السحر، سهل طرقنا، الداخلية والخارجية، بسترك المفرح.",
+"r": true
+},
+{
+"it": "Cantiamo dunque la tua giustizia tutti i giorni, e lodiamo la tua forza col profeta David.",
+"cop": "E;renjw `ntekme;myi@ `n`ehoou niben@ `ntenhwc `etekjom@ nem Dauid pi`provytyc.",
+"ar": "لننطق بعدلك، كل يوم، ونمجد قوتك، مع داود النبي."
+},
+{
+"it": "<<Nella tua pace, o Cristo nostro Salvatore, ci siamo addormentati e ci siamo alzati, poiché confidammo in te.",
+"cop": "Je qen tekhiryny@ Pi`,rictoc Pencwtyr@ `anenkot antwoun@ je `anerhelpic `erok.",
+"ar": "قائلين \"بسلامك، أيها المسيح مخلصنا، رقدنا وقمنا، لأننا توكلنا عليك.",
+"r": true
+},
+{
+"it": "Ed ecco quanta è la bellezza e la dolcezza del godere dei fratelli riuniti in un luogo>>.",
+"cop": "Hyppe oupe;nanef@ ie oupetholj `ebyl@ `e`p]ma] `nhan`cnyou@ eusop hi ouma.",
+"ar": "ها ما هو الحسن، وما هو الحلو، إلا إتفاق إخوة، ساكنين معاً.\""
+},
+{
+"it": "Concordi nell’amore vero e evangelico,",
+"cop": "Euercumvwnin@ qen ou`agapy `mmyi@ `neuaggeliky@ kata ni`apoctoloc.",
+"ar": "مُتفقين، بمحبة حقيقية، إنجيلية، كمثل الرسل.",
+"r": true
+},
+{
+"it": "come l’unguento sul Capo di Cristo, che scende sulla barba, fino ai piedi.",
+"cop": "`M`vry] `mpicojen@ `e]`ave `mPi`,rictoc@ efnyou `ejen ]mort@ sa `e`qryi `eni[alauj.",
+"ar": "مثل الطيب، على رأس المسيح، النازل على اللحية، إلى أسفل الرجلين."
+},
+{
+"it": "Ungendo di continuo i vecchi ed i bambini, i giovani ed i servi.",
+"cop": "Ef;whc `mmyni niben@ niqelloi nem ni`alwou`i@ nem niqelsiri@ nem nidiakonictyc.",
+"ar": "يمسح كل يوم، الشيوخ، والصبيان والفتيان، والخدام.",
+"r": true
+},
+{
+"it": "Costoro, ai quali si unisce lo Spirito Santo quale cetra, lodano iddio in ogni tempo.",
+"cop": "Nai `etafhotpou eucop@ `nje Pi`pneuma e;ouab@ `m`vry] `nouku;ara@ eu`cmou `e`Vnou] `ncyou niben.",
+"ar": "هؤلاء الذين، ألَّفهم الروح القدس معاً، مثل قيثارة مُسبحين، الله كل حين."
+},
+{
+"it": "Con salmi e lodi, ed odi spirituali, il giorno e la notte, con un cuore che non tace.",
+"cop": "Qen han'almoc nem hanhwc@ nem hanhwdy `m`pneumatikon@ `mpi`ehoou nem pi`ejwrh@ qen ouhyt `nat,arwf.",
+"ar": "بمزامير وتسابيح، وترانيم روحية، النهار والليل، بقلب لا يفتر.",
+"r": true
+},
+{
+"it": "Tu o Madre della luce, venerata Madre di Dio, hai portato il Verbo incontenibile.",
+"cop": "`N;o `:mau `mPiouwini@ ettaiyout `mMacnou]@ `arefai qa Pilogoc@ Pi`a,writoc.",
+"ar": "أنتِ يا أم النور، المكرمة والدة الإله، حملتِ الكلمة، غير المحوي."
+},
+{
+"it": "Dopo che lo hai generato, hai continuato ad essere Vergine: con lodi e benedizioni ti esaltiamo.",
+"cop": "Menenca `;remacf@ `are`ohi `ereoi `mpar;enoc@ qen hanhwc nem han`cmou@ ten[ici `mmo.",
+"ar": "ومن بعد أن ولدتِه، بقيتِ عذراء، نعظمكِ بتسابيح، وبركات.",
+"r": true
+},
+{
+"it": "Poiché egli nella sua volontà, con la compiacenza del Padre Suo e dello Spirito Santo, venne e ci salvò.",
+"cop": "Je `n;of qen pefouws@ nem `p]ma] `mPefiwt@ nem Pi`pneuma e;ouab@ af`i afcw] `mmon.",
+"ar": "لأنه بإرادته، ومسرة أبيه، والروح القدس، آتى وخلصنا."
+},
+{
+"it": "Ed anche noi ti chiediamo di poter ottenere misericordia per la tua intercessione presso l’amante degli uomini",
+"cop": "`Anon hwn tentwbh@ e;rensasni eunai@ hiten ne`precbia@ `ntotf `mPimairwmi.",
+"ar": "ونحن أيضاً، نطلب أن نفوز، برحمة بشفاعاتك، لدى محب البشر.",
+"r": true
+}
+],
+"id": "per-il-nostro-signore-gesu",
+"corto": "Per il nostro Signore Gesù"
+},
+{
+"tit": "Ancora per la Vergine",
+"ar_tit": "",
+"pagina": 407,
+"righe": [
+{
+"it": "Il profumo eletto della tua Verginità salì al trono del Padre.",
+"cop": "`A pi`c;oinoufi etcwtp@ `nte tepar;enia@ afsenaf `e`pswi@ sa pi`;ronoc `m`Viwt.",
+"ar": "البخور المختار، الذي لبتوليتك، صعد إلى، كرسي الآب."
+},
+{
+"it": "Migliore del profumo dei Cherubini e dei Serafini, o Maria Vergine.",
+"cop": "`Ehote pi`c;oinofi@ `nte Ni,eroubim@ nem Niceravim@ Maria }par;enoc.",
+"ar": "أفضل من بخور، الشاروبيم، والسارافيم، يا مريم العذراء.",
+"r": true
+},
+{
+"it": "Ave al nuovo cielo che il Padre creò, e ne fece un luogo di riposo per il suo Figlio diletto.",
+"cop": "<ere ]ve `mberi@ ;y`eta `Viwt ;amioc@ af,ac `nouma `nemton@ `mPefsyri `mmenrit.",
+"ar": "السلام للسماء الجديدة، التي صنعها الآب، وجعلها موضع راحة، لإبنه الحبيب."
+},
+{
+"it": "Ave al trono reale portato al di sopra dei Cherubini.",
+"cop": "<ere pi`;ronoc@ `mbacilikon@ `mvy`etoufai `mmof@ hijen Ni,eroubim.",
+"ar": "السلام للكرسي، الملوكي، الذي للمحمول، على الشاروبيم.",
+"r": true
+},
+{
+"it": "Ave all’avvocata delle nostre anime: poiché tu in verità sei il vanto della nostra stirpe.",
+"cop": "<ere ]`proctatyc@ `nte nen'u,y@ `n;o gar `aly;wc@ pe `psousou `mpengenoc.",
+"ar": "السلام لشفيعة، نفوسنا، أنت بالحقيقة، فخر جنسنا."
+},
+{
+"it": "Intercedi per noi, o piena di grazia, presso il nostro Salvatore e nostro Signore Gesù Cristo.",
+"cop": "`Ari`precbeuin `ejwn@ `w ;ye;meh `n`hmot@ nahren Pencwtyr@ Pen[oic Iycouc Pi`,rictoc.",
+"ar": "إشفعي فينا، يا ممتلئة نعمة، أمام مخلصنا، ربنا يسوع المسيح.",
+"r": true
+},
+{
+"it": "Affinché rimaniamo saldi nella retta fede e ci dia la grazia della remissione dei nostri peccati.",
+"cop": "Hopwc `nteftajron@ qen pinah] etcoutwn@ ouoh `ntefer`hmot nan@ `mpi,w `ebol `nte nennobi.",
+"ar": "لكي يثبتنا، في الإيمان المستقيم، وينعم لنا، بمغفرة خطايانا."
+},
+{
+"it": "Per l’intercessione della S. Madre di Dio, o Signore concedici la remissione dei nostri peccati.",
+"cop": "Hiten ni`precbia@ `nte };e`otokoc e;ouab Maria@ `P[oic `ari`hmot nan@ `mpi,w `ebol `nte nennobi.",
+"ar": "بشفاعات، والدة الإله القديسة مريم، يا رب إنعم لنا، بمغفرة خطايانا.",
+"r": true
+}
+],
+"id": "ancora-per-la-vergine",
+"corto": "Ancora per la Vergine"
+},
+{
+"tit": "Per gli Angeli",
+"ar_tit": "",
+"pagina": 409,
+"righe": [
+{
+"it": "Migliaia di migliaia, e miriadi di miriadi di arcangeli e angeli santi.",
+"cop": "Hana`nso `nso@ nem han`;ba `n`;ba@ `nar,yaggeloc@ nem aggeloc e;ouab.",
+"ar": "ألوف ألوف، وربوات ربوات، رؤساء ملائكة، وملائكة مُقدسيين."
+},
+{
+"it": "Stanno ritti dinanzi al trono dell’Onnipotente, e gridano dicendo:",
+"cop": "Eu`ohi `eratou@ `mpe`m;o `mpi`;ronoc@ `nte Pipantokratwr@ euws `ebol eujw `mmoc.",
+"ar": "وقوف أمام، كرسي، ضابط الكل، صارخين قائلين:",
+"r": true
+},
+{
+"it": "<<Santo, Santo, Santo in verità, la gloria e l’onore convengono alla Trinità>>.",
+"cop": "Je `,ouab `,ouab@ `,ouab qen oume;myi@ pi`wou nem pitaio@ er`prepi `n}`triac.",
+"ar": "\"قدوس قدوس، قدوس بالحقيقة، المجد والكرامة، يليقان بالثالوث.\""
+},
+{
+"it": "Per l’intercessione di tutti i cori degli Angeli, o Signore concedici la remissione dei nostri peccati.",
+"cop": "Hiten ni`precbia@ `nte `p,oroc tyrf `nte niaggeloc@ `P[oic `ari`hmot nan@ `mpi,w `ebol `nte nennobi.",
+"ar": "بشفاعات، جميع صفوف الملائكة، يا رب إنعم لنا، بمغفرة خطايانا.",
+"r": true
+},
+{
+"it": "Ave all’avvocata delle nostre anime: poiché tu in verità sei il vanto della nostra stirpe.",
+"cop": "<ere ]`proctatyc@ `nte nen'u,y@ `n;o gar `aly;wc@ pe `psousou `mpengenoc.",
+"ar": "السلام لشفيعة، نفوسنا، أنت بالحقيقة، فخر جنسنا."
+},
+{
+"it": "Intercedi per noi, o piena di grazia, presso il nostro Salvatore e nostro Signore Gesù Cristo.",
+"cop": "`Ari`precbeuin `ejwn@ `w ;ye;meh `n`hmot@ nahren Pencwtyr@ Pen[oic Iycouc Pi`,rictoc.",
+"ar": "إشفعي فينا، يا ممتلئة نعمة، أمام مخلصنا، ربنا يسوع المسيح.",
+"r": true
+},
+{
+"it": "Affinché rimaniamo saldi nella retta fede e ci dia la grazia della remissione dei nostri peccati.",
+"cop": "Hopwc `nteftajron@ qen pinah] etcoutwn@ ouoh `ntefer`hmot nan@ `mpi,w `ebol `nte nennobi.",
+"ar": "لكي يثبتنا، في الإيمان المستقيم، وينعم لنا، بمغفرة خطايانا."
+},
+{
+"it": "Per l’intercessione della S. Madre di Dio, o Signore concedici la remissione dei nostri peccati.",
+"cop": "Hiten ni`precbia@ `nte };e`otokoc e;ouab Maria@ `P[oic `ari`hmot nan@ `mpi,w `ebol `nte nennobi.",
+"ar": "بشفاعات، والدة الإله القديسة مريم، يا رب إنعم لنا، بمغفرة خطايانا.",
+"r": true
+}
+],
+"id": "per-gli-angeli",
+"corto": "Per gli Angeli"
+},
+{
+"tit": "Per gli Apostoli",
+"ar_tit": "",
+"pagina": 411,
+"righe": [
+{
+"it": "I nostri padri gli apostoli predicano alle genti il Vangelo di Gesù Cristo.",
+"cop": "Nenio] `n`apoctoloc@ auhiwis qen nie;noc@ qen pieuaggelion@ `nte Iycouc Pi`,rictoc.",
+"ar": "آباؤنا الرسل، بشروا في الأمم، بإنجيل، يسوع المسيح."
+},
+{
+"it": "Il loro grido uscì su tutta la terra, e le loro parole giunsero ai limiti dell’universo.",
+"cop": "`A pou`qrwou senaf@ hijen `pkahi tyrf@ ouoh noucaji auvoh@ sa auryjc `n]oikoumeny.",
+"ar": "خرجت أصواتهم، إلى الأرض كلها، وبلغ كلامهم، إلى أقطار المسكونة.",
+"r": true
+},
+{
+"it": "Per le preghiere dei nostri signori padri gli apostoli, o Signore concedici la remissione dei nostri peccati.",
+"cop": "Hiten nieu,y@ `nte na[oic `nio] `n`apoctoloc@ `P[oic `ari`hmot nan@ `mpi,w `ebol `nte nennobi.",
+"ar": "بصلوات، سادتي الآباء الرسل، يا رب إنعم لنا، بمغفرة خطايانا."
+}
+],
+"id": "per-gli-apostoli",
+"corto": "Per gli Apostoli"
+},
+{
+"tit": "Per i Martiri",
+"ar_tit": "",
+"pagina": 412,
+"righe": [
+{
+"it": "Delle corone immarcescibili furono poste dal Signore su tutti i cori dei martiri.",
+"cop": "Han`,lom `natlwm@ aftyitou `nje `P[oic@ hijen `p,oroc tyrf@ `nte nimarturoc.",
+"ar": "أكاليل غير مضمحلة، جعلها الرب، على جميع، صفوف الشهداء.",
+"r": true
+},
+{
+"it": "Li conservò e li salvò perché si rifugiarono presso di lui e festeggiano con lui nel suo regno.",
+"cop": "Aftoujwou afnahmou@ je auvwt harof@ auersai nemaf@ qen tefmetouro.",
+"ar": "أنقذهم وخلصهم، لأنهم إلتجأوا إليه، وعيدوا معه، في ملكوته."
+},
+{
+"it": "Per le preghiere di tutti i cori dei martiri, o Signore concedici la remissione dei nostri peccati.",
+"cop": "Hiten nieu,y@ `nte `p,oroc tyrf `nte nimarturoc@ `P[oic `ari`hmot nan@ `mpi,w `ebol `nte nennobi.",
+"ar": "بصلوات، جميع صفوف الشهداء، يا رب إنعم لنا، بمغفرة خطايانا.",
+"r": true
+}
+],
+"id": "per-i-martiri",
+"corto": "Per i Martiri"
+},
+{
+"tit": "Per i Santi",
+"ar_tit": "",
+"pagina": 413,
+"righe": [
+{
+"it": "I tuoi Santi ti benedicono, e dicono la gloria del tuo regno.",
+"cop": "Nye;ouab `ntak@ eu`e`cmou `erok@ eu`ecaji `m`p`wou@ `nte tekmetouro.",
+"ar": "قديسوك، يباركونك، وينطقون بمجد، ملكوتك."
+},
+{
+"it": "Il tuo regno, mio Dio, è un regno eterno, e la tua Signoria sino a tutte le ere.",
+"cop": "Tekmetouro Panou]@ oumetouro `n`eneh@ ouoh tekmet[oic@ sa nigene`a tyrou.",
+"ar": "ملكوتك يا إلهي، ملكوت أبدي، وربوبيتك، إلى كل الأجيال.",
+"r": true
+},
+{
+"it": "Per le preghiere di tutti i cori dei crociferi e dei giusti e dei fedeli, o Signore concedici la remissione dei nostri peccati.",
+"cop": "Hiten nieu,y@ `nte `p,oroc tyrf `nte ni`ctaurovoroc@ nem ni`;myi nem nidikeoc@ `P[oic `ari`hmot nan@ `mpi,w `ebol `nte nennobi.",
+"ar": "بصلوات، كافة مصاف لابسي الصليب، والأبرار والصديقين، يا رب إنعم لنا، بمغفرة خطايانا."
+}
+],
+"id": "per-i-santi",
+"corto": "Per i Santi"
+},
+{
+"tit": "Per i Patriarchi ed i Profeti",
+"ar_tit": "",
+"pagina": 414,
+"righe": [
+{
+"it": "Ave ad Elia, profeta casto, ed Eliseo, suo eletto discepolo.",
+"cop": "<ere `Yliac@ picovron `m`provytyc@ nem `Eliceoc@ pefcwtp `mma;ytyc.",
+"ar": "السلام لإيليا، النبي المتعفف، وإليشع، تلميذه المختار.",
+"r": true
+},
+{
+"ar": "المبشر العظيم، في كورة مصر، مرقس الرسول، مدبرها الأول.",
+"cop": "Pinis] `nrefhiwis@ qen ],wra `nte <ymi@ Markoc pi`apoctoloc@ pecsorp `nneferhemi."
+},
+{
+"ar": "أنت هي أم الله، يا مريم العذراء، أُطلبي منه عنا، أن يرحم جنسنا.",
+"r": true,
+"cop": "`N;o pe `:mau `m`Vnou]@ Maria }par;enoc@ twbh `mmof `ejwn@ e;refnai qa pengenoc."
+},
+{
+"it": "Il grande Patriarca, nostro Padre Abba Severo, i cui santi insegnamenti illuminano il nostro intelletto.",
+"cop": "Pinis] `mpatriar,yc@ peniwt abba Ceuyroc@ vy`eta nef`cbwou`i e;ouab@ erouwini `mpennouc.",
+"ar": "البطريرك العظيم، أبونا أنبا ساويرس، الذي أنارت تعاليمه، المقدسة عقولنا."
+},
+{
+"it": "Il nostro padre confessore Abba Dioscoro che combatté per la fede contro gli eretici.",
+"cop": "Peniwt `n`omologityc@ abba Diockoroc@ afmisi `ejen pinah]@ oube niheretikoc.",
+"ar": "أبونا المعترف، أنبا ديسقوروس، حارب عن الإيمان، ضد الهراطقة.",
+"r": true
+},
+{
+"it": "E tutti i nostri padri che piacquero al Signore, ci custodisca la loro santa benedizione.",
+"cop": "Nem nenio] tyrou@ `etauranaf `m`P[oic@ `ere pou`cmou e;ouab@ swpi nan `nourefrwic.",
+"ar": "وكل آبائنا، الذين أرضوا الرب، بركتهم المقدسة، تكون لنا حارساً."
+},
+{
+"it": "Per le loro preghiere, concedici, o Signore, la remissione dei nostri peccati, e salvaci.",
+"cop": "Nem nenio] tyrou@ `etauranaf `m`P[oic@ `ere pou`cmou e;ouab@ swpi nan `nourefrwic.",
+"ar": "وكل آبائنا، الذين أرضوا الرب، بركتهم المقدسة، تكون لنا حارساً."
+},
+{
+"it": "Le tue misericordie : o mio Dio : sono innumerevoli : e grande è la tua pietà.",
+"cop": "Neknai `w Panou]@ hanat[i`ypi `mmwou@ ceos `emasw@ `nje nekmetsenhyt.",
+"ar": "مراحمك يا إلهى : غير محصاة : وكثيرة جداً : هى رآفاتك."
+},
+{
+"it": "Le gocce della pioggia : sono contate presso di te : e la rena del mare : è davanti ai tuoi occhi.",
+"cop": "Niteltili `mmounhwou@ ceyp `ntotk tyrou@ pikesw `nte `viom@ ce,y nahren nekbal.",
+"ar": "قطرات المطر : محصاة عندك جميعها : ورمل البحر : كائن أمام عينك.",
+"r": true
+},
+{
+"it": "Ancor più i peccati : della mia anima : sono manifesti : al tuo cospetto o mio Signore.",
+"cop": "Ie auyr mallon@ ninobi `nte ta'u,y@ nai e;ouwnh `ebol@ `mpek`m;o Pa[oic.",
+"ar": "فكم بالحرى : خطايا نفسى : هذه الظاهرة : أمام ياربى."
+},
+{
+"it": "I peccati da me commessi,: o mio Signore,: non ricordarli : e non pensare alle mie iniquità.",
+"cop": "Ninobi `etaiatou@ Pa[oic `nnekerpoumeu`i@ oude `mper]`h;yk@ `ena`anomia.",
+"ar": "الخطايا التى : صنعتها : ياربى لا تذكرها : ولا تحسب آثامى.",
+"r": true
+},
+{
+"it": "Poiché il pubblicano l’hai scelto,: la meretrice l’hai salvata : e del ladro della tua destra : o mio Signore ti sei ricordato.",
+"cop": "Je pitelwnyc akcotpf@ ]porny akcw] `mmoc@ piconi etcaou`inam@ Pa[oic akerpefmeu`i.",
+"ar": "فإن العشار اخترته : والزانية خلصتها : واللص اليمين : يا سيدى ذكرته."
+},
+{
+"it": "Ed anche me peccatore,: o mio Signore,: istruiscimi : affinchè faccia penitenza.",
+"cop": "`Anok hw Pa[oic@ qa pirefernobi@ ma`tcaboi `nta`iri@ `noumetanoia.",
+"ar": "وأنا أيضاً الخاطئ : يا سيدى : علمنى : أن أصنع توبة.",
+"r": true
+},
+{
+"it": "Poiché tu non vuoi la morte del peccatore, ma bensì che torni a vivere la sua anima.",
+"cop": "Je `,ouws `m`vmou an@ `mpirefernobi@ `m`vry] `nteftac;of@ `ntecwnq `nje tef'u,y.",
+"ar": "لأنك لاتشاء : موت الخاطئ : مثل أن يرجع : وتحيا نفسه."
+},
+{
+"it": "Portaci o Dio : alla tua salvezza,: fa con noi secondo la tua bontà.",
+"cop": "Matac;on `Vnou]@ `eqoun `epekoujai@ `ariou`i neman@ kata tekmet`aga;oc.",
+"ar": "ردنا يا الله : إلى خلاصك : واصنع معنا : كصلاحك.",
+"r": true
+},
+{
+"it": "Poiché tu sei buono : e misericordioso, ci prenda presto : la tua misericordia.",
+"cop": "Je `n;ok ou`aga;oc@ ouoh `nnayt@ maroutahon `n,wlem@ `nje nekmetsenhyt.",
+"ar": "لأنك أنت : صالح ورحوم : فلتدركنا : رأفتك سريعاً."
+},
+{
+"it": "Abbi pietà di noi,: o Signore Iddio nostro salvatore,: e abbi di noi misericordia,: secondo la tua grande misericordia.",
+"cop": "Senhyt qaron tyren@ `P[oic `Vnou] Pencwtyr@ ouoh nai nan@ kata peknis] `nnai.",
+"ar": "ترأف علينا كلنا : أيها الرب الإله : مخلصنا وأرحمنا : كعظيم رحمتك.",
+"r": true
+},
+{
+"it": "Costoro ricordali o nostro Signore il Cristo, sii in mezzo a noi, gridando e dicendo:",
+"cop": "Nai `k`iri `mpoumeu`i@ `w Pennyb Pi`,rictoc@ ek`eswpi qen tenmy]@ ekws `ebol ekjw `mmoc.",
+"ar": "هؤلاء أذكرهم : يا سيدنا المسيح : كن فى وسطنا : صارخاً قائلاً."
+},
+{
+"it": "« La mia pace,: io ve la dò,: la pace del Padre mio : io ve la lascio ».",
+"cop": "Je tahiryny `anok@ ]] `mmoc nwten@ `thiryny `mPaiwt@ ],w `mmoc nemwten.",
+"ar": "سلامى أنا : أعطيكم : سلام أبى: أتركه معكم.",
+"r": true
+},
+{
+"it": "O re della pace, dacci la tua pace, stabilisci in noi la tua pace e rimetti i nostri peccati.",
+"cop": "Pouro `nte ]hiryny @ moi nan `ntekhiryny@ cemni nan `ntekhiryny @ ,a nennobi nan `ebol.",
+"ar": "يا ملك السلام : أعطنا سلامك : قرر لنا سلامك : وأغفر لنا خطايانا."
+},
+{
+"it": "Disperdi i nemici della Chiesa, fortificala perche non vacilli in eterno.",
+"cop": "Jwr `ebol `nnijaji @ `nte }ekklycia @ `aricobt `eroc @ `nneckim sa `eneh.",
+"ar": "فرق أعداء الكنيسة : وحصنها : فلا تتزعزع : إلى الأبد.",
+"r": true
+},
+{
+"it": "L’Emmanuele nostro Dio è ora in mezzo a noi nella gloria del Padre suo con lo Spirito Santo.",
+"cop": "Emmanouyl Pennou] @ qen tenmy] ]nou @ qen `p`wou `nte Pefiwt @ nem Pi`pneuma e;ouab.",
+"ar": "عمانوئيل إلهنا فى وسطنا الآن بمجد أبيه والروح القدس."
+},
+{
+"it": "Benedica noi tutti purifichi i nostri cuori e guarisca le malattie delle nostre anime e dei nostri corpi.",
+"cop": "`Ntef`cmou `eron tyren @ `nteftoubo `nnenhyt @ `nteftal[o `nniswni @ `nte nen'u,y nem nencwma.",
+"ar": "يباركنا كلنا ويطهر قلوبنا ويشفى أمراض نفوسنا وأجسادنا.",
+"r": true
+},
+{
+"it": "Ti adoriamo o Cristo col tuo Padre buono e con lo Spirito Santo perché sei venuto e ci hai salvati.",
+"cop": "Tenouwst `mmok `w Pi`,rictoc @ nem Pekiwt `n`aga;oc @ nem Pi`pneuma e;ouab @ je (aktwnk/ak`i) akcw] `mmon.",
+"ar": "نسجد لك أيها المسيح مع أبيك الصالح والروح القدس لأنك أتيت و خلصتنا."
+}
+],
+"id": "per-i-patriarchi-ed-i-profeti",
+"corto": "Per i Patriarchi ed i…"
+}
+]
+}

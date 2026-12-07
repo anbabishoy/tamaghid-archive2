@@ -1,0 +1,203 @@
+{
+"id": "psali-sabato",
+"tit": "Psali del sabato",
+"ar_tit": "إبصالية السبت",
+"gruppo": "Psali Watos",
+"pagina": 263,
+"voci": [
+{
+"tit": "Psali Batos al Signore Gesù sulla Theotokia del Sabato",
+"ar_tit": "إبصالية السبت (إبصالية واطس لربى يسوع المسيح على ثيؤطوكية يوم السبت)",
+"pagina": 263,
+"righe": [
+{
+"it": "RITORNELLO",
+"ar": "قرار"
+},
+{
+"it": "O mio Signore Gesù Cristo : mio buon salvatore.",
+"cop": "pa=o=c I=y=c P=,=c@ pa=c=w=r `n`aga;oc.",
+"ar": "يا ربى يسوع المسيح : مخلصى الصالح."
+},
+{
+"it": "Dà gioia alle nostre anime : il ricordo del tuo santo nome,",
+"cop": "Af] `m`pounof `nnen`'u,y@ `nje `per`vmeu`i `mpekran =e=;=u.",
+"ar": "أعطى فرحاً لنفوسنا : تذكار إسمك القدوس :"
+},
+{
+"it": "Tutti ti benedicono : quelli del cielo quelli della terra,",
+"cop": "Bon niben ce`cmou `erok@ na nivyou`i nem na `pkahi.",
+"ar": "كل أحد يباركك : السمائيون والأرضيون :"
+},
+{
+"it": "Poiché tu solo sei degno : di benedizione,",
+"cop": "Ge gar `n;ok `mmauatk@ `kem`psa `nten`cmou `erok.",
+"ar": "لأنك أنت وحدك : مستحق أن نباركك :",
+"r": true
+},
+{
+"it": "In verità e in giustizia : sei degno di gloria e onore,",
+"cop": "Dikewc ke `axiwc@ `k`em`psa `mpi`wou nem pitai`o.",
+"ar": "حقاً واستحقاقاً : أنت مستحق المجد والكرامة :",
+"r": true
+},
+{
+"it": "Benediranno il tuo santo nome : tutte le stirpe della terra,",
+"cop": "Eu`e`cmou `epekran `e;ouab@ `nje nivuly tyrou `nte `pkahi.",
+"ar": "تسبح اسمك القدوس : كل قبائل الأرض :"
+},
+{
+"it": "Sei idre d’acqua : le hai mutate in vino eletto,",
+"cop": "Coou (^) `nhudri`a `mmwou@ ak`aitou `nyrp efcwtp.",
+"ar": "ست أجران ماء : حولتها خمراً مختاراً :"
+},
+{
+"it": "Sette volte al giorno : benedirò il tuo santo nome,",
+"cop": "Sasf (=z) `ncop `mpi``ehoou@ ]na`cmou `epekran =e=;=u.",
+"ar": "سبع مرات في اليوم : أبارك اسمك القدوس :",
+"r": true
+},
+{
+"it": "Con la gioia ti benediciamo : noi tutti tuo popolo",
+"cop": "Ydewc ten`cmou `erok@ `anon tyren qa peklaoc.",
+"ar": "بلذة نباركك : نحن كلنا شعبك :",
+"r": true
+},
+{
+"it": "La bellezza del tuo santo nome : è nelle bocche dei tuoi santi,",
+"cop": "`:metcai`e `mpekran =e=;=u@ qen rwou `nny=e=;=u `ntak.",
+"ar": "بهاء اسمك القدوس : في أفواه قديسيك :"
+},
+{
+"it": "Dalla mattina sino alla sera : sempre benedirò il tuo santo nome,",
+"cop": "Icjen swrp sa rouhi `mmyni@ ]na`cmou `epekran =e=;=u.",
+"ar": "من باكر إلى المساء : أبارك اسمك القدوس :"
+},
+{
+"it": "Ad ogni mio respiro : benedirò il tuo santo nome,",
+"cop": "Kata sennifi niben `e]natytou@ ]na`cmou `epekran =e=;=u.",
+"ar": "كل نفس أتنسمه : اسبح اسمك القدوس :",
+"r": true
+},
+{
+"it": "Ogni causa di peccato : gettala via dalle nostre anime,",
+"cop": "Lwiji niben `nte `vnobi@ hitou `ebolqen nen'u,y.",
+"ar": "كل أسباب الخطية : إنزعها من أنفسنا :",
+"r": true
+},
+{
+"it": "Tutti i pensieri dei miei nemici : siano allontanati da me,",
+"cop": "Meu`i niben `nte pijaji@ marououei cabol `mmoi.",
+"ar": "كل أفكار العدو: فلتبعد عنى :"
+},
+{
+"it": "Ogni spirito ti benedica : secondo la parola del profeta,",
+"cop": "Nifi niben ce`cmou `erok@ kata `pcaji `mpi`provytyc.",
+"ar": "كل نسمة تباركك : كقول النبى :"
+},
+{
+"it": "Tu sei al di sopra ogni capo : tu sei il re dei re,",
+"cop": "Xa`pswi gar `nar,y niben@ `n;ok pe `Pouro `nte niourwou.",
+"ar": "أنت فوق كل رئاسة : أنت هو ملك الملوك :",
+"r": true
+},
+{
+"it": "Gloria a te e al tuo padre : ed allo spirito santo,",
+"cop": "Ou`wou nak nem Pekiwt@ nem pi`Pneuma `e;ouab.",
+"ar": "لك المجد مع أبيك : والروح القدس :",
+"r": true
+},
+{
+"it": "Il tuo nome è dolce e benedetto : nelle bocche dei tuoi santi,",
+"cop": "Pekran holj ouoh `f`cmarwout@ qen rwou `nny=e=;=u `ntak.",
+"ar": "اسمك حلو ومبارك : في أفواه قديسيك :"
+},
+{
+"it": "La mia bocca invero ti benedice : e la mia lingua ti dà gloria,",
+"cop": "Rwi gar na`cmou `erok@ ouoh palac na]`wou nak.",
+"ar": "فمى يسبحك : ولساني يمجدك :"
+},
+{
+"it": "Si, veramente ti benediciamo : si, veramente ti glorifichiamo,",
+"cop": "Ce ontwc ten`cmou `erok@ ce ontwc ten]`wou nak.",
+"ar": "نعم حقاً نسبحك : نعم حقاً نمجدك :",
+"r": true
+},
+{
+"it": "Non ci stancheremo : né basteremo a glorificarti,",
+"cop": "Tennaqici an `eneh@ tennakyn an en`cmou `erok.",
+"ar": "لا نتعب أبداً : ولا نكف عن تسبيحك :",
+"r": true
+},
+{
+"it": "Ogni inno di benedizione : lo mandiamo in alto a te,",
+"cop": "Umnologi`a niben `n`cmou@ tenouwrp `mmwou `e`pswi harok.",
+"ar": "كل تماجيد البركة : نرسلها إليك إلى فوق :"
+},
+{
+"it": "A te sia la gloria e l’onore : ed il ringraziamento,",
+"cop": "Vwk pe pi`wou nem pitaio@ nem ]`eu,arictia.",
+"ar": "لك المجد : والكرامة والشكر :"
+},
+{
+"it": "Sei santo,o Signore,sei santo : sei santo, o mio Dio in verità,",
+"cop": "<ouab P=o=c ouoh ,ouab@ ,ouab paNou] qen oume;myi.",
+"ar": "قدوس أنت يارب وقدوس : قدوس أنت يا إلهى بالحقيقة :",
+"r": true
+},
+{
+"it": "Ogni anima ti benedice : ogni ginocchio si piega dinanzi a te,",
+"cop": "\"u,y niben ce`cmou `erok@ keli niben ce kwlj nak.",
+"ar": "كل نفس تباركك : وكل ركبة تجثو لك :",
+"r": true
+},
+{
+"it": "O nome pieno di gloria : o nome pieno di benedizioni,",
+"cop": "W piran e;meh `n`wou@ `w piran e;meh `n`cmou.",
+"ar": "أيها الإسم المملوء مجداً : أيها الإسم المملوء بركة :"
+},
+{
+"it": "Sino ai secoli dei secoli : non cesseremo di benedirti,",
+"cop": "Sa `eneh `nte pi`eneh@ tennakyn an en`cmou `erok.",
+"ar": "إلى أبد الأبد : لا نكف عن تسبيحك :"
+},
+{
+"it": "Tua è la benedizione : e la gloria e l’onore,",
+"cop": "`Fentak `mmau `nje pi`cmou@ nem pi`wou nem pitai`o.",
+"ar": "لك البركة : والمجد والكرامة :",
+"r": true
+},
+{
+"it": "Benedicendo ti benediciamo : glorificando ti glorifichiamo,",
+"cop": "Qen ou`cmou ten`cmou `erok@ qen ou`wou ten]`wou nak.",
+"ar": "بالبركة نباركك : بالمجد نمجدك :",
+"r": true
+},
+{
+"it": "Finché viviamo ti benediciamo : finché esistiamo ti glorifichiamo,",
+"cop": "Hoc enonq ten`cmou `erok@ hoc ensop ten]`wou.",
+"ar": "ما دمنا أحياء نسبحك : ما دمنا موجودين نمجدك :"
+},
+{
+"it": "La pienezza di tutte le benedizioni : si trova nel tuo santo nome,",
+"cop": "Jwk `ebol `n`cmou niben@ ce,y qen pekran =e=;=u.",
+"ar": "كمال كل بركة : كائن فى اسمك القدوس"
+},
+{
+"it": "Ricevi le preghiere: di noi peccatori,",
+"cop": "{i `nnen]ho `ntoten@ `anon qa nirefernobi.",
+"ar": "إقبل توسلاتنا : منا نحن الخطاة :",
+"r": true
+},
+{
+"it": "Dacci la tua vera pace : rimettici i nostri peccati,",
+"cop": "}nan `ntekhiryny `mmyi@ ,a nennobi nan `ebol.",
+"ar": "اعطنا سلامك الحقيقي : وأغفر لنا خطايانا :",
+"r": true
+}
+],
+"id": "psali-batos-al-signore-gesu-sulla-theoto",
+"corto": "Psali Batos al Signore…"
+}
+]
+}

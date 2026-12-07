@@ -1,0 +1,20 @@
+# Password del database: resta solo su Altervista
+includes/db.php
+
+# File pesanti: restano solo online, non passano da GitHub
+assets/pdf/
+assets/messale_img/
+assets/libri_img/
+
+# File di sistema di Altervista
+.avfilelist
+admin/data/
+
+# Bot Telegram: codice segreto creato dalla pubblicazione (dal secret TELEGRAM_TOKEN)
+includes/bot_segreto.php
+bot/dati/
+__pycache__/
+
+# Indice della ricerca: lo crea il sito da solo (includes/ricerca.php)
+cache/
+.cache_takla

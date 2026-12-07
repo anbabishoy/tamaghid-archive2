@@ -1,0 +1,150 @@
+{
+"id": "tre-fanciulli",
+"tit": "Canto dei tre santi fanciulli",
+"ar_tit": "ابصالية للثلاثة فتية القديسين",
+"gruppo": "Le lodi",
+"pagina": 62,
+"voci": [
+{
+"tit": "Canto dei tre santi fanciulli",
+"ar_tit": "ابصالية للثلاثة فتية القديسين",
+"pagina": 62,
+"righe": [
+{
+"it": "Cantate Colui che è stato crocifisso per noi, e sepolto risorse, distrusse la morte e la disprezzò. Cantate e sovra esaltatelo.",
+"cop": "`Ari'alin `evy`etauasf@`e `hryi `ejwn ouoh aukocf@ aftwnf afkwrf `m`vmou af]sosf@ hwc `erof `arihou`o [acf.",
+"ar": "رتّلوا للذى صلب عنّا : وقبر وقام : وأبطل الموت وأهانه: سبحوه وزيدوه علوّاً."
+},
+{
+"it": "Togliete l’uomo vecchio e mettetevi quello nuovo ed avvicinatevi alla grande misericordia. Cantate e sovra esaltatelo.",
+"cop": "Bws `mpirwmi `mpaleoc@ ouoh jwlh `mpiberi eu`kleoc@ ouoh `eqwnt `emega`eleoc@ hwc `erof `arihou`o [acf.",
+"ar": "إخلعوا الإنسان العتيق : والبسوا الجديد الفاخر : واقتربوا إلى عظم الرحمة: سبحوه وزيدوه علوّاً."
+},
+{
+"it": "O Cristiani, o preti e diaconi, rendete gloria al Signore perché ne è degno. Cantate e sovra esaltatelo.",
+"cop": "Genoc `nNi`,rictianoc@ ni`precbuteroc ke diakonoc@ ma`wou `m`P[oic je ouhikanoc@ hwc `erof `arihou`o [acf.",
+"ar": "يا جنس المسيحيين : القسوس والشمامسة اعطوا مجداً : للرب لأنه مستوجب: سبحوه وزيدوه علوّاً.",
+"r": true
+},
+{
+"it": "Venite a noi o tre giovani innalzati da Cristo nostro Dio e salvati dal diavolo. Cantate e sovra esaltatelo.",
+"cop": "Deute haron `w pisomt `n`alou@ `eta Pi`,rictoc Pennou] `olou@ afnahmou `ebol ha Pidiabolou@ hwc `erof `arihou`o [acf.",
+"ar": "هلم إلينا أيّها الثلاثة فتية : الذين رفعهم المسيح إلهنا : وأنقذهم من إبليس: سبحوه وزيدوه علوّاً.",
+"r": true
+},
+{
+"it": "Per il tuo Dio che è Messia, Donatore della beneficenza, vieni con noi Anania. Cantate e sovra esaltatelo.",
+"cop": "E;be Peknou] Maciac@ `Vref] `neuergeciac@ `amou saron `Ananiac@ hwc `erof `arihou`o [acf.",
+"ar": "من أجل إلهك ماسيا : المانح الإحسان : هلم إلينا يا حنانيا : سبحه وزده علوّاً."
+},
+{
+"it": "Azaria Zelante, rendi gloria alla potenza della Santissima Trinità: sera, mattina e mezzogiorno. Cantate e sovra esaltatelo.",
+"cop": "Zylwte `Azariac@ ecperac ke `prw`i ke mecym `briac@ ma`wou `n`tjom `n}`triac@ hwc `erof `arihou`o [acf.",
+"ar": "يا عزاريا الغيور : عشية وبكرة والظهيرة : أعطِ مجداً لقوة الثالوث : سبحه وزده علوّاً."
+},
+{
+"it": "Ecco Emmanuele, in mezzo a noi O Misaele, parla con voce di esultanza. Cantate e sovra esaltatelo.",
+"cop": "Yppe gar ic Emmanouyl@ hi tenmy] `w Micayl@ lali qen ou`cmy `n;elyl@ hwc `erof `arihou`o [acf.",
+"ar": "فها هوذا عمانوئيل : فى وسطنا يا ميصائيل : تكلم بصوت التهليل : سبحه وزده علوّاً.",
+"r": true
+},
+{
+"it": "Riunitevi insieme ed abbiate costanza, parlate con i preti, lodate le opere del Signore. Cantate e sovra esaltatelo.",
+"cop": ":wou] ]nou kata ,in tyrou@ caji nem ni`precbuterou@ `cmou `e`P[oic nef`hbyou`i tyrou@ hwc `erof `arihou`o [acf.",
+"ar": "إجتمعوا وثابروا جميعاً : تكلموا مع القسوس : وسبحى الرب يا جميع أعماله: سبحوه وزيدوه علوّاً.",
+"r": true
+},
+{
+"it": "I cieli cantano fino a questo giorno, la gloria di Dio, O angeli opera Sua. Cantate e sovra esaltatelo.",
+"cop": "Ic nivyou`i cecaji `m`p`wou@ `m`Vnou] sa `eqoun `mvoou@ `w niaggeloc `etaf`jvwou@ hwc `erof `arihou`o [acf.",
+"ar": "ها السموات تنطق بمجد الله : إلى هذا اليوم : يا أيها الملائكة الذين أنشأهم : سبحوه وزيدوه علوّاً."
+},
+{
+"it": "Ora o eserciti del Signore, benedite il Suo santo nome, O sole, luna e stelle. Cantate e sovra esaltatelo.",
+"cop": "Ke nun dunamic tou Kuriou@ `cmou `epefran tou timiou@ piry nem piioh nem niciou@ hwc `erof `arihou`o [acf.",
+"ar": "والآن يا قوات الرب : باركوا اسمه الكريم : أيتها الشمس والقمر والنجوم : سبحوه وزيدوه علوّاً."
+},
+{
+"it": "O piogge e rugiade, lodate il nostro salvatore, perchè è Dio dei nostri padri. Cantate e sovra esaltatelo.",
+"cop": "Loipon nimou`nhwou nem niiw]@ euvymica te Penrefcw]@ je `n;of pe `Vnou] `nte nenio]@ hwc `erof `arihou`o [acf.",
+"ar": "أيضاً أيتها الأمطار : والأنداء إمدحى مخلصنا : لأنه هو إله آبائنا : سبحيه وزيديه علوّاً.",
+"r": true
+},
+{
+"it": "Voi tutti glorificate Dio, O nubi, aria, venti, O freddo, fuoco e calore. Cantate e sovra esaltatelo.",
+"cop": "Ma`wou `m`P[oic `w ni[ypi euma@ ni;you nem ninifi nem ni`pneuma@ pijaf nem pi`,rwm nem pikauma@ hwc `erof `arihou`o [acf.",
+"ar": "أعطِ مجداً أيتها السحب معاً : والأهوية والنفوس والأرواح : والبرد والنار والحرارة : سبحيه وزيديه علوّاً.",
+"r": true
+},
+{
+"it": "O voi notti e giorni, luce, buio e lampi, dite: gloria a Te o Amante dell’umanità. Cantate e sovra esaltatelo.",
+"cop": "Nuktec ke `ymererw pe@ vwc ke `ckotoc ke ac`trape@ je doxa ci Vilan`;rwpe@ hwc `erof `arihou`o [acf.",
+"ar": "أيتها الليالى والأيام أيضاً : والنور والظلمة والبروق : قائلة المجد لك يا محب البشر : سبحوه وزيدوه علوّاً."
+},
+{
+"it": "Alberi ogni cosa che germoglia, sulla terra ogni cosa che cammina, nelle acque, montagne, e boschi. Cantate e sovra esaltatelo.",
+"cop": "Xula ke panta ta vu`omena@ en ty gy ke panta ta kinoumena@ hi nimwou nem nitwou nem `drumona@ hwc `erof `arihou`o [acf.",
+"ar": "أيتها الأشجار وجميع ما ينبت : فى الأرض وكل ما يتحرك : فى المياه والجبال والغياض : سبحوه وزيدوه علوّاً."
+},
+{
+"it": "Ed ancora benedite senza tacere, il Signore Re dei re, O mari e fiumi. Cantate e sovra esaltatelo.",
+"cop": "Ouoh on `cmou `nat,arwou@ `e`P[oic `Pouro `nte niourwou@ ni`amaiou nem niiarwou@ hwc `erof `arihou`o [acf.",
+"ar": "وأيضاً سبحى بغير فتور : الرب ملك الملوك : أيتها البحار والأنهار: سبحيه وزيديه علوّاً.",
+"r": true
+},
+{
+"it": "Così noi li guardiamo e diciamo con tutti loro: benedite il Signore uccelli tutti. Cantate e sovra esaltatelo.",
+"cop": "Pairy] `anon tennau `erwou@ marenjoc nem nai wn tyrou@ `cmou `e`P[oic nihala] tyrou@ hwc `erof `arihou`o [acf.",
+"ar": "هكذا نحن إذ ننظر إليهم : فلنقل مع هذه الموجودات جميعها : باركى الرب يا جميع الطيور: سبحيه وزيديه علوّاً.",
+"r": true
+},
+{
+"it": "Anche voi o rugiade e nevi, animali domestici e selvaggi, benedite il Signore. Cantate e sovra esaltatelo.",
+"cop": "Rw `nnipa,ny nem ni,iwn@ ke `ktynwn nem ni;yrion@ `cmou `e`P[oic twn kuriwn@ hwc `erof `arihou`o [acf.",
+"ar": "أيّها الجليد والثلج : والبهائم والوحوش : باركى رب الأرباب: سبحيه وزيديه علوّاً."
+},
+{
+"it": "Benedite il Signore come conviene, e non ingiustamente, O figli degli uomini. Cantate e sovra esaltatelo.",
+"cop": "`Cmou `e`P[oic kata `vtwmi@ `erof ke ou my paranomi@ `w nisyri `nte nirwmi@ hwc `erof `arihou`o [acf.",
+"ar": "سبحوا الرب كما يليق به : وليس كالمخالفين : يا أبناء البشر : سبحوه وزيدوه علوّاً."
+},
+{
+"it": "O Israele da gloria e onore a Dio, con voce gioiosa, O sacerdoti dell’Emmanuele. Cantate e sovra esaltatelo.",
+"cop": "Timy ke doxa `w Picrayl@ `ini nahraf qen ou`cmy `n;elyl@ niouyb `nte Emmanouyl@ hwc `erof `arihou`o [acf.",
+"ar": "مجداً وإكراماً قدّم أمامه : يا إسرائيل بصوت التهليل : يا كهنة عمانوئيل : سبحوه وزيدوه علوّاً.",
+"r": true
+},
+{
+"it": "O servi del vero Dio, ed anime dei giusti, umili ed amanti del Signore. Cantate e sovra esaltatelo.",
+"cop": "`Upyretwn `m`Vnou] `mmyi@ nem ni'u,y `nte ni`;myi@ nyet;ebiyout `nrefmei@ hwc `erof `arihou`o [acf.",
+"ar": "يا خدام الله الحقيقى : وأنفس الأبرار : المتواضعين المحبين: سبحوه وزيدوه علوّاً.",
+"r": true
+},
+{
+"it": "Il Signore è mio Dio, Egli vi salvò dal pericolo, O Sadràch, Mesàch e Abdènego. Cantate e sovra esaltatelo.",
+"cop": "`Vnou] Panou] `egw@ petenrefcw] ek ton `agw@ Cedrak Micak Abdenagw@ hwc `erof `arihou`o [acf.",
+"ar": "الله إلهى أنا هو : مخلصكم من الخطر : يا سدراك وميساك وأبدناغو : سبحوه وزيدوه علوّاً."
+},
+{
+"it": "Affrettatevi con grande cura, O voi che desiderate il Signore, assieme a tutta la natura dal Lui creata. Cantate e sovra esaltatelo.",
+"cop": "<wlem qen ounis] `n`srwic@ `w nyetercebec;e `m`P[oic@ nem nivucic tyrou `etafaic@ hwc `erof `arihou`o [acf.",
+"ar": "أسرعوا بحرصٍ عظيم : يا أتقياء الرب : وكل الطبائع التى صنعها : سبحوه وزيدوه علوّاً."
+},
+{
+"it": "Dai a noi tutti la pace, e quiete ininterrotta, per dire con gioia. Cantate e sovra esaltatelo.",
+"cop": "\"u,oc ke `anapaucic@ moi nan tyren ,wric `;raucic@ e;renjw qen ou`apolaucic@ hwc `erof `arihou`o [acf.",
+"ar": "برودة ونياحاً أعطنا : كلنا بغير انقطاع : لنقول بتمتع : سبحوه وزيدوه علوّاً.",
+"r": true
+},
+{
+"it": "Ed anche il Tuo puro servo Sarkis, fallo senza condanna, affinché si unisca a tutti quanti e dica. Cantate e sovra esaltatelo.",
+"cop": "`Wcautwc pekbwk pi`ptw,oc@ Carkic `aritf efoi `neno,oc@ `ecaji nem nai hwc meto,oc@ hwc `erof `arihou`o [acf.",
+"ar": "كذلك عبدك المسكين : سركيس اجعله بغير دينونة : ليقول مع هؤلاء كشريك : سبحوه وزيدوه علوّاً.",
+"r": true
+}
+],
+"id": "canto-dei-tre-santi-fanciulli",
+"corto": "Canto dei tre santi…"
+}
+]
+}

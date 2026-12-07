@@ -1,0 +1,27 @@
+{
+  "_nota": "Etichette dei periodi dell'anno. Per ogni periodo: dossologie (id) e canti della comunione (chiave 'season' nel database). Per aggiungere un canto a un periodo basta mettere qui il suo id.",
+  "gruppi_dossologie": {
+    "quotidiane": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 41]
+  },
+  "periodi": [
+    {"key": "nayrouz",        "it": "Nayrouz (Capodanno copto)",              "ar": "عيد النيروز",                 "dox": [45],                 "comm": ["nayrouz"]},
+    {"key": "croce",          "it": "Festa della Croce",                      "ar": "عيد الصليب",                  "dox": [46],                 "comm": ["croce"]},
+    {"key": "kiahk",          "it": "Mese di Kiahk",                          "ar": "شهر كيهك",                    "dox": [47, 48, 49, 50, 51, 52, 53], "comm": ["kiahk"]},
+    {"key": "natale",         "it": "Natale",                                 "ar": "عيد الميلاد",                 "dox": [54, 55, 56],         "comm": ["paramone", "natale"]},
+    {"key": "circoncisione",  "it": "Circoncisione del Signore",              "ar": "عيد الختان",                  "dox": [57],                 "comm": ["circoncisione"]},
+    {"key": "epifania",       "it": "Epifania (Battesimo del Signore)",       "ar": "عيد الغطاس",                  "dox": [58, 59],             "comm": ["epifania"]},
+    {"key": "cana",           "it": "Nozze di Cana",                          "ar": "عرس قانا الجليل",             "dox": [60],                 "comm": ["cana"]},
+    {"key": "tempio",         "it": "Ingresso del Signore nel Tempio",        "ar": "دخول المسيح الهيكل",          "dox": [61],                 "comm": ["tempio"]},
+    {"key": "ninive",         "it": "Digiuno di Ninive",                      "ar": "صوم أهل نينوى",               "dox": [62],                 "comm": ["ninive"]},
+    {"key": "quaresima",      "it": "Grande Quaresima",                       "ar": "الصوم الأربعيني المقدس",      "dox": [63, 64, 65, 66, 67, 68, 69], "comm": ["quaresima"]},
+    {"key": "annunciazione",  "it": "Annunciazione",                          "ar": "عيد البشارة",                 "dox": [70],                 "comm": ["annunciazione"]},
+    {"key": "lazzaro",        "it": "Sabato di Lazzaro",                      "ar": "سبت لعازر",                   "dox": [71],                 "comm": []},
+    {"key": "palme",          "it": "Domenica delle Palme",                   "ar": "أحد الشعانين",                "dox": [72, 73, 74],         "comm": []},
+    {"key": "gioia",          "it": "Sabato della Gioia",                     "ar": "سبت الفرح",                   "dox": [75],                 "comm": []},
+    {"key": "resurrezione",   "it": "Pasqua e i cinquanta giorni",            "ar": "عيد القيامة والخماسين",       "dox": [76, 77, 78],         "comm": ["resurrezione"]},
+    {"key": "ascensione",     "it": "Ascensione",                             "ar": "عيد الصعود",                  "dox": [79],                 "comm": ["ascensione"]},
+    {"key": "pentecoste",     "it": "Pentecoste e Digiuno degli Apostoli",    "ar": "عيد العنصرة وصوم الرسل",      "dox": [80],                 "comm": ["pentecoste"]},
+    {"key": "egitto",         "it": "Ingresso del Signore in Egitto",         "ar": "دخول المسيح أرض مصر",         "dox": [81],                 "comm": ["egitto"]},
+    {"key": "trasfigurazione","it": "Trasfigurazione",                        "ar": "عيد التجلي",                  "dox": [82],                 "comm": ["trasfigurazione"]}
+  ]
+}

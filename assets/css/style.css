@@ -1,0 +1,1469 @@
+/* =========================================================
+   Tamaghid Archive – grafica "App" (novembre 2026)
+   ========================================================= */
+
+/* ---------- Caratteri (ospitati sul sito) ---------- */
+
+@font-face {
+    font-family: "Inter";
+    src: url("/assets/fonts/inter-latin.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("/assets/fonts/inter-latin-ext.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: "Noto Naskh Arabic";
+    src: url("/assets/fonts/noto-naskh-arabic.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+/* ---------- Colori e misure ---------- */
+
+:root {
+    --navy: #0A1F33;
+    --navy-2: #12304d;
+    --gold: #C9A44B;
+    --gold-soft: #F6F1E4;
+    --gold-text: #9a7a2e;
+    --bg: #EEF1F5;
+    --card: #FFFFFF;
+    --text: #0A1F33;
+    --muted: #6b7685;
+    --line: #e6e9ee;
+    --radius: 16px;
+    --shadow: 0 2px 10px rgba(10, 31, 51, .06);
+    --side: 248px;
+}
+
+/* ---------- Base ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.ar,
+[lang="ar"] {
+    font-family: "Noto Naskh Arabic", "Amiri", "Segoe UI", serif;
+    direction: rtl;
+}
+
+.ico-cross {
+    display: block;
+    width: 22px;
+    height: 22px;
+    color: var(--gold);
+}
+
+/* ---------- Struttura: menu laterale + contenuto ---------- */
+
+.shell {
+    display: grid;
+    grid-template-columns: var(--side) minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+.side {
+    background: var(--navy);
+    color: #cfd8e3;
+    padding: 24px 18px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: #fff;
+    font-weight: 700;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.brand .ico-cross {
+    width: 30px;
+    height: 30px;
+}
+
+.side-nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    margin-bottom: 4px;
+    font-weight: 500;
+    transition: background .15s;
+}
+
+.side-nav a:hover {
+    background: var(--navy-2);
+}
+
+.side-nav a.on {
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.side-nav svg {
+    width: 20px;
+    height: 20px;
+    flex: none;
+}
+
+.side-foot {
+    margin-top: auto;
+    font-size: 13px;
+    color: #8a9ab0;
+}
+
+.side-foot .ar {
+    display: block;
+    font-size: 16px;
+    color: var(--gold);
+}
+
+.main {
+    min-width: 0;
+    padding: 32px clamp(16px, 4vw, 48px) 40px;
+}
+
+.wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.foot {
+    max-width: 1040px;
+    margin: 48px auto 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* barra in alto e barra in basso: solo su telefono */
+.topbar,
+.tabs {
+    display: none;
+}
+
+/* ---------- Titoli di pagina ---------- */
+
+.page-head {
+    margin-bottom: 22px;
+}
+
+.page-head h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    line-height: 1.2;
+}
+
+.page-head .ar {
+    display: block;
+    font-size: 22px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.page-head p {
+    color: var(--muted);
+    margin-top: 6px;
+}
+
+.back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 14px;
+}
+
+.back:hover {
+    color: var(--text);
+}
+
+h2.sec {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 28px 0 12px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+h2.sec .ar {
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--gold-text);
+}
+
+h2.sec small {
+    margin-left: auto;
+    color: var(--muted);
+    font-weight: 500;
+    font-size: 13px;
+}
+
+/* ---------- Ricerca ---------- */
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--card);
+    border-radius: 14px;
+    padding: 5px 5px 5px 16px;
+    box-shadow: var(--shadow);
+    border: 1px solid transparent;
+    margin-bottom: 8px;
+}
+
+.search-bar:focus-within {
+    border-color: var(--gold);
+}
+
+.search-bar svg {
+    width: 20px;
+    height: 20px;
+    color: var(--muted);
+    flex: none;
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: none;
+    font: inherit;
+    font-size: 16px;
+    padding: 11px 0;
+    color: var(--text);
+}
+
+.search-bar button {
+    border: 0;
+    background: var(--navy);
+    color: #fff;
+    border-radius: 10px;
+    padding: 11px 18px;
+    font: 600 14px "Inter", sans-serif;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background: var(--navy-2);
+}
+
+/* ---------- Statistiche ---------- */
+
+.stats {
+    display: flex;
+    gap: 10px;
+    margin: 18px 0 4px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 10px 16px;
+    box-shadow: var(--shadow);
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.stat b {
+    color: var(--text);
+    font-size: 18px;
+    margin-right: 4px;
+}
+
+/* ---------- Categorie (schede scorrevoli) ---------- */
+
+.scroller {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.pill {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+    transition: transform .15s, box-shadow .15s;
+    display: block;
+}
+
+.pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(10, 31, 51, .1);
+}
+
+.pill b {
+    display: block;
+    font-weight: 600;
+}
+
+.pill .ar {
+    display: block;
+    color: var(--gold-text);
+    font-size: 16px;
+}
+
+.pill small {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ---------- Elenchi (santi, testi, risultati) ---------- */
+
+.list {
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s;
+}
+
+/* righe nascoste dai filtri (es. "Cerca un santo"): senza questa regola display:flex le lascia visibili */
+.li[hidden] {
+    display: none;
+}
+
+.li:last-child {
+    border-bottom: 0;
+}
+
+.li:hover {
+    background: #f8f9fb;
+}
+
+.li .av {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--navy);
+    display: grid;
+    place-items: center;
+    flex: none;
+}
+
+.li .av.light {
+    background: var(--gold-soft);
+}
+
+.li .txt {
+    min-width: 0;
+    flex: 1;
+}
+
+.li b {
+    display: block;
+    font-weight: 600;
+}
+
+.li small {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.li small.ar {
+    font-size: 15px;
+    text-align: left;
+    direction: rtl;
+    unicode-bidi: plaintext;
+}
+
+.li .kind {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--gold-text);
+}
+
+.badge {
+    margin-left: auto;
+    background: var(--gold-soft);
+    color: var(--gold-text);
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-weight: 600;
+    font-size: 13px;
+    flex: none;
+}
+
+.chev {
+    color: #c3cad3;
+    flex: none;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.empty-note {
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 22px;
+    color: var(--muted);
+    text-align: center;
+}
+
+/* ---------- Pagina del testo (Tamaghid) ---------- */
+
+.text-head {
+    background: var(--navy);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    margin-bottom: 18px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.text-head .ico-cross {
+    width: 40px;
+    height: 40px;
+    flex: none;
+}
+
+.text-head h1 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.text-head .ar {
+    display: block;
+    color: var(--gold);
+    font-size: 20px;
+    margin-top: 4px;
+}
+
+.text-head a {
+    color: #cfd8e3;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.tamaghid-table {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tam-row {
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 20px 18px;
+    position: relative;
+}
+
+.tam-num {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gold-text);
+    background: var(--gold-soft);
+    border-radius: 999px;
+    display: inline-block;
+    min-width: 28px;
+    text-align: center;
+    padding: 2px 8px;
+    margin-bottom: 10px;
+}
+
+.tam-line {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+.tam-line-3 {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.tam-it,
+.tam-cop {
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+.tam-ar {
+    direction: rtl;
+    text-align: right;
+    font-family: "Noto Naskh Arabic", "Amiri", serif;
+    font-size: 21px;
+    line-height: 1.85;
+}
+
+.tam-actions {
+    margin-top: 22px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--card);
+    border-radius: 12px;
+    padding: 11px 16px;
+    box-shadow: var(--shadow);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn.primary {
+    background: var(--navy);
+    color: #fff;
+}
+
+/* =========================================================
+   Telefono
+   ========================================================= */
+
+@media (max-width: 860px) {
+
+    .shell {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .side {
+        display: none;
+    }
+
+    .topbar {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: var(--navy);
+        color: #fff;
+        font-weight: 700;
+        padding: 12px 16px;
+        padding-top: calc(12px + env(safe-area-inset-top));
+    }
+
+    .topbar .ico-cross {
+        width: 26px;
+        height: 26px;
+    }
+
+    .main {
+        padding: 18px 16px calc(96px + env(safe-area-inset-bottom));
+    }
+
+    .tabs {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 30;
+        background: #fff;
+        border-top: 1px solid var(--line);
+        justify-content: space-around;
+        padding: 8px 0 calc(10px + env(safe-area-inset-bottom));
+    }
+
+    .tabs a {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+        font-size: 11px;
+        font-weight: 500;
+        color: var(--muted);
+    }
+
+    .tabs a.on {
+        color: var(--navy);
+        font-weight: 700;
+    }
+
+    .tabs svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .tabs a.on svg {
+        color: var(--gold);
+    }
+
+    .page-head h1 {
+        font-size: 24px;
+    }
+
+    .scroller {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        margin: 0 -16px;
+        padding: 2px 16px 10px;
+        scrollbar-width: none;
+    }
+
+    .scroller::-webkit-scrollbar {
+        display: none;
+    }
+
+    .pill {
+        flex: 0 0 auto;
+        min-width: 150px;
+        scroll-snap-align: start;
+    }
+
+    .text-head {
+        padding: 18px;
+    }
+
+    .text-head h1 {
+        font-size: 20px;
+    }
+
+    .tam-row {
+        padding: 14px 16px 16px;
+    }
+
+    .tam-line,
+    .tam-line-3 {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .tam-ar {
+        border-top: 1px dashed var(--line);
+        padding-top: 8px;
+    }
+
+    .tam-it,
+    .tam-cop {
+        font-size: 17px;
+    }
+
+    .tam-ar {
+        font-size: 20px;
+    }
+}
+
+/* App installata */
+@media (display-mode: standalone) and (max-width: 860px) {
+    .topbar {
+        padding-top: calc(12px + env(safe-area-inset-top));
+    }
+}
+
+/* sottotitoli arabi allineati sotto il titolo */
+.page-head .ar,
+.side-foot .ar {
+    text-align: left;
+    unicode-bidi: plaintext;
+}
+
+/* ===========================
+COPTO (dossologie)
+=========================== */
+
+@font-face {
+    font-family: "Noto Sans Coptic";
+    src: url("/assets/fonts/noto-sans-coptic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0300-0302, U+0304-0305, U+0307-0308, U+0311, U+0323, U+033F, U+035E, U+0361, U+0374-0375, U+03E2-03EF, U+1DCD, U+2010, U+2053, U+2056, U+2058-2059, U+25CC, U+2C80-2CFF, U+2E17, U+2E33-2E34, U+FE24-FE26;
+}
+
+.tam-cop {
+    font-family: "CS Avva Shenouda", "Noto Sans Coptic", "Segoe UI Historic", "Antinoou", serif;
+    font-size: 19px;
+    line-height: 1.8;
+    color: var(--navy);
+}
+
+.coptic-font-legacy {
+    font-family: "CS Avva Shenouda", serif;
+}
+
+.tam-line-3 {
+    grid-template-columns: 1.1fr 1fr 1fr;
+    gap: 24px;
+}
+
+.tam-line-3 .tam-it {
+    color: #3b4757;
+    font-style: italic;
+}
+
+@media (max-width: 860px) {
+    .tam-line-3 {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+    .tam-line-3 .tam-it,
+    .tam-line-3 .tam-ar {
+        border-top: 1px dashed var(--line);
+        padding-top: 8px;
+    }
+}
+
+/* ===========================
+CANTI DELLA COMUNIONE
+=========================== */
+
+.com-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.com-grid.com-c3 {
+    grid-template-columns: 1.1fr 1fr 1fr;
+}
+
+.com-grid.com-c1 {
+    grid-template-columns: 1fr;
+}
+
+.com-grid.com-arabic {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px dashed var(--line);
+}
+
+.com-col::before {
+    content: attr(data-l);
+    display: none;
+    font-family: "Inter", system-ui, sans-serif;
+    font-style: normal;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 4px;
+    line-height: 1.4;
+}
+
+.tam-row.first .com-col::before {
+    display: block;
+}
+
+.com-pron {
+    color: #3b4757;
+    font-style: italic;
+}
+
+.com-copar {
+    font-size: 18px;
+    color: #3b4757;
+}
+
+.com-refrain {
+    margin-bottom: .8em;
+    padding: .6em .8em;
+    border-inline-start: 3px solid var(--gold);
+    border-radius: 6px;
+    background: var(--gold-soft);
+}
+.com-refrain-label {
+    display: block;
+    margin-bottom: .2em;
+    color: var(--gold-text);
+    font-size: .62em;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.reader.proj .com-refrain {
+    border-color: var(--p-accent);
+    background: var(--p-btn);
+    color: var(--p-text);
+}
+.reader.proj .com-refrain-label { color: var(--p-accent); }
+
+.tam-row.com-refrain-row {
+    background: #fff3a6;
+    color: #241b00;
+    border-radius: 12px;
+}
+.com-refrain-row .tam-num {
+    display: none;
+}
+.com-refrain-heading {
+    margin-bottom: 10px;
+    color: #3c2b00;
+    font-size: 16px;
+    font-weight: 800;
+}
+.com-refrain-row .com-col {
+    color: #241b00;
+    font-size: calc(22px * var(--fs, 1));
+    font-weight: 650;
+}
+.com-refrain-row .com-col::before {
+    display: block;
+    margin-bottom: 6px;
+    color: #4b3600;
+    font-size: 12px;
+    letter-spacing: 0;
+    text-transform: none;
+}
+.com-refrain-row .com-grid.com-arabic {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(36, 27, 0, .24);
+}
+.reader.proj .tam-row.com-refrain-row {
+    background: #fff3a6;
+    color: #241b00;
+    padding: 22px 20px;
+    border: 2px solid #e1b800;
+    border-radius: 12px;
+}
+.reader.proj .com-refrain-row .com-col {
+    color: #241b00;
+}
+.reader.proj .com-refrain-row .com-col::before {
+    color: #4b3600;
+}
+.reader.proj .com-refrain-heading {
+    color: #3c2b00;
+}
+.reader.proj .com-refrain-heading {
+    font-size: 19px;
+}
+.reader.proj .com-refrain-row .com-col::before {
+    font-size: 14px;
+}
+.reader.proj .com-refrain-row .com-col {
+    color: #241b00;
+}
+.reader.proj .com-refrain-row .com-col + .com-col {
+    border-color: rgba(36, 27, 0, .28);
+}
+.reader.proj.communion-reader .tam-row[data-projection-group^="psalm150-"] {
+    padding: 28px 20px;
+}
+
+@media (max-width: 860px) {
+    .com-grid,
+    .com-grid.com-c3 {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+    .com-col + .com-col {
+        border-top: 1px dashed var(--line);
+        padding-top: 8px;
+    }
+    .com-col::before {
+        display: block;
+    }
+    .com-copar {
+        font-size: 17px;
+    }
+}
+
+/* =========================================================
+   Riorganizzazione Lodi / Libri (2026-11-22)
+   ========================================================= */
+.side-group{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.4);padding:16px 14px 6px;}
+
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:2px 0 6px;}
+@media(min-width:620px){.tiles{grid-template-columns:repeat(3,1fr);}}
+@media(min-width:980px){.tiles{grid-template-columns:repeat(4,1fr);}}
+.tile{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:15px;display:flex;flex-direction:column;gap:5px;min-height:116px;color:inherit;text-decoration:none;}
+.tile:hover{box-shadow:0 4px 16px rgba(10,31,51,.12);}
+.tile .ti{width:40px;height:40px;border-radius:11px;background:var(--gold-soft);display:flex;align-items:center;justify-content:center;color:var(--navy);margin-bottom:4px;}
+.tile .ti svg{width:21px;height:21px;}
+.tile b{font-size:15.5px;line-height:1.2;}
+.tile .ar{font-family:"Noto Naskh Arabic","Amiri",serif;direction:rtl;color:var(--gold-text);font-size:14px;line-height:1.3;}
+.tile small{color:#6b7684;font-size:12px;margin-top:auto;}
+
+/* =========================================================
+   Scheda "Oggi" in home (2026-11-23)
+   ========================================================= */
+.today{display:flex;gap:16px;align-items:stretch;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:14px;margin:0 0 16px;text-decoration:none;color:inherit;}
+.today-date{flex:0 0 112px;background:var(--navy);color:#fff;border-radius:11px;padding:12px;display:flex;flex-direction:column;justify-content:center;text-align:center;}
+.today-date b{font-size:20px;line-height:1.15;color:var(--gold);}
+.today-date small{font-size:12px;opacity:.8;margin-top:4px;}
+.today-date .today-k{color:rgba(255,255,255,.7);}
+.today-k{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6b7684;margin-bottom:4px;}
+.today-body{flex:1;min-width:0;display:flex;flex-direction:column;}
+.today-list{margin:2px 0 6px;padding:0;list-style:none;}
+.today-list li{padding:6px 0;border-bottom:1px solid #EEF1F5;color:var(--navy);line-height:1.35;}
+.today-list li:last-child{border-bottom:0;}
+.today-list.ar li{text-align:right;font-family:"Noto Naskh Arabic","Amiri",serif;color:#44505c;font-size:15px;}
+.today-none{margin:2px 0 6px;color:#44505c;}
+.today-go{margin-top:auto;font-size:13px;font-weight:600;color:var(--gold-text);}
+@media (max-width:520px){
+  .today{flex-direction:column;gap:10px;}
+  .today-date{flex:none;flex-direction:row;gap:8px;align-items:baseline;justify-content:flex-start;text-align:left;padding:10px 12px;}
+  .today-date b{font-size:17px;}
+}
+
+/* =========================================================
+   Lettore (2026-11-23): A- / A+ e Schermo intero (proiettore)
+   ========================================================= */
+.reader-bar{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin:0 0 12px;}
+.reader-bar button{font:inherit;font-size:14px;font-weight:600;border:0;background:var(--card);box-shadow:var(--shadow);color:var(--navy);border-radius:10px;padding:8px 13px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;}
+.reader-bar button:hover{background:var(--gold-soft);}
+.reader-bar .rb-exit{display:none;}
+.reader .tam-it{font-size:calc(18px * var(--fs, 1));}
+.reader .tam-cop{font-size:calc(19px * var(--fs, 1));}
+.reader .tam-ar{font-size:calc(21px * var(--fs, 1));}
+
+.reader.proj{position:fixed;inset:0;z-index:1000;overflow:auto;padding:28px 4vw calc(var(--barh, 70px) + 24px);
+  --p-bg:#FFFFFF;--p-text:#0A1F33;--p-soft:#3b4757;--p-accent:#9a7a2e;--p-line:rgba(10,31,51,.14);--p-btn:rgba(10,31,51,.08);
+  background:var(--p-bg);}
+.reader.proj.t-blu{--p-bg:#0A1F33;--p-text:#FFFFFF;--p-soft:#d7dde5;--p-accent:#C9A44B;--p-line:rgba(255,255,255,.14);--p-btn:rgba(255,255,255,.14);}
+.reader.proj.t-nero{--p-bg:#000000;--p-text:#FFFFFF;--p-soft:#d0d0d0;--p-accent:#E0C070;--p-line:rgba(255,255,255,.16);--p-btn:rgba(255,255,255,.16);}
+.reader.proj.t-seppia{--p-bg:#F6F1E4;--p-text:#3a2a12;--p-soft:#5b4a30;--p-accent:#8a6a1e;--p-line:rgba(58,42,18,.15);--p-btn:rgba(58,42,18,.08);}
+body.proj-open{overflow:hidden;}
+.reader.proj .text-head h1{color:var(--p-text);}
+.reader.proj .text-head .ar,.reader.proj .text-head svg{color:var(--p-accent);}
+.reader.proj .tamaghid-table{gap:0;}
+.reader.proj .tam-row{background:transparent;box-shadow:none;border-radius:0;border-bottom:1px solid var(--p-line);padding:22px 0;}
+.reader.proj .tam-it,.reader.proj .tam-cop,.reader.proj .tam-ar{color:var(--p-text);}
+.reader.proj .tam-line-3 .tam-it{color:var(--p-soft);}
+.reader.proj .tam-num{background:var(--p-btn);color:var(--p-accent);}
+.reader.proj .rb-full{display:none;}
+.reader.proj .rb-exit{display:inline-flex;}
+.rb-themes{display:none;gap:6px;align-items:center;padding:0 4px;}
+.reader.proj .rb-themes{display:inline-flex;}
+.reader-bar .rb-themes button{width:30px;height:30px;padding:0;border-radius:50%;justify-content:center;font-size:14px;font-weight:700;border:2px solid transparent;}
+.reader-bar .rb-themes button.on{border-color:var(--p-accent);}
+.reader .com-copar{font-size:calc(18px * var(--fs, 1));}
+.reader.proj .com-pron,.reader.proj .com-copar,.reader.proj .com-col::before{color:var(--p-soft);}
+.reader.proj .com-col + .com-col,.reader.proj .com-grid.com-arabic,.reader.proj .tam-line-3 .tam-it,.reader.proj .tam-line-3 .tam-ar{border-color:var(--p-line);}
+.reader .sx-it{font-size:calc(15.5px * var(--fs, 1));}
+.reader .sx-ar{font-size:calc(17px * var(--fs, 1));}
+.reader .sx-intro{font-size:calc(14.5px * var(--fs, 1));}
+.reader > .reader-bar + .sx-wrap{margin-top:0;}
+
+/* =========================================================
+   Tamaghid raggruppati per santo (2026-11-23)
+   ========================================================= */
+.saint-group{margin-bottom:12px;}
+.saint-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;padding:10px 16px;background:var(--gold-soft);color:var(--navy);text-decoration:none;border-bottom:1px solid var(--line);}
+.saint-head b{font-size:15px;}
+.saint-head .ar{font-family:"Noto Naskh Arabic","Amiri",serif;color:var(--gold-text);font-size:15px;}
+.saint-head small{margin-left:auto;color:#6b7684;font-size:12px;white-space:nowrap;}
+.saint-head:hover small{color:var(--navy);}
+
+/* =========================================================
+   Suggerimenti di ricerca (2026-11-23)
+   ========================================================= */
+form.search-bar{position:relative;}
+.suggest{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:50;background:var(--card);border-radius:14px;box-shadow:0 10px 30px rgba(10,31,51,.18);overflow:hidden;max-height:70vh;overflow-y:auto;}
+.suggest[hidden]{display:none;}
+.suggest a{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;padding:10px 16px;border-bottom:1px solid var(--line);color:var(--navy);text-decoration:none;}
+.suggest a:last-child{border-bottom:0;}
+.suggest a:hover,.suggest a.on{background:var(--gold-soft);}
+.sg-k{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--gold-text);min-width:84px;}
+.sg-t{font-weight:600;}
+.sg-ar{font-family:"Noto Naskh Arabic","Amiri",serif;color:#6b7684;font-size:14px;margin-left:auto;}
+.suggest a.sg-all{font-size:13.5px;font-weight:600;color:var(--gold-text);justify-content:center;}
+@media (max-width:520px){.sg-k{min-width:0;width:100%;}.sg-ar{margin-left:0;width:100%;text-align:right;}}
+
+/* =========================================================
+   Agbia: pagine delle ore (2026-11-23)
+   ========================================================= */
+.ag-hours{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.ag-hour{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:16px;text-decoration:none;color:var(--navy);display:flex;flex-direction:column;gap:2px}
+.ag-hour b{font-size:16px}.ag-hour .ar{font-family:"Noto Naskh Arabic",serif;color:var(--gold-text)}
+.ag-hour small{color:#6b7684;font-size:12px}
+.ag-hour.off{opacity:.45;pointer-events:none}
+.ag-expl{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:14px 16px;margin-bottom:14px;color:#44505c;font-size:14.5px}
+.ag-part{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);color:var(--navy);text-decoration:none}
+.ag-part:last-child{border-bottom:0}
+.ag-part .num{min-width:30px;height:30px;border-radius:8px;background:var(--gold-soft);color:var(--gold-text);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.ag-part .t{flex:1;display:flex;flex-direction:column}.ag-part .t small{color:#6b7684;font-size:12px}
+.ag-part .t .ar{font-family:"Noto Naskh Arabic",serif;color:var(--gold-text);font-size:14px}
+.ag-part.off{color:#9aa3ad}.ag-part.off .num{background:#EEF1F5;color:#9aa3ad}
+.ag-pager{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.ag-pager a{background:var(--card);box-shadow:var(--shadow);border-radius:12px;padding:11px 14px;text-decoration:none;color:var(--navy);font-weight:600;font-size:14px}
+.ag-nav{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}
+.ag-nav button{font:inherit;font-size:14px;font-weight:600;border:0;border-radius:10px;padding:10px 14px;cursor:pointer;background:var(--card);box-shadow:var(--shadow);color:var(--navy);display:inline-flex;gap:6px;align-items:center}
+.ag-nav button[data-nav=menu]{background:var(--navy);color:#fff}
+.ag-nav button:disabled{opacity:.35;cursor:default}
+.ag-nav button span{font-weight:400;color:inherit;opacity:.8}
+.tb-classic-pager{display:flex;justify-content:center;gap:10px;margin:16px auto;flex-wrap:wrap}
+.tb-classic-pager[hidden],.reader.tb.proj .tb-classic-pager{display:none}
+.tb-classic-pager button{font:inherit;font-size:14px;font-weight:600;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;background:var(--card);box-shadow:var(--shadow);color:var(--navy)}
+.tb-classic-pager button:disabled{opacity:.35;cursor:default}
+.ag-pos{display:block;color:#6b7684;font-size:12.5px;margin-top:2px}
+.ag-menu{position:fixed;inset:0;z-index:1100;background:rgba(10,31,51,.45);display:flex;justify-content:flex-end}
+.ag-menu[hidden]{display:none}
+.ag-menu-in{background:#fff;width:min(380px,92vw);height:100%;overflow:auto;padding:18px;color:var(--navy);box-shadow:-6px 0 20px rgba(0,0,0,.2)}
+.ag-menu-in h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#6b7684;margin:16px 0 6px}
+.ag-menu-in a{display:flex;justify-content:space-between;gap:10px;padding:9px 10px;border-radius:9px;color:var(--navy);text-decoration:none;font-size:15px}
+.ag-menu-in a:hover{background:#EEF1F5}
+.ag-menu-in a.on{background:var(--navy);color:#fff}
+.ag-menu-in a .ar{font-family:"Noto Naskh Arabic",serif;color:var(--gold-text);font-size:14px}
+.ag-menu-in a.on .ar{color:var(--gold)}
+.ag-menu-in a.off{opacity:.4;pointer-events:none}
+.ag-menu-top{display:flex;justify-content:space-between;align-items:center}
+.ag-menu-top button{font:inherit;border:0;background:#EEF1F5;border-radius:9px;padding:8px 12px;cursor:pointer}
+.ag-menu-in .ag-ora-status{margin:10px 0;padding:9px 10px;border-radius:9px;background:#fff3dd;color:#704d0a;font-size:13px}
+.reader.proj .ag-pos{color:var(--p-soft)}
+.reader.proj .tam-row{border:0;padding-top:6px}
+.reader.proj .text-head{margin-bottom:6px}
+/* Testo che si adatta allo schermo (data-fit): colonne vicine al centro, freccia "continua" */
+.reader.proj[data-fit="1"] .text-head,.reader.proj[data-fit="1"] .tamaghid-table{max-width:1500px;margin-left:auto;margin-right:auto}
+.reader.proj[data-fit="1"] .tam-line{gap:5vw}
+.reader.proj[data-fit="1"] .tam-it,.reader.proj[data-fit="1"] .tam-ar{line-height:1.55}
+.reader.proj[data-fit="1"] .tam-it div,.reader.proj[data-fit="1"] .tam-ar div{margin-bottom:.35em}
+.reader.proj[data-fit="1"] .tam-it{font-weight:500}
+.rb-scorri,.rb-indietro,.rb-page-count{display:none}
+.reader.proj .sl-off,.reader.proj .sl-orig{display:none !important}
+/* niente barra di scorrimento a schermo intero: comparendo e sparendo cambierebbe la larghezza del testo (e le slide) */
+.reader.proj[data-fit="1"]{scrollbar-width:none}
+.reader.proj[data-fit="1"]::-webkit-scrollbar{display:none}
+.reader.proj[data-fit="1"] .tam-it div.sl-segue,.reader.proj[data-fit="1"] .tam-cop div.sl-segue,.reader.proj[data-fit="1"] .tam-ar div.sl-segue{margin-bottom:0}
+
+/* Agbia: risposte (popolo/diacono) in grassetto corsivo come nel libro; spazio tra i blocchi */
+.tam-it .risp,.tam-ar .risp{font-weight:700;font-style:italic;color:var(--gold-text)}
+.reader.proj .tam-it .risp,.reader.proj .tam-ar .risp{color:var(--p-accent)}
+.tam-it .gap,.tam-ar .gap{height:.9em}
+
+/* Agbia: parti del sacerdote, in corsivo e in rosso scuro (senza etichetta) */
+.tam-it .sac,.tam-ar .sac{font-style:italic;color:#9b2d2d}
+.reader.proj .tam-it .sac,.reader.proj .tam-ar .sac{color:#9b2d2d}
+.reader.proj.t-blu .tam-it .sac,.reader.proj.t-blu .tam-ar .sac,.reader.proj.t-nero .tam-it .sac,.reader.proj.t-nero .tam-ar .sac{color:#ff9b8f}
+
+/* Schermo intero: barra blu in basso con menu e comandi (2026-11-24), niente più sovrapposizioni */
+.proj-bar{display:none}
+.reader.proj .proj-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;
+  position:fixed;left:0;right:0;bottom:0;z-index:1001;background:#0A1F33;color:#fff;
+  padding:9px 14px calc(9px + env(safe-area-inset-bottom, 0px));border-top:1px solid rgba(255,255,255,.16);box-shadow:0 -4px 16px rgba(0,0,0,.18)}
+.proj-bar .pb-sx,.proj-bar .pb-dx{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.proj-bar .pb-mid{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:12px;min-width:0}
+.proj-bar .pb-dx{margin-left:auto;justify-content:flex-end}
+.proj-bar .ag-nav,.proj-bar .reader-bar{margin:0;flex-wrap:wrap;justify-content:flex-start;gap:8px}
+.proj-bar .ag-nav button,.proj-bar .reader-bar button{background:rgba(255,255,255,.14);color:#fff;box-shadow:none;font-size:15px;padding:9px 13px;white-space:nowrap}
+.proj-bar .ag-nav button:hover,.proj-bar .reader-bar button:hover{background:rgba(255,255,255,.26)}
+.proj-bar .ag-nav button[data-nav=menu]{background:#C9A44B;color:#0A1F33}
+.proj-bar .ag-nav button span{display:inline-block;max-width:16vw;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}
+.proj-bar .reader-bar .rb-themes button{width:30px;height:30px;padding:0;border-color:rgba(255,255,255,.35)}
+.proj-bar .reader-bar .rb-themes button.on{border-color:#C9A44B;box-shadow:0 0 0 2px #C9A44B}
+.proj-bar .rb-scorri,.proj-bar .rb-indietro{display:none}
+.proj-bar .rb-scorri.on,.proj-bar .rb-indietro.on{display:inline-flex;align-items:center;justify-content:center;border:0;background:#C9A44B;color:#0A1F33;font:inherit;font-size:15px;font-weight:700;padding:8px 16px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.proj-bar .rb-scorri:disabled,.proj-bar .rb-indietro:disabled{opacity:.55;cursor:default}
+/* Agbia/Tasbeha: il contatore resta centrato fra i comandi slide */
+.proj-bar .rb-page-count{display:none;color:#fff;font-size:15px;font-variant-numeric:tabular-nums;text-align:center;white-space:nowrap}
+.proj-bar .rb-page-count.on{display:inline-block}
+.reader.proj[data-fit="1"] .proj-bar .rb-scorri,.reader.proj[data-fit="1"] .proj-bar .rb-indietro{display:inline-flex;visibility:hidden;background:#C9A44B;color:#0A1F33;font-weight:700;padding:8px 16px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.reader.proj[data-fit="1"] .proj-bar .rb-scorri.on,.reader.proj[data-fit="1"] .proj-bar .rb-indietro.on{visibility:visible}
+.reader.proj[data-fit="1"] .proj-bar .rb-page-count{display:inline-block;visibility:hidden;min-width:4em}
+.reader.proj[data-fit="1"] .proj-bar .rb-page-count.on{visibility:visible}
+@media (max-width:700px){.proj-bar .ag-nav button span{display:none}.proj-bar .pb-mid{order:3;flex-basis:100%}}
+/* Schermo intero: il riquadro del titolo prende i colori del tema (prima nel tema bianco il titolo era blu su blu) */
+.reader.proj .text-head{background:transparent;color:var(--p-text);padding:0;border-radius:0}
+
+/* =========================================================
+   Nuova struttura (2026-11-25): menu con sottovoci, Santi con ricerca, home «Oggi»
+   ========================================================= */
+.side-sub{display:flex;flex-direction:column;margin:-2px 0 8px 48px;}
+.side-nav .side-sub a{padding:5px 10px;margin:0;font-size:13.5px;color:rgba(255,255,255,.62);border-radius:8px;gap:0;}
+.side-nav .side-sub a:hover{background:var(--navy-2);color:#fff;}
+.side-nav .side-sub a.on{background:none;color:var(--gold);font-weight:600;}
+.sa-cerca{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:0 16px;margin-bottom:12px;color:#6b7684;}
+.sa-cerca input{flex:1;border:0;outline:0;background:none;font:inherit;font-size:15px;padding:13px 0;color:var(--navy);}
+.sa-chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;margin-bottom:6px;scrollbar-width:none;}
+.sa-chips::-webkit-scrollbar{display:none;}
+.sa-chips a{flex:none;background:var(--card);box-shadow:var(--shadow);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:600;color:var(--navy);text-decoration:none;white-space:nowrap;}
+.sa-chips a:hover{background:var(--gold-soft);}
+.sa-n{color:#6b7684;font-size:12.5px;}
+.sec[id]{scroll-margin-top:70px;}
+.h-agbia{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:12px 16px;margin:0 0 6px;text-decoration:none;color:var(--navy);}
+.h-agbia .ti{width:38px;height:38px;border-radius:10px;background:var(--gold-soft);color:var(--gold-text);display:flex;align-items:center;justify-content:center;flex:none;}
+.h-agbia .txt{flex:1;display:flex;flex-direction:column;}
+.h-agbia small{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6b7684;}
+.h-agbia b{font-size:16px;}
+@media(min-width:620px){.tiles{grid-template-columns:repeat(2,1fr);}}
+
+/* Scheda del santo (pannelli) */
+.sc-panel{background:var(--card);border-radius:16px;box-shadow:var(--shadow);margin:14px 0;overflow:hidden}
+.sc-ph{display:flex;align-items:center;gap:12px;padding:14px 16px;background:#fbfcfd;cursor:pointer;list-style:none}
+.sc-ph::-webkit-details-marker{display:none}
+.sc-panel[open] .sc-ph{border-bottom:1px solid #EEF1F5}
+.sc-ico{width:38px;height:38px;border-radius:12px;background:var(--gold-soft);color:var(--gold-text);display:flex;align-items:center;justify-content:center;flex:none}
+.sc-ico svg{width:20px;height:20px}
+.sc-title{margin:0;font-size:18px;line-height:1.2;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-weight:700}
+.sc-title .ar{font-size:16px;font-weight:400}
+.sc-meta{margin-left:auto;text-align:right;line-height:1.1}
+.sc-meta b{display:block;font-size:20px;color:var(--navy)}
+.sc-meta span{font-size:12px;color:var(--muted);font-weight:600}
+.sc-chev{color:var(--muted);font-size:22px;line-height:1;transition:transform .15s;flex:none}
+.sc-panel[open] .sc-chev{transform:rotate(90deg)}
+.sc-pb .list{box-shadow:none;border-radius:0}
+.sc-pb .list .li{border-bottom:1px solid #EEF1F5}
+.sc-pb .list .li:last-child{border-bottom:0}
+.sc-feature{display:flex;flex-direction:column;gap:2px;padding:14px 16px;text-decoration:none;color:var(--navy);border-bottom:1px solid #EEF1F5}
+.sc-feature small{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700}
+.sc-feature b{font-size:18px}
+.sc-feature .ar{font-size:16px}
+.sc-sub{padding:10px 16px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:#f7f8fa;border-top:1px solid #EEF1F5;border-bottom:1px solid #EEF1F5}
+@media(max-width:620px){.sc-title{font-size:17px}.sc-meta b{font-size:18px}}
+
+/* Scheda «Oggi» come nella proposta: Periodo, Nel Sinassario, Agbia adesso (2026-11-25) */
+.today.oggi{align-items:stretch;}
+.oggi .today-body{justify-content:center;}
+.o-riga{display:grid;grid-template-columns:130px 1fr auto;gap:4px 12px;align-items:baseline;padding:10px 4px;border-bottom:1px solid #EEF1F5;text-decoration:none;color:var(--navy);}
+.o-riga:last-child{border-bottom:0;}
+.o-riga .today-k{margin:0;}
+.o-riga b{font-size:15.5px;line-height:1.35;}
+.o-val{display:flex;flex-direction:column;gap:2px;min-width:0;}
+.o-riga .ar{font-family:"Noto Naskh Arabic","Amiri",serif;color:var(--gold-text);font-size:14px;line-height:1.35;direction:rtl;text-align:left;}
+.o-riga .today-go{margin:0;white-space:nowrap;}
+.o-riga:hover b{color:var(--gold-text);}
+@media (max-width:620px){.o-riga{grid-template-columns:1fr auto;align-items:start;}.o-riga .today-k{grid-column:1/-1;margin-bottom:-2px;}.o-riga .today-go{grid-column:2;grid-row:2;}}
+
+/* Traduzione italiana sotto la strofa (solo testi con traduzione della chiesa) (2026-11-25) */
+.tam-tr{margin-top:12px;padding:8px 14px;border-left:3px solid var(--gold);background:#FBF8F1;border-radius:0 10px 10px 0;color:#4a4f57;font-style:italic;font-size:calc(15.5px * var(--fs, 1));line-height:1.6;}
+.tam-tr-k{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-text);margin-bottom:2px;}
+.reader.proj .tam-tr{background:transparent;color:var(--p-soft);border-color:var(--p-accent);}
+.reader.proj .tam-tr-k{color:var(--p-accent);}
+
+/* Testo in una sola lingua (es. canto solo arabo con traduzione italiana) */
+.tam-line.tam-line-1{grid-template-columns:1fr;}
+.tam-line-1 .tam-ar{border-top:0;padding-top:0;}
+
+/* ---------- Bibbia (library/bibbia.php) ---------- */
+.bb-panel{background:var(--card);border:1px solid #E8ECF1;border-radius:16px;box-shadow:var(--shadow);padding:14px;margin:0 0 16px}
+.bb-panel-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bb-panel-row+.bb-panel-row{margin-top:12px;padding-top:12px;border-top:1px solid #EEF1F5}
+.bb-seg{display:inline-flex;gap:4px;padding:3px;background:#EEF1F5;border-radius:12px;flex-wrap:wrap}
+.bb-btn{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;background:var(--card);color:var(--navy)}
+.bb-seg .bb-btn{border:0;background:transparent;color:#44505c;box-shadow:none}
+.bb-btn.on,.bb-seg .bb-btn.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.bb-btn:disabled{opacity:.35;cursor:default}
+.bb-btn .ar{font-family:"Noto Naskh Arabic",serif}
+.bb-panel-main{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:stretch}
+.bb-libro{margin:0;display:flex;min-width:0}
+.bb-libro select,.bb-nav select{font:inherit;font-size:16px;color:var(--navy);background:#fff;border:1px solid #E3E7ED;border-radius:12px;padding:11px 14px}
+.bb-libro select{width:100%;min-width:0}
+.bb-nav{display:flex;align-items:center;gap:8px;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;flex-wrap:nowrap;scroll-margin-top:calc(64px + env(safe-area-inset-top))}
+.bb-nav[hidden]{display:none}
+.bb-nav select{min-width:160px}
+.bb-nav .bb-btn{white-space:nowrap}
+.bb-content{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;min-height:200px}
+.bb-welcome,.bb-loading{text-align:center;padding:2.5rem 1rem;color:var(--muted)}
+.bb-welcome h2{margin:0 0 10px;font-size:22px;color:var(--navy)}
+.bb-welcome p{margin:0;font-size:16px}
+.bb-head{margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.bb-head h2{margin:0;font-size:24px;color:var(--navy)}
+.bb-head h2 .ar{display:block;margin-top:6px;font-size:.85em;font-weight:600;color:var(--gold-text);font-family:"Noto Naskh Arabic",serif}
+.bb-meta{margin-top:6px;font-size:13.5px;color:var(--muted)}
+.bb-v{margin:0 0 .55em;line-height:1.8}
+.bb-v sup{font-size:.68em;font-weight:700;color:var(--gold-text);margin-inline-end:2px}
+.bb-it .bb-v{font-size:18px}
+.bb-ar .bb-v{font-size:21px;font-family:"Noto Naskh Arabic","Amiri",serif;line-height:1.95}
+.bb-ar{text-align:right}
+.bb-both .bb-row{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:8px 0;border-bottom:1px solid var(--line)}
+.bb-both .bb-row:last-child{border-bottom:0}
+.bb-both .bb-v{margin:0}
+.bb-missing{font-style:italic;color:var(--muted)}
+.bb-pager{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.bb-pager .bb-btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;padding:12px 14px}
+.bb-pager .bb-btn:last-child{align-items:flex-end;text-align:right}
+.bb-pager .bb-btn small{font-size:12px;color:var(--muted);font-weight:600}
+.bb-pager .bb-btn b{font-size:15px;color:var(--navy)}
+.bb-pager .bb-btn:disabled{opacity:.45}
+@media (max-width: 860px){
+  .bb-panel-main{grid-template-columns:1fr}
+  .bb-nav{width:100%}
+  .bb-nav select{flex:1;min-width:0}
+}
+@media (max-width: 700px){
+  .bb-panel{padding:12px}
+  .bb-panel-row{flex-direction:column;align-items:stretch}
+  .bb-seg{width:100%}
+  .bb-seg .bb-btn{flex:1;justify-content:center}
+  .bb-nav{display:grid;grid-template-columns:auto 1fr auto}
+  .bb-nav .bb-btn{padding:10px 12px}
+  .bb-content{padding:16px 14px}
+  .bb-both .bb-row{grid-template-columns:1fr;gap:6px}
+  .bb-it .bb-v{font-size:17px}
+  .bb-ar .bb-v{font-size:20px}
+}
+
+/* Caratteri copti utilizzati dalla Tasbeha e dai testi copti */
+@font-face{font-family:"CS Avva Shenouda";src:url("/assets/fonts/cs-avva-shenouda.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Athanasius";src:url("/assets/fonts/athanasuis-plain.ttf") format("truetype");font-display:swap}
+.bb-rif{font-size:.6em;color:var(--muted);font-family:Inter,system-ui,sans-serif;white-space:nowrap}
+.bb-nota{background:var(--gold-soft);color:#5d4a1c;border-radius:10px;padding:10px 14px;font-size:14px;margin:0 0 14px;line-height:1.5}
+
+/* Tasbeha a testo (tasbeha_parte.php): italiano | copto | arabo come nel libro; copto nel carattere CS del libro */
+.tb .tam-line-3 .tam-it{font-style:normal;color:inherit}
+.tb-cop{font-family:"CS Avva Shenouda","Athanasius",serif;color:var(--navy)}
+.tb-cop .ath{font-family:"Athanasius","CS Avva Shenouda",serif}
+.reader.tb .tam-cop{font-size:calc(21px * var(--fs, 1));line-height:1.6}
+.text-head .tb-cop{display:block;font-size:20px;margin-top:2px}
+.tb .tb-r .tam-it,.tb .tb-r .tam-ar{color:#a01b1b}
+.tb-nota{background:var(--gold-soft);color:#5d4a1c;border-radius:12px;padding:10px 14px;font-style:italic;font-size:calc(15px * var(--fs, 1));line-height:1.5;display:grid;gap:6px}
+.tb-nota .ar{font-family:"Noto Naskh Arabic",serif;font-style:normal;text-align:right}
+.tb-pagine{margin:14px 2px;font-size:14px}.tb-pagine a{color:var(--gold-text)}
+.reader.proj.tb .tam-line-3 .tam-it{color:var(--p-text)}
+.reader.proj.tb .tb-r .tam-it,.reader.proj.tb .tb-r .tam-ar{color:#a01b1b}
+.reader.proj.tb.t-blu .tb-r .tam-it,.reader.proj.tb.t-blu .tb-r .tam-ar,.reader.proj.tb.t-nero .tb-r .tam-it,.reader.proj.tb.t-nero .tb-r .tam-ar{color:#ff9b8f}
+.reader.proj.tb .tam-cop{color:var(--p-text)}
+.reader.proj.tb.t-blu .tam-cop,.reader.proj.tb.t-nero .tam-cop{color:#9cc3ff}
+.reader.proj .tb-pagine{display:none}
+.reader.proj .tb-nota{background:transparent;color:var(--p-soft);padding:6px 0}
+.text-head .tb-cop{color:#F6F1E4}
+@media (max-width:860px){.tb .tam-line-3 .tam-it{border-top:0;padding-top:0}.tb .tam-line-3 .tam-cop{border-top:1px dashed var(--line);padding-top:8px}}
+.reader.proj .text-head .tb-cop{color:var(--p-accent)}
+
+/* Impostazioni lingua e testo della Tasbeha */
+.tb-proj-controls{display:flex;align-items:center;gap:8px;margin:0 0 12px;color:var(--navy)}
+.tb-proj-controls label{display:flex;align-items:center;gap:6px;color:inherit;font-size:13px;white-space:nowrap}
+.tb-proj-controls select{max-width:140px;height:40px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit;font:inherit;font-size:14px}
+.reader.proj .tb-proj-controls{margin:0;color:#fff}
+.reader.proj .tb-proj-controls select{border-color:rgba(255,255,255,.28);background:#1a3854;color:#fff}
+.reader.tb:not(.proj) .tb-font-control{display:none}
+.tb-language-control{position:relative}
+.tb-language-control summary{height:40px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit;display:flex;align-items:center;cursor:pointer;list-style:none;font-size:14px}
+.tb-language-control summary::-webkit-details-marker{display:none}
+.tb-language-options{position:absolute;top:calc(100% + 8px);left:0;z-index:1010;min-width:160px;padding:8px;background:var(--card);color:var(--navy);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);display:grid;gap:8px}
+.tb-language-options label{padding:4px 6px}
+.tb-language-options input{accent-color:var(--gold)}
+.reader.proj .tb-language-control summary{border-color:rgba(255,255,255,.28);background:#1a3854;color:#fff}
+.reader.proj .tb-language-options{top:auto;bottom:calc(100% + 8px);background:#1a3854;color:#fff;border-color:rgba(255,255,255,.28)}
+.reader.tb.proj .reader-bar>[data-act="minus"],
+.reader.tb.proj .reader-bar>[data-act="plus"]{display:none}
+.reader.tb:not(.langs-it) .tam-it,
+.reader.tb:not(.langs-it) .tb-nota-it,
+.reader.tb:not(.langs-cop) .tam-cop,
+.reader.tb:not(.langs-cop) .ag-tit-cop,
+.reader.tb:not(.langs-ar) .tam-ar,
+.reader.tb:not(.langs-ar) .ag-tit-ar,
+.reader.tb:not(.langs-ar) .tb-nota-ar{display:none}
+.reader.tb .tb-no-visible-language{display:none!important}
+.reader.tb.langs-it:not(.langs-cop):not(.langs-ar) .tam-line-3,
+.reader.tb.langs-cop:not(.langs-it):not(.langs-ar) .tam-line-3,
+.reader.tb.langs-ar:not(.langs-it):not(.langs-cop) .tam-line-3{display:block}
+.reader.tb.langs-it.langs-cop:not(.langs-ar) .tam-line-3,
+.reader.tb.langs-it.langs-ar:not(.langs-cop) .tam-line-3,
+.reader.tb.langs-cop.langs-ar:not(.langs-it) .tam-line-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:860px){
+  .reader.tb.langs-it.langs-cop:not(.langs-ar) .tam-line-3,
+  .reader.tb.langs-it.langs-ar:not(.langs-cop) .tam-line-3,
+  .reader.tb.langs-cop.langs-ar:not(.langs-it) .tam-line-3{grid-template-columns:1fr}
+}
+.reader.tb.langs-it .tam-it,.reader.tb.langs-cop .tam-cop{text-align:left}
+.reader.tb.langs-ar .tam-ar{text-align:right}
+.reader.tb.proj .tam-it,
+.reader.tb.proj .tam-cop,
+.reader.tb.proj .tam-ar,
+.reader.tb.proj .tb-nota{font-size:var(--tb-font-size, 21pt)}
+.reader.tb.proj .tam-line-3 .tam-it,
+.reader.tb.proj .tam-line-3 .tam-cop{border:0;padding:0}
+.reader.tb.proj>.back{display:none}
+.reader.tb.proj .tam-row{padding:10px 0}
+.reader.tb .tam-row:not(.tb-no-visible-language) ~ .tam-row:not(.tb-no-visible-language){border-top:1px solid rgba(10,31,51,.14)}
+.reader.tb.proj .tam-row:not(.tb-no-visible-language) ~ .tam-row:not(.tb-no-visible-language){border-color:var(--p-line)}
+.reader.agbia-reader .tamaghid-table{gap:0}
+.reader.agbia-reader .tam-row{background:transparent;box-shadow:none;border-radius:0;padding:14px 0}
+.reader.agbia-reader .tam-row:not(:first-child){border-top:1px solid rgba(10,31,51,.14)}
+.reader.agbia-reader:not(.proj) .tamaghid-table{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;min-height:200px}
+.reader.agbia-reader:not(.proj) .tam-row{background:transparent;box-shadow:none;border-radius:0;padding:8px 0}
+.reader.agbia-reader.proj .tam-row{padding:10px 0}
+.reader.agbia-reader.proj .tam-row:not(:first-child){border-top:1px solid var(--p-line)}
+.reader.agbia-reader:not(.langs-it) .tam-it,
+.reader.agbia-reader:not(.langs-ar) .tam-ar,
+.reader.agbia-reader:not(.langs-ar) .ag-tit-ar{display:none}
+.reader.agbia-reader.langs-it:not(.langs-ar) .tam-line,
+.reader.agbia-reader.langs-ar:not(.langs-it) .tam-line{display:block}
+@media(max-width:700px){.reader.agbia-reader:not(.proj) .tamaghid-table{padding:16px 14px}}
+.reader.communion-reader:not(.langs-cop) .lang-cop,
+.reader.communion-reader:not(.langs-cop_it) .lang-cop_it,
+.reader.communion-reader:not(.langs-cop_ar) .lang-cop_ar,
+.reader.communion-reader:not(.langs-ar_it) .lang-ar_it,
+.reader.communion-reader:not(.langs-ar) .lang-ar,
+.reader.communion-reader:not(.langs-ar) .com-arabic-title,
+.reader.communion-reader:not(.langs-it) .lang-it{display:none}
+.reader.communion-reader .com-grid-single{grid-template-columns:1fr}
+.reader.communion-reader .com-grid-double{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reader.communion-reader .com-grid-triple{grid-template-columns:1.1fr 1fr 1fr}
+.reader.communion-reader:not(.proj) .com-grid-triple>.com-col{min-width:0;overflow-wrap:anywhere}
+@media(max-width:860px){
+  .reader.communion-reader:not(.proj) .com-grid-triple{grid-template-columns:minmax(0,1fr);gap:12px}
+}
+.reader.proj .reader-language-controls .tb-language-control summary{border-color:rgba(255,255,255,.28);background:#1a3854;color:#fff}
+.reader.proj .reader-language-controls .tb-language-options{top:auto;bottom:calc(100% + 8px);background:#1a3854;color:#fff;border-color:rgba(255,255,255,.28)}
+.reader.tb .tb-language-empty:not([hidden]){display:block;margin:10px 0;color:var(--muted);font-size:13px}
+.reader.tb.proj .tb-language-empty:not([hidden]){display:block;margin:10px 0;color:var(--p-soft);font-size:13px;text-align:center}
+.reader.tb.proj .ag-nav button{width:44px;height:44px;padding:0;justify-content:center;font-size:0}
+.reader.tb.proj .ag-nav button span{display:none}
+.reader.tb.proj .ag-nav button[data-nav="prev"]::before{content:"‹";font-size:24px}
+.reader.tb.proj .ag-nav button[data-nav="menu"]{width:auto;padding:0 10px;font-size:14px;gap:7px}
+.reader.tb.proj .ag-nav button[data-nav="menu"]::before{content:"☰";font-size:18px}
+.reader.tb.proj .ag-nav button[data-nav="next"]::before{content:"›";font-size:24px}
+.reader.tb.proj .tamaghid-table.tb-page-enter{animation:tb-page-enter .22s ease-out both}
+.reader.agbia-reader.proj .tamaghid-table.tb-page-enter{animation:tb-page-enter .22s ease-out both}
+@keyframes tb-page-enter{from{opacity:.55;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){
+  .reader.tb.proj .proj-bar{flex-wrap:wrap;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom, 0px))}
+  .reader.tb.proj .proj-bar .pb-sx,.reader.tb.proj .proj-bar .pb-dx{flex:0 0 auto;justify-content:center}
+  .reader.tb.proj .proj-bar .pb-dx{gap:6px}
+  .reader.tb.proj .proj-bar .pb-mid{display:flex;flex:1 0 100%;order:3}
+  .reader.tb.proj .ag-nav{gap:5px}
+  .reader.tb.proj .ag-nav button{width:40px;height:40px;padding:0}
+  .reader.tb.proj .ag-nav button[data-nav="menu"]{width:auto;padding:0 9px}
+  .reader.proj .tb-proj-controls{gap:2px}
+  .reader.proj .tb-proj-controls select{width:72px;max-width:72px;height:40px;padding:0 5px;font-size:12px}
+  .reader.tb.proj .reader-bar>[data-act="exit"]{width:36px;height:40px;padding:0;justify-content:center;font-size:0}
+  .reader.tb.proj .reader-bar>[data-act="exit"]::before{content:"×";font-size:22px}
+}
+@media(max-width:380px){
+  .reader.tb.proj .proj-bar .pb-sx,.reader.tb.proj .proj-bar .pb-dx{flex:1 0 100%}
+}
+@media(prefers-reduced-motion:reduce){.reader.tb.proj .tamaghid-table.tb-page-enter,.reader.agbia-reader.proj .tamaghid-table.tb-page-enter{animation:none}}
+
+/* Menu a sinistra (computer): se la finestra è bassa scorre invece di tagliare le ultime voci */
+.side{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}
+.side > *{flex-shrink:0}
+
+/* Fondo: link al bot Telegram */
+.foot-tg-insieme{white-space:nowrap}
+.foot-tg{display:inline-flex;align-items:center;gap:5px;color:var(--navy);font-weight:600;text-decoration:none;white-space:nowrap}
+.foot-tg:hover{text-decoration:underline}
+.foot-tg svg{flex:none}
+
+/* =========================================================
+   Ricerca: filtri per tipo ed estratto del testo (dicembre 2026)
+   ========================================================= */
+.cerca-chips{margin-top:14px;}
+.cerca-chips a.on{background:var(--navy);color:#fff;}
+.cerca-chips a .n{font-weight:500;opacity:.65;margin-left:3px;}
+.li .estratto{display:block;margin-top:4px;color:var(--muted);font-size:13.5px;line-height:1.5;unicode-bidi:plaintext;overflow-wrap:anywhere;}
+.li .estratto.ar{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:15px;}
+.li .estratto.cop{font-family:"Noto Sans Coptic","Segoe UI Historic",serif;font-size:15px;}
+.li .estratto mark{background:var(--gold-soft);color:var(--navy);font-weight:600;border-radius:3px;padding:0 2px;}
+.li.cerca-tutti{justify-content:center;font-weight:600;font-size:14px;color:var(--gold-text);text-decoration:none;}
+.cerca-forse{margin:14px 2px 0;font-size:15px;color:var(--navy);}
+.cerca-forse a{color:var(--gold-text);font-weight:700;}
+
+/* =========================================================
+   Canti: rettangoli che si aprono con le loro scelte (dicembre 2026)
+   ========================================================= */
+.li .av{color:var(--gold)}   /* icone del menu (es. calendario) dorate come la croce, non blu su blu */
+.canti-box{margin-bottom:12px}
+.canti-box > summary{list-style:none;cursor:pointer;border-bottom:0}
+.canti-box > summary::-webkit-details-marker{display:none}
+.canti-box > summary .chev{transition:transform .15s}
+.canti-box[open] > summary .chev{transform:rotate(90deg)}
+.canti-box[open] > summary{border-bottom:1px solid var(--line)}
+/* scelte: rientrate sotto il testo del rettangolo, con una linea dorata che le collega */
+.canti-scelte .li{position:relative;padding:10px 16px 10px 72px}
+.canti-scelte .li::before{content:"";position:absolute;left:36px;top:0;bottom:0;border-left:2px solid var(--gold)}
+.canti-scelte .li:last-child::before{bottom:50%}
+.canti-scelte .li::after{content:"";position:absolute;left:36px;top:50%;width:24px;border-top:2px solid var(--gold)}
+.canti-scelte .li b{font-size:15px}
+
+/* =========================================================
+   Proiettore piccolo, 800x600 (es. Epson EB-S41), dicembre 2026
+   Solo a schermo intero, su uno schermo stretto usato col mouse e in orizzontale
+   (un computer collegato al proiettore, non un telefono): lingue affiancate come sul computer,
+   niente righe tratteggiate del telefono, intestazione e barra compatte per lasciare spazio al testo.
+   ========================================================= */
+@media (max-width: 860px) and (pointer: fine) and (orientation: landscape){
+  .reader.proj{padding:14px 3vw calc(var(--barh, 56px) + 14px)}
+  /* intestazione compatta */
+  .reader.proj .text-head{gap:10px;margin-bottom:4px}
+  .reader.proj .text-head .ico-cross{width:30px;height:30px}
+  .reader.proj .text-head h1{font-size:19px}
+  .reader.proj .text-head .ar{font-size:17px;margin-top:1px}
+  /* lingue affiancate (sul telefono vanno una sotto l'altra) */
+  .reader.proj .tam-line,.reader.proj[data-fit="1"] .tam-line{grid-template-columns:repeat(2,minmax(0,1fr));gap:3vw}
+  .reader.proj .tam-line-3,.reader.proj[data-fit="1"] .tam-line-3{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr)}
+  .reader.tb.proj.langs-it.langs-cop:not(.langs-ar) .tam-line-3,
+  .reader.tb.proj.langs-it.langs-ar:not(.langs-cop) .tam-line-3,
+  .reader.tb.proj.langs-cop.langs-ar:not(.langs-it) .tam-line-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .reader.proj .tam-ar,.reader.proj .tam-line-3 .tam-it,.reader.proj .tam-line-3 .tam-ar,.reader.tb.proj .tam-line-3 .tam-cop{border-top:0;padding-top:0}
+  .reader.proj .tam-row{padding-left:0;padding-right:0}
+  /* Comunione: colonne affiancate, nomi delle lingue solo sulla prima strofa (come sul computer) */
+  .reader.proj .com-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:3vw}
+  .reader.proj .com-grid.com-c3{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr)}
+  .reader.proj .com-grid.com-c1{grid-template-columns:minmax(0,1fr)}
+  .reader.proj .com-col + .com-col{border-top:0;padding-top:0}
+  .reader.proj .com-col::before{display:none}
+  .reader.proj .tam-row.first .com-col::before{display:block}
+  /* barra in basso su una sola riga (se proprio non ci sta va a capo, mai pulsanti uno sopra l'altro) */
+  .reader.proj .proj-bar{gap:6px 8px;padding:7px 10px calc(7px + env(safe-area-inset-bottom, 0px))}
+  .proj-bar .pb-sx,.proj-bar .pb-dx,.proj-bar .ag-nav,.proj-bar .reader-bar{gap:5px;flex-wrap:nowrap}
+  .proj-bar .pb-mid{gap:8px}
+  .proj-bar .ag-nav button,.proj-bar .reader-bar button{font-size:13px;padding:7px 10px}
+  .proj-bar .ag-nav button span{display:none}
+  /* Agbia: Precedente / Menu / Successivo diventano icone, come nella Tasbeha */
+  .reader.agbia-reader.proj .ag-nav button{width:38px;height:36px;padding:0;justify-content:center;font-size:0}
+  .reader.agbia-reader.proj .ag-nav button[data-nav="prev"]::before{content:"‹";font-size:22px}
+  .reader.agbia-reader.proj .ag-nav button[data-nav="next"]::before{content:"›";font-size:22px}
+  .reader.agbia-reader.proj .ag-nav button[data-nav="menu"]{width:auto;padding:0 10px;font-size:13px}
+  .proj-bar .reader-bar .rb-themes button{width:24px;height:24px}
+  .proj-bar .rb-scorri.on,.proj-bar .rb-indietro.on,
+  .reader.proj[data-fit="1"] .proj-bar .rb-scorri,.reader.proj[data-fit="1"] .proj-bar .rb-indietro{font-size:13px;padding:6px 12px}
+  .proj-bar .rb-page-count,.reader.proj[data-fit="1"] .proj-bar .rb-page-count{font-size:13px;min-width:3.4em}
+  .reader.proj .tb-proj-controls{gap:4px}
+  .reader.proj .tb-proj-controls .tb-font-control{font-size:0;gap:0}
+  .reader.proj .tb-proj-controls select{width:66px;height:34px;padding:0 4px;font-size:13px}
+  .reader.proj .tb-language-control summary,.reader.proj .reader-language-controls summary{height:34px;padding:0 9px;font-size:13px;white-space:nowrap}
+}

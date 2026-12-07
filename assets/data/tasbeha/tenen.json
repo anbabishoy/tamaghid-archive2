@@ -1,0 +1,45 @@
+{
+"id": "tenen",
+"tit": "Brano greco per i tre santi fanciulli",
+"ar_tit": "لحن تينين",
+"gruppo": "Le lodi",
+"pagina": 71,
+"voci": [
+{
+"tit": "Brano greco, che vien detto per i tre santi fanciulli, nel mese di kiahk",
+"ar_tit": "لحن تينين",
+"pagina": 71,
+"righe": [
+{
+"it": "Offriamo dunque il sacrificio ed il culto ragionevole, ed innalziamo a te in questo giorno il nostro canto alla tua gloria. O nostro Salvatore: Anania, Azaria e Misaele.",
+"cop": "Tenen `oqen cucian ke thn logikhn> latrian `anapempwmen ceautw chmeron `wdac> `proc do[a cou cwthr hmwn> Ananiac ~Azariac ke Micahl.",
+"ar": "فمن ثم نقدم الذبيحة والعبادة العقلية ونرسل لك فى هذا اليوم التسابيح لدى مجدك يا مخلصنا. حنانيا وعزاريا وميصائيل."
+},
+{
+"it": "I tre fanciulli furono posti in una fornace dal fuco ardente, ma il fuoco non toccò i loro corpi poiché scese un angelo, scosse le vampe del fuoco e li salvò, Sidrac, Misac ed Abdenago.",
+"cop": "Trion paiqon `nje melin natou peroc do[a `m`pcatetou> cwmatoc aggeloc gar cenacel qede> autokiqon `vligarthc> `eleucewn `hmwn> ~Ananiac ~Azariac ke Micahl.",
+"ar": "لما رفعوا ليأخذوا المجد فى أجسادهم انحدر ملاك وأطفأ اللهيب وصيره بارداً عن حنانيا وعزاريا وميصائيل.",
+"r": true
+},
+{
+"it": "I tre benedicevano il Signore, mentre erano in mezzo alla fornace ardente, né poté vincerli il fuoco, poiché vi era tra loro l’angelo del Signore, che li salvò e non permise che alcun male li toccasse, Anania, Azaria, Misaele.",
+"cop": "Eulogoun ton kurion `nje `p]omt> eu'en `qmh; `n;`\\rw `ncate au`w `mpe `pkw\\t `]jemjom `erwou> `paggeloc gar `m~P_ ef\\en teumhte> afno\\em `mmwou> au`w `mpefkalaau `nnefta\\wou>\nAnaniac Azariac ke Micahl.",
+"ar": "كانوا يباركون الرب الثلاثة. إذ هم فى وسط الأتون المتوقد. ولم يقو عليهم الحريق. لأن ملاك الرب كان فى وسطهم وخلصهم. ولم يدع شيئاً من الشر يدركهم. حنانيا وعزاريا وميصائيل."
+},
+{
+"it": "E dopo di aver comunicato coi Santi Misteri gridiamo dicendo: Santo è Iddio, Santo è il Forte, Santo è l’Immortale, colui che ci dà le sue grazie, ed ha pietà della nostra ignoranza, Anania, Azaria, Misaele.",
+"cop": "Menenca `qre`nje `ebolhen nefmucthrion `eqouab enw] `ebol enjw `mmoc>je `fouaab `nsi `pnoute> `fouaab `nsi petjwre> `fouaab `nsi petmou an `mmauatf> pentaf; nan `ebolhen nefhmot af]anahthf `ejen agni`a>\nAnaniac Azariac ke Micahl.",
+"ar": "ومن بعد أن ننال من أسراره المقدسة نصرخ قائلين: قدوس الله. قدوس القوى. قدوس الذى هو وحده غير مائت. الذى أعطانا انعامه وتحنن على عدم معرفتنا. حنانيا وعزاريا وميصائيل.",
+"r": true
+},
+{
+"it": "Lodano e benedicono Iddio sempre.",
+"cop": "Euhwc eu`cmou `eV; `nchou niben.",
+"ar": "وسبحوا وباركوا الله كل حين."
+}
+],
+"id": "brano-greco-che-vien-detto-per-i-tre-san",
+"corto": "Brano greco, che vien…"
+}
+]
+}

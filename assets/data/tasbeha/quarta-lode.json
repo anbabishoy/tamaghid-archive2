@@ -1,0 +1,264 @@
+{
+"id": "quarta-lode",
+"tit": "Quarta Lode",
+"ar_tit": "الهوس الرابع",
+"gruppo": "Le lodi",
+"pagina": 106,
+"voci": [
+{
+"tit": "(Salmo 148)",
+"ar_tit": "المزمور ١٤٨",
+"pagina": 107,
+"righe": [
+{
+"it": "Lodate il Signore dai cieli, Alleluia. Lodatelo dalle altezze.",
+"cop": "`Cmou `e`P[oic `ebol qen nivyou`i allylouia. `Cmou `erof qen nyet[oci.",
+"ar": "سبحوا الرب من السموات هلليلويا. سبحوه فى الأعالى."
+},
+{
+"it": "Lodatelo, voi tutti Suoi angeli, Alleluia. Lodatelo, voi tutte Sue schiere.",
+"cop": "`Cmou `erof nefaggeloc tyrou allylouia. `Cmou `erof nefdunamic tyrou.",
+"ar": "سبحوه يا جميع ملائكته هلليلويا. سبحوه يا جميع جنوده.",
+"r": true
+},
+{
+"it": "Lodatelo, sole e luna, Alleluia. Lodatelo, voi tutte stelle lucenti.",
+"cop": "`Cmou `erof piry nem piioh allylouia. `Cmou `erof niciou tyrou `nte piouwini.",
+"ar": "سبحيه أيتها الشمس والقمر هلليلويا. سبحيه يا جميع كواكب النور."
+},
+{
+"it": "Lodatelo, cieli dei cieli, Alleluia. E acque che state al di sopra dei cieli.",
+"cop": "`Cmou `erof nivyou`i `nte nivyou`i allylouia. Nem nikemwou etca `pswi `nnivyou`i.",
+"ar": "سبحيه يا سماء السموات هلليلويا ويا أيتها المياه التى فوق السموات.",
+"r": true
+},
+{
+"it": "Lodino il nome del Signore, Alleluia. Poiché comandò e furono creati.",
+"cop": "Marou`cmou tyrou `e`vran `m`P[oic allylouia. Je `n;of afjoc ouoh auswpi.",
+"ar": "لتسبح جميعها لإسم الرب هلليلويا. لأنه قال فكانت."
+},
+{
+"it": "A un Suo comando foste creati, Alleluia. Li stabilì per sempre, in eterno.",
+"cop": "`N;of afhonhen ouoh aucwnt allylouia. Aftahw`o `eratou sa `eneh nem sa `eneh `nte pi`eneh.",
+"ar": "وأمر فخلقت هلليلويا. أقامها إلى الأبد وإلى أبد الأبد.",
+"r": true
+},
+{
+"it": "Diede un ordine che non verrà mai meno, Alleluia. Lodate il Signore dalla terra.",
+"cop": "Af,w `nouhwn ouoh `nnefcini allylouia. `Cmou `e`P[oic `ebol qen `pkahi.",
+"ar": "وضع لها أمرا ً فلن تتجاوزه هلليلويا. سبحى الرب من الأرض."
+},
+{
+"it": "Voi mostri marini e tutti gli abissi, Alleluia. Fuoco e grandine, neve e nebbia, vento di tempesta che adempie alla Sua parola.",
+"cop": "Ni`drakwn nem ninoun tyrou allylouia. Ou`,rwm oual ou,iwn ou`,ructalloc ou`pneuma `ncara;you nyet`iri `mpefcaji.",
+"ar": "أيتها التنانين وجميع الأعماق هلليلويا. النار والبَرَد والثلج والجليد والريح العاصفة الصانعة كلمته.",
+"r": true
+},
+{
+"it": "Voi monti e ogni specie di alture, Alleluia. Alberi fruttiferi e tutti voi cedri.",
+"cop": "Nitwou et[oci nem nikalamvwou tyrou allylouia. Ni`ssyn `mfaioutah nem nisencifi tyrou.",
+"ar": "الجبال العالية وجميع الآكام هلليلويا. الأشجار المثمرة وكل الأرز."
+},
+{
+"it": "Voi fiere e ogni specie di bestiame, Alleluia. Rettili e uccelli alati.",
+"cop": "Ni;yrion nem nitebnwou`i tyrou allylouia. Ni[atfi nem nihala] etoi `ntenh.",
+"ar": "الوحوش وكل البهائم هلليلويا. الهوام وكل الطيور ذات الأجنحة.",
+"r": true
+},
+{
+"it": "Re della terra e voi popoli tutti, Alleluia. Principi e tutti voi giudici della terra.",
+"cop": "Niourwou `nte `pkahi nem nilaoc tyrou allylouia. Niar,wn nem niref]hap tyrou `nte `pkahi.",
+"ar": "ملوك الأرض وكل الشعوب هلليلويا. الرؤساء وكل حكام الأرض."
+},
+{
+"it": "Giovani e ragazzi, Alleluia. Vecchi e fanciulli.",
+"cop": "Hanqelsiri nem hanpar;enoc allylouia. Hanqelloi nem han`alwou`i.",
+"ar": "الشُبَّان والعذارى هلليلويا. الشيوخ والصبيان.",
+"r": true
+},
+{
+"it": "Lodino il nome del Signore, Alleluia. Poiché soltanto il Suo nome è sublime.",
+"cop": "Marou`cmou tyrou `e`vran `m`P[oic allylouia. Je af[ici `nje pefran `mmauatf.",
+"ar": "فليسبحوا جميعاً اسم الرب هلليلويا. لأنه قد تعالى اسمه وحده."
+},
+{
+"it": "La Sua maestà è sulla terra e nei cieli, Alleluia. Egli ha innalzato la potenza del Suo popolo.",
+"cop": "Pefouwnh `ebol sop hijen `pkahi nem `n`hryi qen `tve allylouia. `Fna[ici `m`ptap `nte peflaoc.",
+"ar": "شكره كائن على الأرض وفى السماء هلليلويا. ويرفع قرن شعبه.",
+"r": true
+},
+{
+"it": "Lode di tutti i Suoi fedeli, Alleluia. I figli d’Israele, popolo che gli è vicino.",
+"cop": "Ou`cmou `nte nye;ouab tyrou `ntaf allylouia. Nensyri `mPicrayl@ pilaoc et qent `erof.",
+"ar": "سُبحاً لجميع قديسيه هلليلويا. بنى اسرائيل الشعب القريب إليه."
+},
+{
+"it": "Alleluia Alleluia Alleluia",
+"cop": "Allylouia@ allylouia@ allylouia.",
+"ar": "هلليلويا هلليلويا هلليلويا.",
+"r": true
+}
+],
+"cop_tit": "\"almoc =r=m=y",
+"id": "salmo-148",
+"corto": "(Salmo 148)"
+},
+{
+"tit": "(Salmo 149)",
+"ar_tit": "المزمور ١٤٩",
+"pagina": 112,
+"righe": [
+{
+"it": "Cantate al Signore un canto nuovo, Alleluia. Risuoni la sua lode nell'assemblea dei fedeli",
+"cop": "Jw `m`P[oic qen oujw `mberi allylouia. Je `are pef`cmou qen `tekklycia `nte nye;ouab.",
+"ar": "إنشدوا للرب نشيداً جديداً هلليلويا. لأن تسبحته فى بيعة القديسين.",
+"r": true
+},
+{
+"it": "Gioisca Israele nel Suo creatore, Alleluia. Esultino nel loro Re i figli di Sion.",
+"cop": "Marefounof `nje Picrayl `ejen vy`etaf;amiof allylouia. Nensyri `nCiwn marou;elyl `ejen Pououro.",
+"ar": "فليفرح اسرائيل بخالقه هلليلويا. و بنو صهيون فليتهللوا بملكهم."
+},
+{
+"it": "Lodino il Suo nome con la danza, Alleluia. A Lui con timpano e cetra, inneggino.",
+"cop": "Marou`cmou `epefran e;ouab qen ou,oroc allylouia. Qen oukemkem nem ou'altyrion marouer'alin `erof.",
+"ar": "فليسبحوا اسمه القدوس بصفٍ هلليلويا. بدفٍ ومزمار فليرتلوا له.",
+"r": true
+},
+{
+"it": "Poiché il Signore si compiace del Suo popolo, Alleluia. Incorona gli umili di vittoria.",
+"cop": "Je `P[oic na]ma] `ejen peflaoc allylouia. `Fna[ici `nniremraus qen ououjai.",
+"ar": "لأن الرب يُسر بشعبه هلليلويا. يُعلى الودعاء بالخلاص."
+},
+{
+"it": "Esultino i fedeli nella gloria, Alleluia. Facciano festa secondo le loro famiglie.",
+"cop": "Eu`esousou `mmwou `nje nye;ouab qen ou`wou allylouia. Eu`e;elyl `mmwou hijen noumanenkot.",
+"ar": "يفتخر القديسون بمجدٍ هلليلويا. ويتهللون على مضاجعهم.",
+"r": true
+},
+{
+"it": "Le lodi divine sulla loro bocca, Alleluia. E la spada a doppio taglio nella loro mano.",
+"cop": "Ni[ici `nte `Vnou] et,y qen tou`sbwbi allylouia. Hancyfi `nro`cnau et,y qen noujij.",
+"ar": "تعليات الله فى حناجرهم هلليلويا. وسيوف ذات حدين فى أيديهم."
+},
+{
+"it": "Per far vendetta fra le nazioni, Alleluia. Punizione fra i popoli.",
+"cop": "`E`pjin`iri `nou[i`m`psis qen nie;noc allylouia. Nem hancohi qen nilaoc.",
+"ar": "ليصنعوا نقمةً فى الأمم هلليلويا. وتوبيخات فى الشعوب.",
+"r": true
+},
+{
+"it": "Stringere in catene i loro capi, Alleluia. E i loro nobili in ceppi di ferro.",
+"cop": "`E`pjincwnh `nhanourwou qen hanpedyc allylouia. Nem nyettaiyout `ntwou qen hanpedyc `njij `mbenipi.",
+"ar": "ليوثقوا ملوكهم بقيودٍ هلليلويا. وأشرافهم بأغلال للأيدى من حديد."
+},
+{
+"it": "Eseguire su di essi la sentenza già scritta, Alleluia. Un onore è questo per tutti i Suoi fedeli.",
+"cop": "`E`pjin`iri `nqytou `nouhap ef`cqyout allylouia. Pai`wou vai afsop qen nye;ouab tyrou `ntaf.",
+"ar": "ليصنعوا بهم حكماً مكتوباً هلليلويا. هذا المجد كائن فى جميع قديسيه.",
+"r": true
+},
+{
+"it": "Alleluia Alleluia Alleluia",
+"cop": "Allylouia@ allylouia@ allylouia.",
+"ar": "هلليلويا هلليلويا هلليلويا."
+}
+],
+"cop_tit": "\"almoc =r=m=;",
+"id": "salmo-149",
+"corto": "(Salmo 149)"
+},
+{
+"tit": "(Salmo 150)",
+"ar_tit": "المزمور ١٥٠",
+"pagina": 115,
+"righe": [
+{
+"it": "Lodate Dio nel suo santuario, Alleluia.",
+"cop": "`Cmou `e`Vnou] qen nye;ouab tyrou `ntaf allylouia.",
+"ar": "سبحوا الله فى جميع قديسيه، الليلويا."
+},
+{
+"it": "Lodatelo nel firmamento della sua potenza, Alleluia.",
+"cop": "`Cmou `erof qen pitajro `nte tefjom allylouia.",
+"ar": "سبحوه فى جلد قوته، الليلويا.",
+"r": true
+},
+{
+"it": "Lodatelo per le sue forti imprese, Alleluia.",
+"cop": "`Cmou `erof `e`hryi hijen tefmetjwri allylouia",
+"ar": "سبحوه على مقدرته، الليلويا."
+},
+{
+"it": "Lodatelo per l’immensa sua grandezza, Alleluia.",
+"cop": "`Cmou `erof kata `p`asai `nte tefmetnis] allylouia.",
+"ar": "سبحوه ككثرة عظمته، الليلويا.",
+"r": true
+},
+{
+"it": "Lodatelo con squilli di tromba, Alleluia.",
+"cop": "`Cmou `erof qen ou`cmy `ncalpiggoc allylouia.",
+"ar": "سبحوه بصوت البوق، الليلويا."
+},
+{
+"it": "Lodatelo con arpa e cetra, Alleluia.",
+"cop": "`Cmou `erof qen ou'altyrion nem ouku;ara allylouia.",
+"ar": "سبحوه بمزمارٍ وقيثارة، الليلويا.",
+"r": true
+},
+{
+"it": "Lodatelo con timpani e danze, Alleluia.",
+"cop": "`Cmou `erof qen hankemkem nem han,oroc allylouia.",
+"ar": "سبحوه بدفوف وصفوف، الليلويا."
+},
+{
+"it": "Lodatelo sulle corde e sui flauti, Alleluia.",
+"cop": "`Cmou `erof qen hankap nem ouorganon allylouia.",
+"ar": "سبحوه بأوتار وأرغن، الليلويا.",
+"r": true
+},
+{
+"it": "Lodatelo con cembali squillanti, Alleluia.",
+"cop": "`Cmou `erof qen hankumbalon `enece tou`cmy allylouia.",
+"ar": "سبحوه بصنوج حسنة الصوت، الليلويا."
+},
+{
+"it": "Lodatelo con cembali sonori, Alleluia.",
+"cop": "`Cmou `erof qen hankumbalon `nte oueslylou`i allylouia.",
+"ar": "سبحوه بصنوج التهليل، الليلويا.",
+"r": true
+},
+{
+"it": "Ogni essere che ha respiro dia lode al Signore, Alleluia.",
+"cop": "Nifi niben marou`cmou tyrou `e`vran `m`P[oic Pennou] allylouia.",
+"ar": "كل نسمة فلتسبح اسم الرب إلهنا، الليلويا."
+},
+{
+"it": "Gloria al Padre, al Figlio ed allo Spirito Santo, Alleluia.",
+"cop": "Doxa Patri ke `Uiw ke `Agiw `Pneumati allylouia.",
+"ar": "المجد للآب والإبن والروح القدس، الليلويا.",
+"r": true
+},
+{
+"it": "Ora e sempre e nei secoli dei secoli, Amen. Alleluia.",
+"cop": "Ke nun ke `a`i ke ic touc `e`wnac twn `e`wnwn `amyn allylouia.",
+"ar": "الأن وكل أوان وإلى دهر الداهرين أمين، الليلويا."
+},
+{
+"it": "Alleluia, alleluia, Gloria al nostro Dio, Alleluia.",
+"cop": "Allylouia@ =a=l. Doxa ci `o :eoc `ymwn allylouia.",
+"ar": "الليلويا الليلويا المجد لإلهنا، الليلويا.",
+"r": true
+},
+{
+"it": "Alleluia, alleluia, Gloria al nostro Dio, Alleluia.",
+"cop": "Allylouia@ =a=l. Pi`wou va Pennou] pe allylouia.",
+"ar": "الليلويا الليلويا المجد لإلهنا، الليلويا."
+}
+],
+"cop_tit": "\"almoc =r=n",
+"id": "salmo-150",
+"corto": "(Salmo 150)"
+}
+]
+}

@@ -1,0 +1,11 @@
+ErrorDocument 404 /404.php
+RedirectMatch 404 ^/\.ftp-deploy-sync-state\.json$
+RedirectMatch 404 ^/admin/data/
+# Indice della ricerca (lo crea includes/ricerca.php): non si apre dal browser
+RedirectMatch 404 ^/cache/
+
+# Sempre in https (Altervista sta dietro un proxy: lo schema originale arriva in X-Forwarded-Proto;
+# si rimanda solo se dice esplicitamente http, così non si può creare un giro infinito)
+RewriteEngine On
+RewriteCond %{HTTP:X-Forwarded-Proto} =http
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]

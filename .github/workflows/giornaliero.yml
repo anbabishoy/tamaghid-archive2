@@ -1,0 +1,42 @@
+name: Letture delle 8 (bot Telegram)
+
+# Ogni mattina manda Mattutino, Messa e Sinassario agli iscritti del bot (/iscriviti).
+# GitHub usa l'ora UTC e può partire con qualche minuto di ritardo, quindi:
+# - 7:50 di Roma (5:50 UTC con l'ora legale, 6:50 UTC con l'ora solare): aspetta le 8:00 e invia;
+# - 8:30 di Roma (6:30 / 7:30 UTC): secondo tentativo, invia solo se il primo è saltato.
+# - di riserva (8:17, 9:17, 11:17, 13:17 UTC): GitHub a volte parte con ore di ritardo o salta delle partenze;
+#   la prima che arriva dopo le 8 invia (se non è già fatto), le altre si fermano subito.
+# L'orario troppo presto (per il cambio d'ora) si ferma subito.
+# In più cron-job.org alle 7:55 di Roma avvia questa automazione con la scelta "tutti" (invio vero),
+# perché gli orari di GitHub a volte partono con ore di ritardo. Non si invia mai due volte lo stesso giorno.
+on:
+  schedule:
+    - cron: "50 5,6 * * *"
+    - cron: "30 6,7 * * *"
+    - cron: "17 8,9,11,13 * * *"
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: "it / ar = invio di prova SOLO al proprietario in quella lingua; tutti = invio vero agli iscritti (lo usa cron-job.org)"
+        type: choice
+        options: [it, ar, tutti]
+        default: it
+
+concurrency:
+  group: giornaliero
+  cancel-in-progress: false
+
+jobs:
+  invia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_OWNER_ID: ${{ secrets.TELEGRAM_OWNER_ID }}
+      PROVA: ${{ inputs.prova }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: .github/scripts
+      - name: Invia le letture
+        run: python3 .github/scripts/giornaliero.py

@@ -1,0 +1,353 @@
+[
+ {
+  "id": "introduzione",
+  "tit": "Introduzione della Lode di mezzanotte",
+  "ar_tit": "مقدمة تسبحة نصف الليل",
+  "gruppo": "Le lodi",
+  "pagina": 3,
+  "voci": 1,
+  "righe": 26
+ },
+ {
+  "id": "resurrezione",
+  "tit": "Lode per la Resurrezione",
+  "ar_tit": "مديح القيامة",
+  "gruppo": "Le lodi",
+  "pagina": 13,
+  "voci": 1,
+  "righe": 46
+ },
+ {
+  "id": "prima-lode",
+  "tit": "Prima Lode",
+  "ar_tit": "الهوس الأول",
+  "gruppo": "Le lodi",
+  "pagina": 26,
+  "voci": 1,
+  "righe": 24
+ },
+ {
+  "id": "lobsh-prima-lode",
+  "tit": "Spiegazione (Lobsh) della Prima Lode",
+  "ar_tit": "",
+  "gruppo": "Le lodi",
+  "pagina": 35,
+  "voci": 1,
+  "righe": 9
+ },
+ {
+  "id": "seconda-lode",
+  "tit": "Seconda Lode",
+  "ar_tit": "الهوس الثانى",
+  "gruppo": "Le lodi",
+  "pagina": 39,
+  "voci": 1,
+  "righe": 28
+ },
+ {
+  "id": "lobsh-seconda-lode",
+  "tit": "Spiegazione (Lobsh) della Seconda Lode",
+  "ar_tit": "",
+  "gruppo": "Le lodi",
+  "pagina": 45,
+  "voci": 1,
+  "righe": 12
+ },
+ {
+  "id": "terza-lode",
+  "tit": "Terza Lode",
+  "ar_tit": "الهوس الثالث",
+  "gruppo": "Le lodi",
+  "pagina": 50,
+  "voci": 2,
+  "righe": 40
+ },
+ {
+  "id": "tre-fanciulli",
+  "tit": "Canto dei tre santi fanciulli",
+  "ar_tit": "ابصالية للثلاثة فتية القديسين",
+  "gruppo": "Le lodi",
+  "pagina": 62,
+  "voci": 1,
+  "righe": 24
+ },
+ {
+  "id": "tenen",
+  "tit": "Brano greco per i tre santi fanciulli",
+  "ar_tit": "لحن تينين",
+  "gruppo": "Le lodi",
+  "pagina": 71,
+  "voci": 1,
+  "righe": 5
+ },
+ {
+  "id": "introduzione-commemorazione",
+  "tit": "Introduzione della Commemorazione dei santi",
+  "ar_tit": "مقدمة المجمع",
+  "gruppo": "Le lodi",
+  "pagina": 77,
+  "voci": 1,
+  "righe": 6
+ },
+ {
+  "id": "commemorazione",
+  "tit": "Commemorazione dei santi",
+  "ar_tit": "مجمع القديسين",
+  "gruppo": "Le lodi",
+  "pagina": 80,
+  "voci": 1,
+  "righe": 75
+ },
+ {
+  "id": "quarta-lode",
+  "tit": "Quarta Lode",
+  "ar_tit": "الهوس الرابع",
+  "gruppo": "Le lodi",
+  "pagina": 106,
+  "voci": 3,
+  "righe": 41
+ },
+ {
+  "id": "psali-domenica-1",
+  "tit": "Prima Psali della domenica",
+  "ar_tit": "إبصالية الأحد (آى ناهتى)",
+  "gruppo": "Psali Adam",
+  "pagina": 119,
+  "voci": 1,
+  "righe": 24
+ },
+ {
+  "id": "psali-domenica-2",
+  "tit": "Seconda Psali della domenica",
+  "ar_tit": "إبصالية الأحد الثانية (آى كوتى)",
+  "gruppo": "Psali Adam",
+  "pagina": 126,
+  "voci": 1,
+  "righe": 32
+ },
+ {
+  "id": "psali-lunedi",
+  "tit": "Psali del lunedì",
+  "ar_tit": "إبصالية الإثنين",
+  "gruppo": "Psali Adam",
+  "pagina": 135,
+  "voci": 1,
+  "righe": 31
+ },
+ {
+  "id": "psali-martedi",
+  "tit": "Psali del martedì",
+  "ar_tit": "إبصالية الثلاثاء",
+  "gruppo": "Psali Adam",
+  "pagina": 144,
+  "voci": 1,
+  "righe": 12
+ },
+ {
+  "id": "introduzione-theotokie-adam",
+  "tit": "Introduzione alle Theotokie Adam",
+  "ar_tit": "مقدمة الثيؤطوكيات الآدام",
+  "gruppo": "Theotokie Adam",
+  "pagina": 148,
+  "voci": 1,
+  "righe": 4
+ },
+ {
+  "id": "theotokia-domenica",
+  "tit": "Theotokia della domenica",
+  "ar_tit": "ثيؤطوكية يوم الأحد",
+  "gruppo": "Theotokie Adam",
+  "pagina": 151,
+  "voci": 29,
+  "righe": 193
+ },
+ {
+  "id": "theotokia-lunedi",
+  "tit": "Theotokia del lunedì",
+  "ar_tit": "ثيؤطوكية يوم الإثنين",
+  "gruppo": "Theotokie Adam",
+  "pagina": 210,
+  "voci": 2,
+  "righe": 57
+ },
+ {
+  "id": "theotokia-martedi",
+  "tit": "Theotokia del martedì",
+  "ar_tit": "ثيؤطوكية يوم الثلاثاء",
+  "gruppo": "Theotokie Adam",
+  "pagina": 227,
+  "voci": 2,
+  "righe": 56
+ },
+ {
+  "id": "chiusura-theotokie-adam",
+  "tit": "Chiusura delle Theotokie Adam",
+  "ar_tit": "ختام الثيؤطوكيات الآدام",
+  "gruppo": "Theotokie Adam",
+  "pagina": 243,
+  "voci": 1,
+  "righe": 17
+ },
+ {
+  "id": "psali-mercoledi",
+  "tit": "Psali del mercoledì",
+  "ar_tit": "إبصالية الأربعاء",
+  "gruppo": "Psali Watos",
+  "pagina": 250,
+  "voci": 1,
+  "righe": 14
+ },
+ {
+  "id": "psali-giovedi",
+  "tit": "Psali del giovedì",
+  "ar_tit": "إبصالية الخميس",
+  "gruppo": "Psali Watos",
+  "pagina": 255,
+  "voci": 1,
+  "righe": 11
+ },
+ {
+  "id": "psali-venerdi",
+  "tit": "Psali del venerdì",
+  "ar_tit": "إبصالية الجمعة",
+  "gruppo": "Psali Watos",
+  "pagina": 259,
+  "voci": 1,
+  "righe": 12
+ },
+ {
+  "id": "psali-sabato",
+  "tit": "Psali del sabato",
+  "ar_tit": "إبصالية السبت",
+  "gruppo": "Psali Watos",
+  "pagina": 263,
+  "voci": 1,
+  "righe": 34
+ },
+ {
+  "id": "introduzione-theotokie-watos",
+  "tit": "Introduzione alle Theotokie Watos",
+  "ar_tit": "مقدمة الثيؤطوكيات الواطس",
+  "gruppo": "Theotokie Watos",
+  "pagina": 270,
+  "voci": 1,
+  "righe": 2
+ },
+ {
+  "id": "theotokia-mercoledi",
+  "tit": "Theotokia del mercoledì",
+  "ar_tit": "ثيؤطوكية يوم الأربعاء",
+  "gruppo": "Theotokie Watos",
+  "pagina": 273,
+  "voci": 2,
+  "righe": 51
+ },
+ {
+  "id": "theotokia-giovedi",
+  "tit": "Theotokia del giovedì",
+  "ar_tit": "ثيؤطوكية يوم الخميس",
+  "gruppo": "Theotokie Watos",
+  "pagina": 289,
+  "voci": 2,
+  "righe": 75
+ },
+ {
+  "id": "theotokia-venerdi",
+  "tit": "Theotokia del venerdì",
+  "ar_tit": "ثيؤطوكية يوم الجمعة",
+  "gruppo": "Theotokie Watos",
+  "pagina": 311,
+  "voci": 2,
+  "righe": 39
+ },
+ {
+  "id": "theotokia-sabato",
+  "tit": "Theotokia del sabato",
+  "ar_tit": "ثيؤطوكية يوم السبت",
+  "gruppo": "Theotokie Watos",
+  "pagina": 323,
+  "voci": 2,
+  "righe": 55
+ },
+ {
+  "id": "chiusura-theotokie-watos",
+  "tit": "Chiusura delle Theotokie Watos",
+  "ar_tit": "ختام الثيؤطوكيات الواطس",
+  "gruppo": "Theotokie Watos",
+  "pagina": 339,
+  "voci": 1,
+  "righe": 13
+ },
+ {
+  "id": "chiusura",
+  "tit": "La chiusura",
+  "ar_tit": "ختام التسبحة",
+  "gruppo": "Chiusura",
+  "pagina": 344,
+  "voci": 4,
+  "righe": 54
+ },
+ {
+  "id": "psali-adam-quaresima",
+  "tit": "Psali Adam per il santo Digiuno quaresimale",
+  "ar_tit": "",
+  "gruppo": "Psali per le feste",
+  "pagina": 352,
+  "voci": 1,
+  "righe": 24
+ },
+ {
+  "id": "psali-watos-quaresima",
+  "tit": "Psali Batos per il santo Digiuno quaresimale",
+  "ar_tit": "",
+  "gruppo": "Psali per le feste",
+  "pagina": 359,
+  "voci": 1,
+  "righe": 21
+ },
+ {
+  "id": "psali-adam-resurrezione",
+  "tit": "Psali Adam per la Resurrezione e i Cinquanta giorni",
+  "ar_tit": "إبصالية آدام تقال فى عيد القيامة والخمسين",
+  "gruppo": "Psali per le feste",
+  "pagina": 367,
+  "voci": 1,
+  "righe": 24
+ },
+ {
+  "id": "psali-watos-resurrezione",
+  "tit": "Psali Batos per la Resurrezione e i Cinquanta giorni",
+  "ar_tit": "إبصالية واطس تقال فى عيد القيامة والخمسين",
+  "gruppo": "Psali per le feste",
+  "pagina": 374,
+  "voci": 1,
+  "righe": 24
+ },
+ {
+  "id": "psali-adam-apostoli",
+  "tit": "Psali Adam per il digiuno degli Apostoli",
+  "ar_tit": "إبصالية آدام تقال فى صوم الآباء الرسل",
+  "gruppo": "Psali per le feste",
+  "pagina": 383,
+  "voci": 1,
+  "righe": 24
+ },
+ {
+  "id": "psali-watos-apostoli",
+  "tit": "Psali Watos per il digiuno degli Apostoli",
+  "ar_tit": "إبصالية واطس تقال فى صوم الآباء الرسل",
+  "gruppo": "Psali per le feste",
+  "pagina": 390,
+  "voci": 1,
+  "righe": 24
+ },
+ {
+  "id": "dossologia-adam",
+  "tit": "Dossologia Adam",
+  "ar_tit": "ذكصولوجية باكر آدام",
+  "gruppo": "Dossologia",
+  "pagina": 397,
+  "voci": 8,
+  "righe": 85
+ }
+]

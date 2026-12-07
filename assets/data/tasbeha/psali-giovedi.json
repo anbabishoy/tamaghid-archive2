@@ -1,0 +1,78 @@
+{
+"id": "psali-giovedi",
+"tit": "Psali del giovedì",
+"ar_tit": "إبصالية الخميس",
+"gruppo": "Psali Watos",
+"pagina": 255,
+"voci": [
+{
+"tit": "Psali Batos al Signore Gesù sulla Theotokia del giovedì",
+"ar_tit": "إبصالية الخميس ( ليبون غار)",
+"pagina": 255,
+"righe": [
+{
+"it": "Inoltre o amici miei, rigettiamo da noi i cattivi desideri del nostro cuore, i quali ci trascinano al peccato.\n",
+"cop": "Loipon gar `w namenra]@ marenhiou`i `ebol haron@ `nnen`ouws `nhyt ethwou@ etcwk `mmon `eqoun `evnobi.",
+"ar": "وأيضا يا أحبائى فلنطرح عنا ميول قلوبنا الرديئة التى تجذبنا الى الخطيئة"
+},
+{
+"it": "Benediciamo incessantemente il nome di salvezza del Nostro Signore Gesù Cristo e gridiamo dicendo:\n",
+"cop": "`Nten`cmou `epiran `noujai@ `nte pen=o=c I=y=c P=,=c@ qen ounis] `mmet`a;mounk@ enws `ebol enjw `mmoc.",
+"ar": "ولنبارك إسم الخلاص الذى لربنا يسوع المسيح بدون انقطاع صارخين قائلين"
+},
+{
+"it": "Mio Signore Gesù Cristo, nato dal Padre prima di tutti i secoli, abbi pietà di noi secondo la tua grande misericordia.",
+"cop": "Je pa=o=c I=y=c P=,=c@ pimici `ebolqen `Viwt@ qajwou `nni`ewn tyrou@ nai nan kata peknis] `nnai.",
+"ar": "يا ربى يسوع المسيح المولود من الآب قبل كل الدهور ارحمنا كعظيم رحمتك",
+"r": true
+},
+{
+"it": "Mio Signore Gesù Cristo, che nascesti da una Vergine in Betlemme di Giuda, salvaci ed abbi pietà di noi.",
+"cop": "Pa=o=c I=y=c P=,=c @ vy`etacmacf `nje ]Par;enoc@ qen By;leem `nte ]Iode`a@ cw] `mmon ouoh nai nan.",
+"ar": "ياربى يسوع المسيح الذى ولدته العذراء فى بيت لحم اليهودية خلصنا وارحمنا",
+"r": true
+},
+{
+"it": "Mio Signore Gesù Cristo, battezzato nel Giordano, purifica le nostre anime da ogni macchia di peccato.\n",
+"cop": "Pa=o=c I=y=c P=,=c @ vy`etaf[iwmc qen piIordanyc@ ek`etoubo `nnen'u,y@ `ebolha `p;wleb `nte `vnobi.",
+"ar": "ياربى يسوع المسيح الذى اعتمد فى الأردن طهر نفوسنا من دنس الخطية"
+},
+{
+"it": "Mio Signore Gesù Cristo, che digiunasti per noi quaranta giorni e quaranta notti, salvaci ed abbi pietà di noi.\n",
+"cop": "Pa=o=c I=y=c P=,=c @ vy`etaf`ernycteuin `e`hryi `ejwn@ `n`hme `n`ehoou nem `hme `n`ejwrh@ cw] `mmon ouoh nai nan.",
+"ar": "ياربى يسوع المسيح الذى صام عنا أربعين يوما وأربعين ليلة خلصنا وارحمنا"
+},
+{
+"it": "Mio Signore Gesù Cristo, sospeso alla croce, calpesta il demonio sotto i nostri piedi.",
+"cop": "Pa=o=c I=y=c P=,=c@ vy`etau`asf `epi`ctauroc@ `ekeqomqem `m`pCatanac@ capecyt `nnen[alauj.",
+"ar": "ياربى يسوع المسيح الذى صلب على الصليب اسحق الشيطان تحت اقدامنا",
+"r": true
+},
+{
+"it": "Mio Signore Gesù Cristo, che fosti posto in un sepolcro, annienta in noi lo stimolo della morte.",
+"cop": "Pa=o=c I=y=c P=,=c@ vy`etau,af qen pi`mhau@ ek`eqomqem `n`qryi `nqyten@ `n]couri `nte `vmou.",
+"ar": "ياربى يسوع المسيح الذى وضع فى القبر إكسر هنا شوكة الموت",
+"r": true
+},
+{
+"it": "Mio Signore Gesù Cristo, risorto tra i morti, e asceso ai cieli, risuscitaci nella tua forza.\n",
+"cop": "Pa=o=c I=y=c P=,=c@ vy `etaftwnf `ebolqen ny`e;mwout@ afsenaf `e`pswi `enivyou`i@ ek`etounocten qen tekjom.",
+"ar": "ياربى يسوع المسيح الذى قام من بين الأموات وصعد الى السموات اقمنا بموتك"
+},
+{
+"it": "Mio Signore Gesù Cristo, che verrai nella tua seconda apparizione, sii buono con noi, nel tuo terribile tribunale.\n",
+"cop": "Pa=o=c I=y=c P=,=c@ vy`e;nyou qen tefmah`cnou] `mparouci`a@ `ariou`i `n`agapy neman@ qen pekbyma etoi `nho].",
+"ar": "ياربى يسوع المسيح الأتى فى ظهوره الثانى اصنع معنا محبة فى منبرك المخوف"
+},
+{
+"it": "Poiché per la tua sola volontà e la compiacenza del Padre e dello Spirito Santo sei venuto e ci hai salvati.",
+"cop": "Je qen pekouws `mmin `mmok@ nem `p]ma] `mPekiwt@ nem pi`Pneuma =e=;=u@ ak`i ouoh akcw] `mmon.",
+"ar": "لأنك بإرادتك وحدك ومسرة أبيك والروح القدس أتيت وخلصتنا",
+"r": true
+}
+],
+"id": "psali-batos-al-signore-gesu-sulla-theoto",
+"corto": "Psali Batos al Signore…"
+}
+]
+}

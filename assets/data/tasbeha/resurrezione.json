@@ -1,0 +1,267 @@
+{
+"id": "resurrezione",
+"tit": "Lode per la Resurrezione",
+"ar_tit": "مديح القيامة",
+"gruppo": "Le lodi",
+"pagina": 13,
+"voci": [
+{
+"tit": "Lode per la resurrezione che si recita dalla festa della Resurrezione alla fine del mese di Hatur",
+"ar_tit": "مديح القيامة المقدسة: (لحن تين ناف)",
+"pagina": 13,
+"righe": [
+{
+"it": "Guardiamo a Cristo risorto, e adoriamo il Santo Signore Gesù Cristo il quale è senza peccato egli solo.",
+"cop": "Tennau `e`T`anactacic `mPi`,rictoc ouoh tenouwst `mvye;ouab Iycouc Pi`,rictoc Pen[oic@ vyetoi `na;nobi `mmauatf.",
+"ar": "نَنظُر إلى قيامة المسيح ونسجد للقدوس يسوع المسيح ربنا الذى بلا خطية وحده."
+},
+{
+"it": "Adoriamo la tua Croce, lodiamo e glorifichiamo la tua Resurrezione.",
+"cop": "Tenouwst `mPek`ctauroc `w Pi`,rictoc@ tenhwc ten]`wou `nTek`anactacic.",
+"ar": "نسجد لصليبك أيها المسيح نسبح ونمجد قيامتك."
+},
+{
+"it": "Tu infatti sei il nostro Dio, e non conosciamo altro eccetto che te: e nel tuo nome siamo chiamati.",
+"cop": "Je `n;ok gar pe Pennou]@ ouoh `ntencwoun `nkeouai an `ebyl `erok@ ouoh qen pekran cemou] `eron.",
+"ar": "لأنك أنت هو إلهنا ولا نعرف أحداً سواك وباسمك دُعينا."
+},
+{
+"it": "Gloria al Padre al Figlio e allo Spirito Santo.",
+"cop": "Doxa Patri ke `Uiw ke `Agiw `Pneumati.",
+"ar": "المجد للآب ..."
+},
+{
+"it": "Venite tutti, o fedeli, per adorare la Resurrezione del Cristo:",
+"cop": "`Amwini tyrou nipictoc `ntenouwst `n`T`anactacic `mPi`,rictoc.",
+"ar": "تعالوا يا جميع المؤمنين لنسجد لقيامة المسيح.",
+"r": true
+},
+{
+"it": "infatti per mezzo della sua Croce è venuta la gioia in tutto il mondo.",
+"cop": "Je hyppe `ebol hiten Pef`ctauaroc@ af`i `nje `vrasi `eqoun `epikocmoc tyrf.",
+"ar": "لأن من قبل صليبه دخل الفرح إلى العالم كله.",
+"r": true
+},
+{
+"it": "Benediciamo il Signore in tutti i tempi, e glorifichiamo la sua Resurrezione:",
+"cop": "Maren`cmou `e`P[oic `ncyou niben@ ouoh `nten]`wou `nTef`anactacic.",
+"ar": "فلنبارك الرب كل حين ونمجد قيامته",
+"r": true
+},
+{
+"it": "invero ha sofferto con pazienza, ed ha calpestato la morte per mezzo della sua morte.",
+"cop": "Je aferhupomonin ouoh afqomqem `m`vmou hiten Pefmou.",
+"ar": "لأنه صبر وسحق الموت بموته.",
+"r": true
+},
+{
+"it": "Ora…",
+"cop": "Ke nun ...",
+"ar": "الآن ...",
+"r": true
+},
+{
+"it": "Tutte le gioie ti convengono o Madre di Dio: infatti per mezzo tuo è tornato Adamo nel Paradiso:",
+"cop": "Nirasi tyrou cetwmi `ero `w };e`otokoc. Je `ebol hito] autac;o `n`Adam `ePiparadicoc.",
+"ar": "كل الأفراح تليق بكِ يا والدة الإله لأنه من قِبلك أُرجع آدم الى الفردوس."
+},
+{
+"it": "ha ricevuto Eva consolazione per la tristezza:",
+"cop": "`Eac[i `noucolcel `nje `Eua `e`vma `mpec`mkah`nhyt",
+"ar": "ونالت الزينة حواء عوض حزنها."
+},
+{
+"it": "ha ricevuto la libertà un’altra volta, a causa tua, e la salvezza nei secoli.",
+"cop": "`Eac[i `n]`eleu;eria `nkecop@ e;by] nem pioujai `n`e`wnion.",
+"ar": "وأخذت الحرية دفعة أخرى من أجلكِ والخلاص الدهرى."
+},
+{
+"it": "Anche noi ti glorifichiamo come un tesoro della resurrezione:",
+"cop": "`Anon de hwn maren]`wou ne@ hwc ou`aho `nte }`anactacic.",
+"ar": "ونحن أيضاً فلنمجدك ككنز القيامة."
+},
+{
+"it": "salve dunque al tesoro sigillato, per il quale siamo stati riempiti di vita,",
+"cop": "Je ,ere pi;ucauroc ettob `etaner`apoleuin `mpiwnq `ebol hitotf.",
+"ar": "السلام للكنز المختوم الذى امتلأنا بالحياة من قبله."
+},
+{
+"it": "salve a colei che ha generato a noi il Cristo nostro Dio e ci ha dato la vita per mezzo della sua Resurrezione.",
+"cop": "<ere ;y`etacmici nan `mPi`,rictoc Pennou]@ ouoh af] nan `mpiwnq `ebol hiten Tef`anactacic.",
+"ar": "السلام للتى ولدت لنا المسيح إلهنا وأعطانا الحياة من قبل قيامته."
+},
+{
+"it": "Sii benedetto o Signore, insegnaci le tue verità.",
+"cop": "`K`cmarwout `P[oic@ ma`tcaboi `enekme;myi.",
+"ar": "مبارك أنت يارب علمنى عدلك"
+},
+{
+"it": "Gli eserciti angelici si sono meravigliati nel vederti e nell’averti contato tra i morti,",
+"cop": "Ni`c`tratia `naggelikon autwmt qen `pjin`;rounau `erok `eauopk nem nirefmwout.",
+"ar": "الجنود الملائكية بهتوا عندما رأوك حُسِبتَ مع الأموات.",
+"r": true
+},
+{
+"it": "e hai frantumato la forza della morte, o Salvatore:",
+"cop": "Ouoh akqomqem `n]jom `nte `vmou `w Picwtyr.",
+"ar": "وحطمت قوة الموت أيها المخلص.",
+"r": true
+},
+{
+"it": "ed hai risuscitato Adamo con te, e lo hai liberato dall’inferno.",
+"cop": "Ouoh aktounoc `Adam nemak ouoh akaif `nremhe `ebol qen `Amen].",
+"ar": "وأقمت أدم معك واعتقته من الجحيم.",
+"r": true
+},
+{
+"it": "Sii benedetto o Signore, insegnaci le tue verità.",
+"cop": "`K`cmarwout `P[oic@ ma`tcaboi `enekme;myi.",
+"ar": "مبارك أنت يارب علمنى عدلك",
+"r": true
+},
+{
+"it": "Perché mischiate gli unguenti coi gemiti e coi pianti, o discepoli del Signore?",
+"cop": "E;be ou nicojen nem ninehpi nem nirimi teten;wt `mmwou nem nou`eryou@ `w nima;ytyc `nte `P[oic.",
+"ar": "لماذا الطيب والنحيب والبكاء تمزجنها مع بعضها يا تلميذات الرب."
+},
+{
+"it": "Disse l’angelo risplendente presso il sepolcro alle donne che portavano gli unguenti:",
+"cop": "Peje piaggeloc ethiebryj `ebol qaten pi`mhau `nnihiomi `mfaicojen@",
+"ar": "قال الملاك اللامع عند القبر للنسوة حاملات الطيب."
+},
+{
+"it": "<<Osservate dunque e sappiate che il Salvatore è risorto di tra i morti>>.",
+"cop": "`anau de `n;wten ouoh `ari`emi@ je af`ohi `eratf `nje Picwtyr ouoh aftwnf `ebol qen nye;mwout.",
+"ar": "انظرن أنتن واعلمن أنه قد نهض المخلص وقام من الأموات."
+},
+{
+"it": "Sii benedetto o Signore, insegnaci le tue verità.",
+"cop": "`K`cmarwout `P[oic@ ma`tcaboi `enekme;myi.",
+"ar": "مبارك أنت يارب علمنى عدلك"
+},
+{
+"it": "Di mattina andarono con molta fretta verso il sepolcro le donne che portavano gli unguenti, piangendo:",
+"cop": "`Nswrp `emasw auiyc `mmwou `epek`mhau@ `nje nihiomi `mfaicojen eunehpi.",
+"ar": "باكرًا جدًا أسرعت إلى قبرك النسوة حاملات الطيب ينُحنَ.",
+"r": true
+},
+{
+"it": "ma stava ritto innanzi a loro l’angelo e diceva:",
+"cop": "Alla af`ohi `eratf hijwou `nje piaggeloc efjw `mmoc nwou@",
+"ar": "لكن وقف بهن الملاك قائلًا لهُن.",
+"r": true
+},
+{
+"it": "<< Il tempo delle lacrime è cessato, non piangete: ma annunciate la resurrezione agli apostoli >>.",
+"cop": "je `pcyou `mpirimi@ afheri `mperrimi@ alla `arihiwis `n}`anactacic `nni`apoctoloc.",
+"ar": "ان زمان البكاء قد انقضى لا تبكين بل بشرن بالقيامة للرسل.",
+"r": true
+},
+{
+"it": "Sii benedetto o Signore, insegnaci le tue verità.",
+"cop": "`K`cmarwout `P[oic@ ma`tcaboi `enekme;myi.",
+"ar": "مبارك أنت يارب علمنى عدلك",
+"r": true
+},
+{
+"it": "Le donne che portavano gli unguenti vennero al tuo sepolcro con l’incenso, o Salvatore,",
+"cop": "Nihiomi `mfaicojen au`i `epek`mhau nem pi`c;oinoufi `w Picwtyr.",
+"ar": "النسوة حاملات الطيب أتين الى قبرك مع البخور أيها المخلص."
+},
+{
+"it": "ed ascoltarono l’angelo che diceva loro:",
+"cop": "Ouoh aucwtem `epiaggeloc efjw `mmoc nwou@",
+"ar": "وسمعن الملاك قائلًا لهن."
+},
+{
+"it": "<< Perché cercate il vivo tra i morti?",
+"cop": "je e;be ou tetenkw] `nca vyetonq nem nirefmwout.",
+"ar": "لماذا تطلبن الحى مع الأموات"
+},
+{
+"it": "Ed egli come Dio è risorto dal sepolcro >>.",
+"cop": "Ouoh `n;of hwc Nou] aftwnf `ebol qen pi`mhau.",
+"ar": "وهو كإله قام من القبر"
+},
+{
+"it": "Gloria al Padre...",
+"cop": "Doxa Patri ke `Uiw ke `Agiw `Pneumati.",
+"ar": "المجد للآب.."
+},
+{
+"it": "Adoriamo il Padre e il Figlio e lo Spirito Santo nelle unità di sostanza",
+"cop": "Tenouwst `m`Viwt nem `Psyri nem Pi`pneuma e;ouab@ qen ]metouai `nte ]oucia.",
+"ar": "نسجد للآب والإبن والروح القدس فى وحدانية الجوهر",
+"r": true
+},
+{
+"it": "e gridiamo coi Cherubini: <<Santo, Santo, Santo sei tu o Signore >>.",
+"cop": "Ouoh `ntenws `ebol nem Ni,eroubim@ je `,ouab `,ouab `,ouab `n;ok `P[oic.",
+"ar": "ونصرخ مع الشاروبيم قائلين قدوس قدوس قدوس أنت يارب",
+"r": true
+},
+{
+"it": "Ora e sempre nei secoli dei secoli amen.",
+"cop": "Ke nun ke `a`i ke ic touc `e`wnac twn `e`wnwn@ `amyn.",
+"ar": "الآن وكل أوان وإلى دهر الدهور آمين.",
+"r": true
+},
+{
+"it": "Adoriamo il Padre e il Figlio e lo Spirito Santo nelle unità di sostanza",
+"cop": "Tenouwst `m`Viwt nem `Psyri nem Pi`pneuma e;ouab@ qen ]metouai `nte ]oucia.",
+"ar": "نسجد للآب والإبن والروح القدس فى وحدانية الجوهر"
+},
+{
+"it": "e gridiamo coi Cherubini: <<Santo, Santo, Santo sei tu o Signore >>.",
+"cop": "Ouoh `ntenws `ebol nem Ni,eroubim@ je `,ouab `,ouab `,ouab `n;ok `P[oic.",
+"ar": "ونصرخ مع الشاروبيم قائلين قدوس قدوس قدوس أنت يارب"
+},
+{
+"it": "Ora e sempre nei secoli dei secoli amen.",
+"cop": "Ke nun ke `a`i ke ic touc `e`wnac twn `e`wnwn@ `amyn.",
+"ar": "الآن وكل أوان وإلى دهر الدهور آمين."
+},
+{
+"it": "Adoriamo il Padre e il Figlio e lo Spirito Santo nelle unità di sostanza",
+"cop": "Tenouwst `m`Viwt nem `Psyri nem Pi`pneuma e;ouab@ qen ]metouai `nte ]oucia.",
+"ar": "نسجد للآب والإبن والروح القدس فى وحدانية الجوهر",
+"r": true
+},
+{
+"it": "e gridiamo coi Cherubini: <<Santo, Santo, Santo sei tu o Signore >>.",
+"cop": "Ouoh `ntenws `ebol nem Ni,eroubim@ je `,ouab `,ouab `,ouab `n;ok `P[oic.",
+"ar": "ونصرخ مع الشاروبيم قائلين قدوس قدوس قدوس أنت يارب",
+"r": true
+},
+{
+"it": "Ora e sempre nei secoli dei secoli amen.",
+"cop": "Ke nun ke `a`i ke ic touc `e`wnac twn `e`wnwn@ `amyn.",
+"ar": "الآن وكل أوان وإلى دهر الدهور آمين.",
+"r": true
+},
+{
+"it": "Hai generato, o Vergine, il datore della vita, e hai ridento Adamo dal peccato,",
+"cop": "`Aremici `w }par;enoc `m`Vref] `m`pwnq@ ouoh `arenohem `n`Adam `ebol qen `vnobi.",
+"ar": "ولدتِ أيتها العذراء معطى الحياة وخلصتِ آدم من الخطية"
+},
+{
+"it": "hai dato la gioia ad Eva, in cambio del suo dispiacere,",
+"cop": "`Are] `m`pounof `n`Eua `n`tsebiw `mpec`mkah`nhyt@",
+"ar": "ومنحتِ حواء الفرح عوض حزنها"
+},
+{
+"it": "e ci hai accordato la vita, e la salvezza dalla corruzione e dal mutamento.",
+"cop": "ouoh `areer`hmot nan `m`pwnq nem `vnohem `ebol qen `ptako nem `psib].",
+"ar": "وأنعمتِ لنا بالحياة من الفساد والتغير"
+},
+{
+"it": "Sei diventata per noi una mediatrice presso Dio nostro Salvatore, il quale si incarnò in te.",
+"cop": "`Areswpi nan `nou`proctatyc nahren `Vnou] Penrefcw]@ vy`etaf[icarx `ebol `nqy].",
+"ar": "صرتِ لنا شفيعة أمام الله مخلصنا الذى تجسد منك."
+}
+],
+"id": "lode-per-la-resurrezione-che-si-recita-d",
+"corto": "Lode per la resurrezione…"
+}
+]
+}

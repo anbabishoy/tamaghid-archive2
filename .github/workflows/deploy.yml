@@ -1,0 +1,132 @@
+name: Pubblica su Altervista
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: "Prova a vuoto (non carica niente)"
+        type: boolean
+        default: true
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_OWNER_ID: ${{ secrets.TELEGRAM_OWNER_ID }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Controllo dei file PHP e prove della ricerca (se qualcosa non va, non si pubblica niente)
+        id: controllo
+        # Nelle "prove a vuoto" un errore non segna la corsa come fallita (niente mail): si legge qui sotto
+        continue-on-error: ${{ inputs.prova == true }}
+        run: |
+          php -v | head -1
+          find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 php -l > /tmp/php-l.txt 2>&1 || { grep -v '^No syntax errors' /tmp/php-l.txt; exit 1; }
+          php tests/ricerca_prova.php
+
+      - name: Prova a vuoto con errori
+        if: steps.controllo.outcome == 'failure'
+        run: |
+          echo "### ⚠️ Prove fallite: in una pubblicazione vera non si sarebbe pubblicato niente" >> "$GITHUB_STEP_SUMMARY"
+          echo "::warning::Prove fallite (prova a vuoto): vedi il passo 'Controllo dei file PHP'"
+
+      - name: Numero di versione nuovo a ogni pubblicazione
+        # così telefoni e app scaricano subito grafica e programmi nuovi e si aggiornano da soli
+        run: |
+          V="$(date -u +%Y%m%d%H%M)-${GITHUB_SHA::7}"
+          sed -i "s/define('ASSET_V', '[^']*')/define('ASSET_V', '$V')/" includes/header.php
+          sed -i "s/^const VERSION = \"[^\"]*\"/const VERSION = \"$V\"/; s/?v=[0-9a-z-]*\"/?v=$V\"/g" sw.js
+          sed -i "s/?v=[0-9a-z-]*\"/?v=$V\"/g" offline.html
+          grep -n "ASSET_V'" includes/header.php
+          grep -n "VERSION =\|?v=" sw.js
+
+      - name: Bot Telegram - codice segreto per riconoscere Telegram
+        # Sul sito va solo un codice ricavato dal token (non il token stesso).
+        # Senza il secret TELEGRAM_TOKEN il file non c'è e il bot resta spento.
+        if: env.TELEGRAM_TOKEN != ''
+        run: |
+          S="$(printf 'tamaghid-bot:%s' "$TELEGRAM_TOKEN" | sha256sum | cut -c1-64)"
+          # ID Telegram del proprietario (solo cifre) per il comando /admin
+          OWNER="$(printf '%s' "$TELEGRAM_OWNER_ID" | tr -cd '0-9')"
+          # chiave per l'invio delle 8 (giornaliero.yml la ricava allo stesso modo dal token)
+          K="$(printf 'tamaghid-giornaliero:%s' "$TELEGRAM_TOKEN" | sha256sum | cut -c1-64)"
+          printf "<?php define('BOT_SEGRETO', '%s');\ndefine('BOT_PROPRIETARIO', '%s');\ndefine('BOT_CHIAVE', '%s');\n" "$S" "$OWNER" "$K" > includes/bot_segreto.php
+
+      - name: Carica i file cambiati via FTP
+        # Spento finché la password non è impostata nei Secrets del repository
+        if: env.FTP_PASSWORD != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ftp.tamaghidarchive.altervista.org
+          username: tamaghidarchive
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftp
+          server-dir: ./
+          dry-run: ${{ inputs.prova == true }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
+            tests/**
+            **/*.py
+            includes/db.php
+            assets/pdf/**
+            assets/messale_img/**
+            .avfilelist
+            .ftpquota
+
+      - name: Bot Telegram - collega il bot al sito e imposta i comandi
+        if: env.TELEGRAM_TOKEN != '' && env.FTP_PASSWORD != '' && inputs.prova != true
+        run: |
+          API="https://api.telegram.org/bot$TELEGRAM_TOKEN"
+          # se la connessione con Telegram cade per un momento, riprova (fino a 4 volte, ogni 5 secondi)
+          tg() { curl -sS --fail-with-body --retry 4 --retry-all-errors --retry-delay 5 --connect-timeout 20 "$@"; }
+          S="$(printf 'tamaghid-bot:%s' "$TELEGRAM_TOKEN" | sha256sum | cut -c1-64)"
+          echo "Controllo del token (nome del bot):"
+          tg "$API/getMe"
+          echo
+          tg "$API/setWebhook" -H 'Content-Type: application/json' -d "{
+            \"url\": \"https://tamaghidarchive.altervista.org/bot/telegram.php\",
+            \"secret_token\": \"$S\",
+            \"allowed_updates\": [\"message\", \"callback_query\"]
+          }"
+          echo
+          tg "$API/setMyCommands" -H 'Content-Type: application/json' -d '{"commands":[
+            {"command":"lettura","description":"Letture di oggi e Sinassario"},
+            {"command":"domani","description":"Letture di domani"},
+            {"command":"sinassario","description":"Sinassario di oggi"},
+            {"command":"iscriviti","description":"Letture ogni mattina alle 8"},
+            {"command":"disiscriviti","description":"Non ricevere più le letture delle 8"}]}'
+          echo
+          tg "$API/setMyCommands" -H 'Content-Type: application/json' -d '{"language_code":"ar","commands":[
+            {"command":"lettura","description":"قراءات اليوم والسنكسار"},
+            {"command":"domani","description":"قراءات الغد"},
+            {"command":"sinassario","description":"سنكسار اليوم"},
+            {"command":"iscriviti","description":"القراءات كل صباح في الساعة 8"},
+            {"command":"disiscriviti","description":"إلغاء قراءات الساعة 8"}]}'
+          echo
+          OWNER="$(printf '%s' "$TELEGRAM_OWNER_ID" | tr -cd '0-9')"
+          if [ -n "$OWNER" ]; then
+            # Nel menu del proprietario c'è anche /admin (gli altri non lo vedono)
+            tg "$API/setMyCommands" -H 'Content-Type: application/json' -d "{\"scope\":{\"type\":\"chat\",\"chat_id\":$OWNER},\"commands\":[
+              {\"command\":\"lettura\",\"description\":\"Letture di oggi e Sinassario\"},
+              {\"command\":\"domani\",\"description\":\"Letture di domani\"},
+              {\"command\":\"sinassario\",\"description\":\"Sinassario di oggi\"},
+              {\"command\":\"iscriviti\",\"description\":\"Letture ogni mattina alle 8\"},
+              {\"command\":\"disiscriviti\",\"description\":\"Non ricevere più le letture delle 8\"},
+              {\"command\":\"admin\",\"description\":\"Statistiche ed errori (solo tu)\"}]}"
+            echo
+          fi
+          echo "Stato del collegamento:"
+          tg "$API/getWebhookInfo"
+          echo
