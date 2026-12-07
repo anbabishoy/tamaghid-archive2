@@ -194,7 +194,16 @@
 "cop": "Qen han'almoc nem hanhwc@ nem hanhwdy `m`pneumatikon@ `mpi`ehoou nem pi`ejwrh@ qen ouhyt `nat,arwf.",
 "ar": "بمزامير وتسابيح، وترانيم روحية، النهار والليل، بقلب لا يفتر.",
 "r": true
+}
+],
+"id": "per-il-nostro-signore-gesu",
+"corto": "Per il nostro Signore Gesù"
 },
+{
+"tit": "Per la Vergine: Tu o Madre della luce",
+"ar_tit": "ذكصولوجية باكر للسيدة العذراء: أنتِ يا أم النور",
+"pagina": 400,
+"righe": [
 {
 "it": "Tu o Madre della luce, venerata Madre di Dio, hai portato il Verbo incontenibile.",
 "cop": "`N;o `:mau `mPiouwini@ ettaiyout `mMacnou]@ `arefai qa Pilogoc@ Pi`a,writoc.",
@@ -218,12 +227,12 @@
 "r": true
 }
 ],
-"id": "per-il-nostro-signore-gesu",
-"corto": "Per il nostro Signore Gesù"
+"id": "per-la-vergine-tu-o-madre-della-luce",
+"corto": "Per la Vergine: Tu o…"
 },
 {
-"tit": "Ancora per la Vergine",
-"ar_tit": "",
+"tit": "Ancora per la Vergine: Il profumo eletto",
+"ar_tit": "ذكصولوجية باكر للسيدة العذراء: البخور المختار الذي لبتوليتك",
 "pagina": 407,
 "righe": [
 {
@@ -276,7 +285,7 @@
 },
 {
 "tit": "Per gli Angeli",
-"ar_tit": "",
+"ar_tit": "ذكصولوجية باكر لأجل الملائكة",
 "pagina": 409,
 "righe": [
 {
@@ -329,7 +338,7 @@
 },
 {
 "tit": "Per gli Apostoli",
-"ar_tit": "",
+"ar_tit": "ذكصولوجية باكر لأجل الآباء الرسل",
 "pagina": 411,
 "righe": [
 {
@@ -354,7 +363,7 @@
 },
 {
 "tit": "Per i Martiri",
-"ar_tit": "",
+"ar_tit": "ذكصولوجية باكر لأجل الشهداء",
 "pagina": 412,
 "righe": [
 {
@@ -380,7 +389,7 @@
 },
 {
 "tit": "Per i Santi",
-"ar_tit": "",
+"ar_tit": "ذكصولوجية لأجل القديسين",
 "pagina": 413,
 "righe": [
 {
@@ -405,7 +414,7 @@
 },
 {
 "tit": "Per i Patriarchi ed i Profeti",
-"ar_tit": "",
+"ar_tit": "ذكصولوجية من أجل الآباء والأنبياء",
 "pagina": 414,
 "righe": [
 {
@@ -415,10 +424,12 @@
 "r": true
 },
 {
+"it": "Il grande Evangelista, della terra d’Egitto, Marco l’Apostolo, il primo prelato.",
 "ar": "المبشر العظيم، في كورة مصر، مرقس الرسول، مدبرها الأول.",
 "cop": "Pinis] `nrefhiwis@ qen ],wra `nte <ymi@ Markoc pi`apoctoloc@ pecsorp `nneferhemi."
 },
 {
+"it": "Tu sei la Madre di Dio, O Vergine Maria, chiedigli a nostro nome, di avere grazia sulla nostra razza.",
 "ar": "أنت هي أم الله، يا مريم العذراء، أُطلبي منه عنا، أن يرحم جنسنا.",
 "r": true,
 "cop": "`N;o pe `:mau `m`Vnou]@ Maria }par;enoc@ twbh `mmof `ejwn@ e;refnai qa pengenoc."
